@@ -1,12 +1,14 @@
+
 <!doctype html>
 <html lang="fr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#101827">
+<link rel="manifest" href="./manifest.webmanifest">
 <title>AUTO VIDEO AI</title>
 <style>
-body{margin:0;background:#0b1220;color:#fff;font-family:Arial,sans-serif}
+body{margin:0;background:#0b1220;color:white;font-family:Arial,sans-serif}
 header{padding:20px;background:#14243b;font-weight:bold}
 main{padding:22px}
 .card{background:#172438;padding:18px;border-radius:14px;margin:15px 0}
@@ -26,7 +28,7 @@ button{background:#2778b8;color:white;border:0;border-radius:9px;padding:12px}
 </div>
 <div class="card">
 <h2>📡 AUTO TREND RADAR</h2>
-<p>Connexion aux actualités football à configurer.</p>
+<p>Radar à connecter aux actualités football.</p>
 </div>
 <div class="card">
 <h2>🎬 Production vidéo</h2>
@@ -34,9 +36,16 @@ button{background:#2778b8;color:white;border:0;border-radius:9px;padding:12px}
 </div>
 <div class="card">
 <h2>📤 Publication</h2>
-<p>Publication désactivée en attente des connexions officielles.</p>
+<p>Publication en attente des connexions officielles.</p>
 </div>
-<button onclick="alert('Interface FOOTBALL ZONE opérationnelle en mode démonstration.')">Tester l'application</button>
+<button onclick="alert('FOOTBALL ZONE fonctionne en mode démonstration.')">Tester l'application</button>
 </main>
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js");
+  });
+}
+</script>
 </body>
 </html>
