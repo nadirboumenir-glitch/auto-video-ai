@@ -1,5 +1,5 @@
 
-<!doctype html>
+<!DOCTYPE html>
 <html lang="fr">
 <head>
 <meta charset="utf-8">
@@ -7,45 +7,171 @@
 <meta name="theme-color" content="#101827">
 <link rel="manifest" href="./manifest.webmanifest">
 <title>AUTO VIDEO AI</title>
+
 <style>
-body{margin:0;background:#0b1220;color:white;font-family:Arial,sans-serif}
-header{padding:20px;background:#14243b;font-weight:bold}
-main{padding:22px}
-.card{background:#172438;padding:18px;border-radius:14px;margin:15px 0}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:#0b1220;
+  color:white;
+  font-family:Arial,sans-serif;
+}
+header{
+  padding:20px;
+  background:#14243b;
+  font-weight:bold;
+  font-size:20px;
+}
+main{padding:18px}
 h1{color:#55baff}
+h2{font-size:19px}
 p{line-height:1.6;color:#cbd5e1}
-button{background:#2778b8;color:white;border:0;border-radius:9px;padding:12px}
+.card{
+  background:#172438;
+  padding:18px;
+  border-radius:14px;
+  margin:15px 0;
+}
+button{
+  background:#2778b8;
+  color:white;
+  border:0;
+  border-radius:9px;
+  padding:12px 16px;
+  margin-top:10px;
+  font-weight:bold;
+}
+button:active{opacity:.7}
+.article{
+  padding:12px 0;
+  border-top:1px solid #334155;
+}
+.article a{
+  display:block;
+  color:#55baff;
+  margin-top:8px;
+  text-decoration:none;
+}
+small{color:#55baff}
 </style>
 </head>
+
 <body>
-<header>AUTO VIDEO AI</header>
+<header>🚀 AUTO VIDEO AI</header>
+
 <main>
-<h1>FOOTBALL ZONE</h1>
-<p>Ton centre de pilotage football.</p>
+<h1>⚽ FOOTBALL ZONE</h1>
+<p>Ton centre de pilotage football intelligent.</p>
+
 <div class="card">
 <h2>🌍 Langues</h2>
 <p>English · Français · العربية الفصحى · الدارجة الجزائرية</p>
 </div>
+
 <div class="card">
 <h2>📡 AUTO TREND RADAR</h2>
-<p>Radar à connecter aux actualités football.</p>
+<p id="radar-status">Chargement des actualités...</p>
+<p id="radar-updated"></p>
+<div id="radar-stories"></div>
+<button onclick="loadRadar()">Actualiser les actualités</button>
 </div>
+
 <div class="card">
 <h2>🎬 Production vidéo</h2>
-<p>Scripts, voix, sous-titres et montage à connecter.</p>
+<p>Scripts, voix, sous-titres et montage : modules à connecter.</p>
+<p>État : mode démonstration.</p>
 </div>
+
 <div class="card">
 <h2>📤 Publication</h2>
-<p>Publication en attente des connexions officielles.</p>
+<p>YouTube · TikTok · Instagram · Facebook</p>
+<p>Publication automatique en attente des connexions officielles.</p>
 </div>
-<button onclick="alert('FOOTBALL ZONE fonctionne en mode démonstration.')">Tester l'application</button>
+
+<div class="card">
+<h2>🧠 AUTO VIRAL OPTIMIZER</h2>
+<p>Classement des sujets selon leur fraîcheur, leur popularité et leur potentiel de partage.</p>
+<p>Analyse automatique à développer.</p>
+</div>
+
+<div class="card">
+<h2>⚙️ État du système</h2>
+<p id="system-status">Application ouverte.</p>
+<button onclick="testApp()">Tester l'application</button>
+</div>
+
 </main>
+
 <script>
-if ("serviceWorker" in navigator) {
-  window.addEventListener("load", () => {
+async function loadRadar(){
+  const status=document.getElementById("radar-status");
+  const updated=document.getElementById("radar-updated");
+  const stories=document.getElementById("radar-stories");
+
+  status.textContent="Chargement des actualités...";
+  updated.textContent="";
+  stories.replaceChildren();
+
+  try{
+    const response=await fetch("./football-trends.json?t="+Date.now());
+    if(!response.ok) throw new Error("Fichier indisponible");
+
+    const data=await response.json();
+
+    updated.textContent="Dernière mise à jour : "+
+      (data.updated_at
+      ?new Date(data.updated_at).toLocaleString("fr-FR")
+      :"inconnue");
+
+    if(!data.stories||data.stories.length===0){
+      status.textContent="Aucune actualité disponible.";
+      return;
+    }
+
+    status.textContent=data.stories.length+" actualités récupérées.";
+
+    data.stories.slice(0,20).forEach(article=>{
+      const item=document.createElement("div");
+      item.className="article";
+
+      const title=document.createElement("p");
+      title.textContent=article.title||"Actualité sans titre";
+
+      const source=document.createElement("small");
+      source.textContent="Source : "+(article.source||"Inconnue");
+
+      item.append(title,source);
+
+      if(article.url&&/^https?:\/\//i.test(article.url)){
+        const link=document.createElement("a");
+        link.href=article.url;
+        link.target="_blank";
+        link.rel="noopener noreferrer";
+        link.textContent="Lire l'article ↗";
+        item.append(link);
+      }
+
+      stories.append(item);
+    });
+
+  }catch(error){
+    status.textContent="Actualités indisponibles. Vérifie la connexion et le fichier football-trends.json.";
+  }
+}
+
+function testApp(){
+  document.getElementById("system-status").textContent=
+    "FOOTBALL ZONE fonctionne en mode démonstration.";
+}
+
+loadRadar();
+
+if("serviceWorker" in navigator){
+  window.addEventListener("load",()=>{
     navigator.serviceWorker.register("./sw.js");
   });
 }
 </script>
+
 </body>
 </html>
