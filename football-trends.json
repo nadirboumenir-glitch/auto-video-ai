@@ -1,10 +1,15 @@
 {
-  "updated_at": "2026-12-17T10:27:07.687439+00:00",
+  "updated_at": "2026-12-17T11:55:04.621312+00:00",
   "stories": [
     {
       "source": "BBC",
       "title": "Will Sheikh Mansour be forced to sell Man City?",
       "url": "https://www.bbc.co.uk/sport/football/articles/cm20qyn31l4zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
+      "title": "Belgian FA considers legal action against Fifa over Balogun",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crlyee33l4x1o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
@@ -15,6 +20,11 @@
       "source": "BBC",
       "title": "'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
       "url": "https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
+      "title": "Hake hopes Hearts and Aberdeen interviews aid Pafos",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq62pp835rr9o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
@@ -48,6 +58,11 @@
     },
     {
       "source": "BBC",
+      "title": "How to follow the Premier League on the BBC this weekend",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cp30ggvqj0do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
       "title": "Who am I? Plus today's other quizzes",
       "url": "https://www.bbc.co.uk/sport/football/articles/c9vg2251rgpjo?at_medium=RSS&at_campaign=rss"
     },
@@ -55,21 +70,6 @@
       "source": "BBC",
       "title": "Fifa to revamp Peace Prize after Trump controversy",
       "url": "https://www.bbc.co.uk/sport/football/articles/cm0ev00gwz47o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "Le Tissier dreaming of World Cup with England",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cx5y1nl0439lo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "Newcastle United announce plan to build new stadium",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "Man Utd target Schlotterbeck move - Thursday's gossip",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cx62pyme4d35o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
@@ -98,8 +98,23 @@
     },
     {
       "source": "BBC",
-      "title": "'Injustice' and safety behind Senegal's Afcon final walk-off - Thiaw",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c962pyy8rz3ko?at_medium=RSS&at_campaign=rss"
+      "title": "Man Utd target Schlotterbeck move - Thursday's gossip",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx62pyme4d35o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Guardian",
+      "title": "Wenger to ignore break clause and stay at Fifa after criticising Infantino plan",
+      "url": "https://www.theguardian.com/football/2026/dec/17/arsene-wenger-to-stay-at-fifa-break-clause-contract-gianni-infantino"
+    },
+    {
+      "source": "Guardian",
+      "title": "Manchester United target Al-Nassr’s £45m centre-back Mohamed Simakan",
+      "url": "https://www.theguardian.com/football/2026/dec/17/manchester-united-target-al-nassr-mohamed-simakan-transfer"
+    },
+    {
+      "source": "Guardian",
+      "title": "Muñoz at the double as Liverpool sweep aside Bournemouth to reach Carabao Cup semis",
+      "url": "https://www.theguardian.com/football/2026/dec/16/liverpool-bournemouth-carabao-cup-quarter-final-match-report"
     },
     {
       "source": "Guardian",
@@ -110,16 +125,6 @@
       "source": "Guardian",
       "title": "‘My confidence comes from me’: Charalampos Kostoulas on Brighton teething troubles and Batistuta comparisons",
       "url": "https://www.theguardian.com/football/2026/dec/17/brighton-charalampos-kostoulas-interview-panathinaikos"
-    },
-    {
-      "source": "Guardian",
-      "title": "Muñoz at the double as Liverpool sweep aside Bournemouth to reach Carabao Cup semis",
-      "url": "https://www.theguardian.com/football/2026/dec/16/liverpool-bournemouth-carabao-cup-quarter-final-match-report"
-    },
-    {
-      "source": "Guardian",
-      "title": "Crystal Palace’s Quinten Timber fells Sunderland to book Carabao Cup semi-final",
-      "url": "https://www.theguardian.com/football/2026/dec/16/crystal-palace-sunderland-carabao-cup-quarter-final-match-report"
     },
     {
       "source": "Guardian",
@@ -153,11 +158,6 @@
     },
     {
       "source": "Guardian",
-      "title": "For goals scored, what was the most Scrooge-like run of festive fixtures? | The Christmas Knowledge",
-      "url": "https://www.theguardian.com/football/2026/dec/16/goals-scored-most-scrooge-like-run-of-festive-fixtures-christmas-knowledge"
-    },
-    {
-      "source": "Guardian",
       "title": "The 100 best female footballers in the world 2026",
       "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/08/the-100-best-female-footballers-in-the-world-2026"
     },
@@ -178,28 +178,28 @@
     },
     {
       "source": "Guardian",
-      "title": "Sign up for the Football Daily newsletter: our free football email",
-      "url": "https://www.theguardian.com/info/2022/nov/14/football-daily-email-sign-up"
-    },
-    {
-      "source": "Guardian",
-      "title": "Sign up for the Moving the Goalposts newsletter: our free women’s football email",
-      "url": "https://www.theguardian.com/football/2022/mar/22/sign-up-for-our-new-womens-football-newsletter-moving-the-goalposts"
-    },
-    {
-      "source": "Guardian",
-      "title": "Sign up for the Recap newsletter: our free sport highlights email",
-      "url": "https://www.theguardian.com/sport/2017/may/15/the-recap-sign-up-for-the-best-of-the-guardians-sport-coverage"
-    },
-    {
-      "source": "Guardian",
-      "title": "Sign up to the Sport in Focus newsletter: the sporting week in photos",
-      "url": "https://www.theguardian.com/sport/2025/oct/01/sign-up-to-the-sport-in-focus-newsletter-the-sporting-week-in-photos"
-    },
-    {
-      "source": "Guardian",
       "title": "Arsenal won Premier League in 2025-26 despite heading top-tier injury table",
       "url": "https://www.theguardian.com/football/2026/dec/16/arsenal-won-premier-league-despite-also-heading-injury-table"
+    },
+    {
+      "source": "Guardian",
+      "title": "TNT keeps Premier League and Prem Rugby in UK but Champions League nears Paramount+ switch",
+      "url": "https://www.theguardian.com/football/2026/dec/16/tnt-sports-premier-league-prem-rugby-champions-league-paramount"
+    },
+    {
+      "source": "Guardian",
+      "title": "Pochettino’s horse racing venture revives Manchester United’s Rock Of Gibraltar ghosts",
+      "url": "https://www.theguardian.com/football/2026/dec/16/mauricio-pochettino-horse-racing-bug-rock-of-gibraltar-manchester-united-fans"
+    },
+    {
+      "source": "Guardian",
+      "title": "West Ham co-owner David Sullivan faces new sexual misconduct claims",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/16/west-ham-co-owner-david-sullivan-sexual-misconduct-claims"
+    },
+    {
+      "source": "Guardian",
+      "title": "Prince William claims Premier League financial rules are ‘not fit for purpose’",
+      "url": "https://www.theguardian.com/football/2026/dec/15/prince-william-claims-premier-league-financial-rules-are-not-fit-for-purpose"
     }
   ]
 }
