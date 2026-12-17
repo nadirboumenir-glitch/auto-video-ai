@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-12-17T21:53:42.059482+00:00",
+  "updated_at": "2026-12-17T22:50:05.222107+00:00",
   "stories": [
+    {
+      "source": "BBC",
+      "title": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o?at_medium=RSS&at_campaign=rss"
+    },
     {
       "source": "BBC",
       "title": "Fan protests, relegation fears -  Lazio are Serie A's surprise leaders",
@@ -58,16 +63,6 @@
     },
     {
       "source": "BBC",
-      "title": "Can Palmer salvage his season with Chelsea?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm702pze6r5no?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "Rangers' Neil out for two months after operation",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c94gnn5jg4x1o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
       "title": "The evolution of Arsenal - what is the next step for Arteta?",
       "url": "https://www.bbc.co.uk/sport/football/articles/cqvg2jnmw42no?at_medium=RSS&at_campaign=rss"
     },
@@ -102,13 +97,18 @@
       "url": "https://www.bbc.co.uk/sport/football/videos/cmkg5xp2r0wxo?at_medium=RSS&at_campaign=rss"
     },
     {
+      "source": "BBC",
+      "title": "Can Palmer salvage his season with Chelsea?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm702pze6r5no?at_medium=RSS&at_campaign=rss"
+    },
+    {
       "source": "Guardian",
-      "title": "Fleetwood Town 0-4 Everton: Carabao Cup quarter-final – live reaction",
+      "title": "Carabao Cup semi-final draw after Fleetwood’s dream run ends in 4-0 defeat by Everton – live",
       "url": "https://www.theguardian.com/football/live/2026/dec/17/fleetwood-town-v-everton-carabao-cup-quarter-final-live"
     },
     {
       "source": "Guardian",
-      "title": "Panathinaikos v Brighton, Ajax v Getafe: Conference League: league phase finale – live",
+      "title": "Panathinaikos 1-1 Brighton, Ajax 1-2 Getafe: Conference League: league phase finale – as it happened",
       "url": "https://www.theguardian.com/football/live/2026/dec/17/conference-league-phase-finale-clockwatch-live-updates"
     },
     {
