@@ -16,11 +16,14 @@ h1{color:#55baff}
 h2{font-size:19px}
 p{line-height:1.5;color:#cbd5e1}
 .card{background:#172438;padding:18px;border-radius:14px;margin:15px 0}
-button{background:#2778b8;color:white;border:0;border-radius:9px;padding:12px 16px;margin-top:10px;font-weight:bold}
+button,select{border:0;border-radius:9px;padding:12px;margin:6px 4px 6px 0}
+button{background:#2778b8;color:white;font-weight:bold}
+select{background:#0b1220;color:white;border:1px solid #475569;max-width:100%}
 .article{padding:12px 0;border-top:1px solid #334155}
 .article a{display:block;color:#55baff;margin-top:8px}
 .score{color:#62e6a5;font-weight:bold}
 .tag{color:#f5ca72;font-size:12px}
+#script-output{white-space:pre-wrap;line-height:1.7;color:#e2e8f0;background:#0b1220;padding:14px;border-radius:10px;overflow-wrap:anywhere}
 </style>
 </head>
 <body>
@@ -44,15 +47,33 @@ button{background:#2778b8;color:white;border:0;border-radius:9px;padding:12px 16
 
 <div class="card">
 <h2>🧠 AUTO VIRAL OPTIMIZER</h2>
-<p>Classement des sujets selon leur potentiel de diffusion estimé.</p>
 <p id="optimizer-status">En attente des actualités.</p>
 <div id="top-stories"></div>
 <button onclick="optimize()">Analyser les sujets</button>
 </div>
 
 <div class="card">
+<h2>✍️ AUTO SCRIPT AI</h2>
+<p>Sélectionne un sujet dans le classement, puis prépare ton script.</p>
+
+<label for="script-language">Langue du script :</label><br>
+<select id="script-language">
+<option value="fr">Français</option>
+<option value="en">English</option>
+<option value="ar">العربية الفصحى</option>
+</select>
+
+<p id="selected-topic">Aucun sujet sélectionné.</p>
+<button onclick="generateScript()">Générer le script</button>
+<button onclick="copyScript()">Copier le script</button>
+
+<h3>Script vidéo</h3>
+<div id="script-output">Sélectionne un sujet dans AUTO VIRAL OPTIMIZER pour commencer.</div>
+</div>
+
+<div class="card">
 <h2>🎬 AUTO VIDEO GENERATOR</h2>
-<p>Préparation des scripts, voix, sous-titres et vidéos : prochaine étape d'intégration.</p>
+<p>Création des vidéos, voix et montage : prochaine étape d'intégration.</p>
 </div>
 
 <div class="card">
@@ -70,6 +91,8 @@ button{background:#2778b8;color:white;border:0;border-radius:9px;padding:12px 16
 
 <script>
 let articles=[];
+let rankedArticles=[];
+let selectedArticle=null;
 
 const categories={
 "TRANSFERT":/transfer|transfert|signing|signé|deal|rumour|rumor/i,
@@ -100,9 +123,7 @@ function scoreArticle(article){
   if(/[!?]/.test(title)) score+=5;
   if(title.length>=35&&title.length<=120) score+=5;
 
-  score=Math.min(100,score);
-
-  return {score,tags};
+  return {score:Math.min(100,score),tags};
 }
 
 async function loadRadar(){
@@ -128,13 +149,10 @@ async function loadRadar(){
     articles.slice(0,20).forEach(article=>{
       const item=document.createElement("div");
       item.className="article";
-
       const title=document.createElement("p");
       title.textContent=article.title||"Actualité sans titre";
-
       const source=document.createElement("small");
       source.textContent="Source : "+(article.source||"Inconnue");
-
       item.append(title,source);
 
       if(article.url&&/^https?:\/\//i.test(article.url)){
@@ -149,7 +167,6 @@ async function loadRadar(){
     });
 
     optimize();
-
   }catch(error){
     status.textContent="Actualités indisponibles. Vérifie le fichier football-trends.json.";
   }
@@ -165,14 +182,13 @@ function optimize(){
     return;
   }
 
-  const ranked=articles.map(article=>{
-    const result=scoreArticle(article);
-    return {...article,...result};
+  rankedArticles=articles.map(article=>{
+    return {...article,...scoreArticle(article)};
   }).sort((a,b)=>b.score-a.score).slice(0,20);
 
-  status.textContent=ranked.length+" sujets classés.";
+  status.textContent=rankedArticles.length+" sujets classés.";
 
-  ranked.forEach((article,index)=>{
+  rankedArticles.forEach((article,index)=>{
     const item=document.createElement("div");
     item.className="article";
 
@@ -190,7 +206,11 @@ function optimize(){
     tags.className="tag";
     tags.textContent=article.tags.length?article.tags.join(" · "):"Sujet général";
 
-    item.append(rank,title,score,tags);
+    const choose=document.createElement("button");
+    choose.textContent="Choisir ce sujet";
+    choose.addEventListener("click",()=>selectTopic(article));
+
+    item.append(rank,title,score,tags,document.createElement("br"),choose);
 
     if(article.url&&/^https?:\/\//i.test(article.url)){
       const link=document.createElement("a");
@@ -200,9 +220,150 @@ function optimize(){
       link.textContent="Lire la source ↗";
       item.append(link);
     }
-
     output.append(item);
   });
+}
+
+function selectTopic(article){
+  selectedArticle=article;
+  document.getElementById("selected-topic").textContent=
+    "Sujet sélectionné : "+article.title;
+  document.getElementById("script-output").textContent=
+    "Sujet prêt. Choisis la langue et appuie sur Générer le script.";
+}
+
+function generateScript(){
+  if(!selectedArticle){
+    alert("Choisis d'abord un sujet dans le classement.");
+    return;
+  }
+
+  const language=document.getElementById("script-language").value;
+  const topic=selectedArticle.title;
+  const source=selectedArticle.url||"Source non disponible";
+  let script="";
+
+  if(language==="fr"){
+    script=
+`TITRE
+${topic}
+
+ACCROCHE — 0 à 3 secondes
+Une actualité football à ne pas manquer !
+
+NARRATION
+Aujourd'hui, nous nous intéressons à cette actualité : ${topic}.
+
+C'est un sujet qui mérite toute notre attention.
+Pour comprendre ce qui se passe, il faut vérifier les informations et consulter les sources disponibles.
+
+Voici la question : quelles seront les conséquences de cette actualité pour le football ?
+
+SOUS-TITRES
+Une actualité football à ne pas manquer !
+${topic}
+Quelles seront les conséquences ?
+
+APPEL À L'ACTION
+Donne ton avis en commentaire et partage cette vidéo avec les passionnés de football !
+
+DESCRIPTION
+Découvre notre analyse de cette actualité football.
+Informations à vérifier avant publication.
+
+HASHTAGS
+#Football #Foot #ActualitésFootball #FootballZone
+
+SOURCE À VÉRIFIER
+${source}`;
+  }
+
+  if(language==="en"){
+    script=
+`TITLE
+${topic}
+
+HOOK — 0 to 3 seconds
+Football fans, here's a story you should know!
+
+NARRATION
+Today, we're looking at this football story: ${topic}.
+
+It's a topic worth following.
+Before drawing conclusions, check the available information and original sources.
+
+The big question is: what could this mean for football?
+
+SUBTITLES
+A football story you should know!
+${topic}
+What happens next?
+
+CALL TO ACTION
+Share your opinion in the comments and share this video with football fans!
+
+DESCRIPTION
+Discover our look at this football story.
+Verify all information before publishing.
+
+HASHTAGS
+#Football #Soccer #FootballNews #FootballZone
+
+SOURCE TO VERIFY
+${source}`;
+  }
+
+  if(language==="ar"){
+    script=
+`العنوان
+${topic}
+
+المقدمة — أول 3 ثوانٍ
+خبر كروي يستحق المتابعة!
+
+التعليق الصوتي
+اليوم نسلط الضوء على هذا الخبر الكروي: ${topic}.
+
+إنه موضوع يستحق الاهتمام والمتابعة.
+قبل استخلاص النتائج، يجب التأكد من المعلومات والرجوع إلى المصادر الأصلية.
+
+والسؤال المطروح: ما تأثير هذا الخبر على كرة القدم؟
+
+الترجمة على الشاشة
+خبر كروي يستحق المتابعة!
+${topic}
+ماذا سيحدث بعد ذلك؟
+
+دعوة للتفاعل
+اكتب رأيك في التعليقات وشارك الفيديو مع محبي كرة القدم!
+
+الوصف
+تابعوا معنا هذا الموضوع الكروي.
+يجب التحقق من المعلومات قبل النشر.
+
+الوسوم
+#كرة_القدم #أخبار_الكرة #FootballZone
+
+المصدر للتحقق
+${source}`;
+  }
+
+  document.getElementById("script-output").textContent=script;
+}
+
+async function copyScript(){
+  const text=document.getElementById("script-output").textContent;
+  if(!selectedArticle||text.startsWith("Sélectionne")||text.startsWith("Sujet prêt")){
+    alert("Génère d'abord un script.");
+    return;
+  }
+
+  try{
+    await navigator.clipboard.writeText(text);
+    alert("Script copié !");
+  }catch(error){
+    alert("Copie non disponible sur ce navigateur. Sélectionne le texte pour le copier.");
+  }
 }
 
 function testApp(){
