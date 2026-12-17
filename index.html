@@ -7,61 +7,27 @@
 <meta name="theme-color" content="#101827">
 <link rel="manifest" href="./manifest.webmanifest">
 <title>AUTO VIDEO AI</title>
-
 <style>
 *{box-sizing:border-box}
-body{
-  margin:0;
-  background:#0b1220;
-  color:white;
-  font-family:Arial,sans-serif;
-}
-header{
-  padding:20px;
-  background:#14243b;
-  font-weight:bold;
-  font-size:20px;
-}
+body{margin:0;background:#0b1220;color:white;font-family:Arial,sans-serif}
+header{padding:20px;background:#14243b;font-size:20px;font-weight:bold}
 main{padding:18px}
 h1{color:#55baff}
 h2{font-size:19px}
-p{line-height:1.6;color:#cbd5e1}
-.card{
-  background:#172438;
-  padding:18px;
-  border-radius:14px;
-  margin:15px 0;
-}
-button{
-  background:#2778b8;
-  color:white;
-  border:0;
-  border-radius:9px;
-  padding:12px 16px;
-  margin-top:10px;
-  font-weight:bold;
-}
-button:active{opacity:.7}
-.article{
-  padding:12px 0;
-  border-top:1px solid #334155;
-}
-.article a{
-  display:block;
-  color:#55baff;
-  margin-top:8px;
-  text-decoration:none;
-}
-small{color:#55baff}
+p{line-height:1.5;color:#cbd5e1}
+.card{background:#172438;padding:18px;border-radius:14px;margin:15px 0}
+button{background:#2778b8;color:white;border:0;border-radius:9px;padding:12px 16px;margin-top:10px;font-weight:bold}
+.article{padding:12px 0;border-top:1px solid #334155}
+.article a{display:block;color:#55baff;margin-top:8px}
+.score{color:#62e6a5;font-weight:bold}
+.tag{color:#f5ca72;font-size:12px}
 </style>
 </head>
-
 <body>
 <header>🚀 AUTO VIDEO AI</header>
-
 <main>
 <h1>⚽ FOOTBALL ZONE</h1>
-<p>Ton centre de pilotage football intelligent.</p>
+<p>Centre de pilotage football international.</p>
 
 <div class="card">
 <h2>🌍 Langues</h2>
@@ -70,28 +36,29 @@ small{color:#55baff}
 
 <div class="card">
 <h2>📡 AUTO TREND RADAR</h2>
-<p id="radar-status">Chargement des actualités...</p>
+<p id="radar-status">Chargement...</p>
 <p id="radar-updated"></p>
 <div id="radar-stories"></div>
 <button onclick="loadRadar()">Actualiser les actualités</button>
 </div>
 
 <div class="card">
-<h2>🎬 Production vidéo</h2>
-<p>Scripts, voix, sous-titres et montage : modules à connecter.</p>
-<p>État : mode démonstration.</p>
-</div>
-
-<div class="card">
-<h2>📤 Publication</h2>
-<p>YouTube · TikTok · Instagram · Facebook</p>
-<p>Publication automatique en attente des connexions officielles.</p>
-</div>
-
-<div class="card">
 <h2>🧠 AUTO VIRAL OPTIMIZER</h2>
-<p>Classement des sujets selon leur fraîcheur, leur popularité et leur potentiel de partage.</p>
-<p>Analyse automatique à développer.</p>
+<p>Classement des sujets selon leur potentiel de diffusion estimé.</p>
+<p id="optimizer-status">En attente des actualités.</p>
+<div id="top-stories"></div>
+<button onclick="optimize()">Analyser les sujets</button>
+</div>
+
+<div class="card">
+<h2>🎬 AUTO VIDEO GENERATOR</h2>
+<p>Préparation des scripts, voix, sous-titres et vidéos : prochaine étape d'intégration.</p>
+</div>
+
+<div class="card">
+<h2>📤 AUTO PUBLISHER</h2>
+<p>YouTube · TikTok · Instagram · Facebook</p>
+<p>Publication en attente des connexions officielles.</p>
 </div>
 
 <div class="card">
@@ -99,17 +66,51 @@ small{color:#55baff}
 <p id="system-status">Application ouverte.</p>
 <button onclick="testApp()">Tester l'application</button>
 </div>
-
 </main>
 
 <script>
+let articles=[];
+
+const categories={
+"TRANSFERT":/transfer|transfert|signing|signé|deal|rumour|rumor/i,
+"RÉSULTAT":/win|won|defeat|beat|score|goal|match|victoire|défaite|but|résultat/i,
+"STAR":/messi|ronaldo|mbappé|mbappe|haaland|salah|vinicius|yamal/i,
+"GRAND CLUB":/real madrid|barcelona|barcelone|manchester|liverpool|arsenal|chelsea|bayern|psg|juventus/i,
+"COMPÉTITION":/champions league|world cup|coupe du monde|afcon|can|euros|premier league/i,
+"DÉBAT":/controvers|controverse|debate|débat|referee|arbitre|shock|surprise/i
+};
+
+function scoreArticle(article){
+  const title=article.title||"";
+  let score=25;
+  let tags=[];
+
+  Object.entries(categories).forEach(([name,pattern])=>{
+    if(pattern.test(title)){
+      score+=name==="STAR"?20:
+             name==="GRAND CLUB"?15:
+             name==="TRANSFERT"?18:
+             name==="COMPÉTITION"?15:
+             name==="DÉBAT"?15:12;
+      tags.push(name);
+    }
+  });
+
+  if(/today|latest|breaking|official|confirmed|officially|aujourd'hui|officiel/i.test(title)) score+=10;
+  if(/[!?]/.test(title)) score+=5;
+  if(title.length>=35&&title.length<=120) score+=5;
+
+  score=Math.min(100,score);
+
+  return {score,tags};
+}
+
 async function loadRadar(){
   const status=document.getElementById("radar-status");
   const updated=document.getElementById("radar-updated");
   const stories=document.getElementById("radar-stories");
 
   status.textContent="Chargement des actualités...";
-  updated.textContent="";
   stories.replaceChildren();
 
   try{
@@ -117,20 +118,14 @@ async function loadRadar(){
     if(!response.ok) throw new Error("Fichier indisponible");
 
     const data=await response.json();
+    articles=Array.isArray(data.stories)?data.stories:[];
 
     updated.textContent="Dernière mise à jour : "+
-      (data.updated_at
-      ?new Date(data.updated_at).toLocaleString("fr-FR")
-      :"inconnue");
+      (data.updated_at?new Date(data.updated_at).toLocaleString("fr-FR"):"inconnue");
 
-    if(!data.stories||data.stories.length===0){
-      status.textContent="Aucune actualité disponible.";
-      return;
-    }
+    status.textContent=articles.length+" actualités récupérées.";
 
-    status.textContent=data.stories.length+" actualités récupérées.";
-
-    data.stories.slice(0,20).forEach(article=>{
+    articles.slice(0,20).forEach(article=>{
       const item=document.createElement("div");
       item.className="article";
 
@@ -150,13 +145,64 @@ async function loadRadar(){
         link.textContent="Lire l'article ↗";
         item.append(link);
       }
-
       stories.append(item);
     });
 
+    optimize();
+
   }catch(error){
-    status.textContent="Actualités indisponibles. Vérifie la connexion et le fichier football-trends.json.";
+    status.textContent="Actualités indisponibles. Vérifie le fichier football-trends.json.";
   }
+}
+
+function optimize(){
+  const output=document.getElementById("top-stories");
+  const status=document.getElementById("optimizer-status");
+  output.replaceChildren();
+
+  if(!articles.length){
+    status.textContent="Aucune actualité à analyser.";
+    return;
+  }
+
+  const ranked=articles.map(article=>{
+    const result=scoreArticle(article);
+    return {...article,...result};
+  }).sort((a,b)=>b.score-a.score).slice(0,20);
+
+  status.textContent=ranked.length+" sujets classés.";
+
+  ranked.forEach((article,index)=>{
+    const item=document.createElement("div");
+    item.className="article";
+
+    const rank=document.createElement("small");
+    rank.textContent="#"+(index+1)+" · "+(article.source||"Source inconnue");
+
+    const title=document.createElement("p");
+    title.textContent=article.title;
+
+    const score=document.createElement("p");
+    score.className="score";
+    score.textContent="Score estimé : "+article.score+"/100";
+
+    const tags=document.createElement("small");
+    tags.className="tag";
+    tags.textContent=article.tags.length?article.tags.join(" · "):"Sujet général";
+
+    item.append(rank,title,score,tags);
+
+    if(article.url&&/^https?:\/\//i.test(article.url)){
+      const link=document.createElement("a");
+      link.href=article.url;
+      link.target="_blank";
+      link.rel="noopener noreferrer";
+      link.textContent="Lire la source ↗";
+      item.append(link);
+    }
+
+    output.append(item);
+  });
 }
 
 function testApp(){
@@ -172,6 +218,5 @@ if("serviceWorker" in navigator){
   });
 }
 </script>
-
 </body>
 </html>
