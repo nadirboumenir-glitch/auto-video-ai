@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -7,6 +6,7 @@
 <meta name="theme-color" content="#101827">
 <link rel="manifest" href="./manifest.webmanifest">
 <title>AUTO VIDEO AI</title>
+
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#0b1220;color:white;font-family:Arial,sans-serif}
@@ -26,9 +26,11 @@ select{background:#0b1220;color:white;border:1px solid #475569;max-width:100%}
 #script-output{white-space:pre-wrap;line-height:1.7;color:#e2e8f0;background:#0b1220;padding:14px;border-radius:10px;overflow-wrap:anywhere}
 </style>
 </head>
+
 <body>
 <header>🚀 AUTO VIDEO AI</header>
 <main>
+
 <h1>⚽ FOOTBALL ZONE</h1>
 <p>Centre de pilotage football international.</p>
 
@@ -54,9 +56,8 @@ select{background:#0b1220;color:white;border:1px solid #475569;max-width:100%}
 
 <div class="card">
 <h2>✍️ AUTO SCRIPT AI</h2>
-<p>Sélectionne un sujet dans le classement, puis prépare ton script.</p>
+<p>Choisis un sujet et prépare ton script.</p>
 
-<label for="script-language">Langue du script :</label><br>
 <select id="script-language">
 <option value="fr">Français</option>
 <option value="en">English</option>
@@ -68,12 +69,33 @@ select{background:#0b1220;color:white;border:1px solid #475569;max-width:100%}
 <button onclick="copyScript()">Copier le script</button>
 
 <h3>Script vidéo</h3>
-<div id="script-output">Sélectionne un sujet dans AUTO VIRAL OPTIMIZER pour commencer.</div>
+<div id="script-output">Sélectionne un sujet pour commencer.</div>
+</div>
+
+<div class="card">
+<h2>🎙️ AUTO VOICE AI</h2>
+<p>Transforme ton script en narration audio avec les voix disponibles sur ton téléphone.</p>
+
+<label for="voice-choice">Voix disponible :</label><br>
+<select id="voice-choice">
+<option value="">Chargement des voix...</option>
+</select>
+
+<br>
+<label for="voice-speed">Vitesse de narration :</label>
+<p id="speed-value">1.0</p>
+<input id="voice-speed" type="range" min="0.7" max="1.3" step="0.1" value="1"
+style="width:100%" oninput="showSpeed()">
+
+<br>
+<button onclick="speakScript()">▶ Écouter la narration</button>
+<button onclick="stopVoice()">⏹ Arrêter</button>
+<p id="voice-status">En attente du script.</p>
 </div>
 
 <div class="card">
 <h2>🎬 AUTO VIDEO GENERATOR</h2>
-<p>Création des vidéos, voix et montage : prochaine étape d'intégration.</p>
+<p>Création des vidéos et montage : prochaine étape d'intégration.</p>
 </div>
 
 <div class="card">
@@ -87,6 +109,7 @@ select{background:#0b1220;color:white;border:1px solid #475569;max-width:100%}
 <p id="system-status">Application ouverte.</p>
 <button onclick="testApp()">Tester l'application</button>
 </div>
+
 </main>
 
 <script>
@@ -149,10 +172,13 @@ async function loadRadar(){
     articles.slice(0,20).forEach(article=>{
       const item=document.createElement("div");
       item.className="article";
+
       const title=document.createElement("p");
       title.textContent=article.title||"Actualité sans titre";
+
       const source=document.createElement("small");
       source.textContent="Source : "+(article.source||"Inconnue");
+
       item.append(title,source);
 
       if(article.url&&/^https?:\/\//i.test(article.url)){
@@ -163,6 +189,7 @@ async function loadRadar(){
         link.textContent="Lire l'article ↗";
         item.append(link);
       }
+
       stories.append(item);
     });
 
@@ -182,9 +209,9 @@ function optimize(){
     return;
   }
 
-  rankedArticles=articles.map(article=>{
-    return {...article,...scoreArticle(article)};
-  }).sort((a,b)=>b.score-a.score).slice(0,20);
+  rankedArticles=articles.map(article=>({
+    ...article,...scoreArticle(article)
+  })).sort((a,b)=>b.score-a.score).slice(0,20);
 
   status.textContent=rankedArticles.length+" sujets classés.";
 
@@ -208,33 +235,29 @@ function optimize(){
 
     const choose=document.createElement("button");
     choose.textContent="Choisir ce sujet";
-    choose.addEventListener("click",()=>selectTopic(article));
+    choose.onclick=()=>selectTopic(article);
 
     item.append(rank,title,score,tags,document.createElement("br"),choose);
-
-    if(article.url&&/^https?:\/\//i.test(article.url)){
-      const link=document.createElement("a");
-      link.href=article.url;
-      link.target="_blank";
-      link.rel="noopener noreferrer";
-      link.textContent="Lire la source ↗";
-      item.append(link);
-    }
     output.append(item);
   });
 }
 
 function selectTopic(article){
   selectedArticle=article;
+
   document.getElementById("selected-topic").textContent=
     "Sujet sélectionné : "+article.title;
+
   document.getElementById("script-output").textContent=
     "Sujet prêt. Choisis la langue et appuie sur Générer le script.";
+
+  document.getElementById("voice-status").textContent=
+    "Génère d'abord ton script.";
 }
 
 function generateScript(){
   if(!selectedArticle){
-    alert("Choisis d'abord un sujet dans le classement.");
+    alert("Choisis d'abord un sujet.");
     return;
   }
 
@@ -244,8 +267,7 @@ function generateScript(){
   let script="";
 
   if(language==="fr"){
-    script=
-`TITRE
+    script=`TITRE
 ${topic}
 
 ACCROCHE — 0 à 3 secondes
@@ -254,33 +276,23 @@ Une actualité football à ne pas manquer !
 NARRATION
 Aujourd'hui, nous nous intéressons à cette actualité : ${topic}.
 
-C'est un sujet qui mérite toute notre attention.
-Pour comprendre ce qui se passe, il faut vérifier les informations et consulter les sources disponibles.
+C'est un sujet qui mérite notre attention.
+Il faut vérifier les informations et consulter les sources disponibles avant de tirer des conclusions.
 
-Voici la question : quelles seront les conséquences de cette actualité pour le football ?
-
-SOUS-TITRES
-Une actualité football à ne pas manquer !
-${topic}
-Quelles seront les conséquences ?
+Que va-t-il se passer ensuite ?
 
 APPEL À L'ACTION
-Donne ton avis en commentaire et partage cette vidéo avec les passionnés de football !
-
-DESCRIPTION
-Découvre notre analyse de cette actualité football.
-Informations à vérifier avant publication.
+Donne ton avis en commentaire et partage cette vidéo !
 
 HASHTAGS
-#Football #Foot #ActualitésFootball #FootballZone
+#Football #ActualitésFootball #FootballZone
 
 SOURCE À VÉRIFIER
 ${source}`;
   }
 
   if(language==="en"){
-    script=
-`TITLE
+    script=`TITLE
 ${topic}
 
 HOOK — 0 to 3 seconds
@@ -289,22 +301,13 @@ Football fans, here's a story you should know!
 NARRATION
 Today, we're looking at this football story: ${topic}.
 
-It's a topic worth following.
-Before drawing conclusions, check the available information and original sources.
+This topic deserves attention.
+Check the available information and original sources before drawing conclusions.
 
-The big question is: what could this mean for football?
-
-SUBTITLES
-A football story you should know!
-${topic}
 What happens next?
 
 CALL TO ACTION
-Share your opinion in the comments and share this video with football fans!
-
-DESCRIPTION
-Discover our look at this football story.
-Verify all information before publishing.
+Share your opinion in the comments!
 
 HASHTAGS
 #Football #Soccer #FootballNews #FootballZone
@@ -314,32 +317,22 @@ ${source}`;
   }
 
   if(language==="ar"){
-    script=
-`العنوان
+    script=`العنوان
 ${topic}
 
-المقدمة — أول 3 ثوانٍ
+المقدمة
 خبر كروي يستحق المتابعة!
 
 التعليق الصوتي
 اليوم نسلط الضوء على هذا الخبر الكروي: ${topic}.
 
-إنه موضوع يستحق الاهتمام والمتابعة.
-قبل استخلاص النتائج، يجب التأكد من المعلومات والرجوع إلى المصادر الأصلية.
+هذا الموضوع يستحق الاهتمام.
+يجب التحقق من المعلومات والرجوع إلى المصادر الأصلية قبل استخلاص النتائج.
 
-والسؤال المطروح: ما تأثير هذا الخبر على كرة القدم؟
-
-الترجمة على الشاشة
-خبر كروي يستحق المتابعة!
-${topic}
 ماذا سيحدث بعد ذلك؟
 
 دعوة للتفاعل
-اكتب رأيك في التعليقات وشارك الفيديو مع محبي كرة القدم!
-
-الوصف
-تابعوا معنا هذا الموضوع الكروي.
-يجب التحقق من المعلومات قبل النشر.
+اكتب رأيك في التعليقات وشارك الفيديو!
 
 الوسوم
 #كرة_القدم #أخبار_الكرة #FootballZone
@@ -349,10 +342,13 @@ ${source}`;
   }
 
   document.getElementById("script-output").textContent=script;
+  document.getElementById("voice-status").textContent=
+    "Script prêt pour la narration.";
 }
 
 async function copyScript(){
   const text=document.getElementById("script-output").textContent;
+
   if(!selectedArticle||text.startsWith("Sélectionne")||text.startsWith("Sujet prêt")){
     alert("Génère d'abord un script.");
     return;
@@ -362,13 +358,99 @@ async function copyScript(){
     await navigator.clipboard.writeText(text);
     alert("Script copié !");
   }catch(error){
-    alert("Copie non disponible sur ce navigateur. Sélectionne le texte pour le copier.");
+    alert("Copie indisponible. Sélectionne le texte pour le copier.");
+  }
+}
+
+function loadVoices(){
+  const selector=document.getElementById("voice-choice");
+  if(!("speechSynthesis" in window)){
+    selector.innerHTML='<option value="">Synthèse vocale non disponible</option>';
+    document.getElementById("voice-status").textContent=
+      "Ton navigateur ne prend pas en charge la synthèse vocale.";
+    return;
+  }
+
+  const voices=speechSynthesis.getVoices();
+  selector.replaceChildren();
+
+  if(!voices.length){
+    selector.innerHTML='<option value="">Aucune voix détectée pour le moment</option>';
+    return;
+  }
+
+  voices.forEach((voice,index)=>{
+    const option=document.createElement("option");
+    option.value=index;
+    option.textContent=voice.name+" ("+voice.lang+")";
+    selector.append(option);
+  });
+
+  document.getElementById("voice-status").textContent=
+    voices.length+" voix disponibles sur ton téléphone.";
+}
+
+function showSpeed(){
+  document.getElementById("speed-value").textContent=
+    document.getElementById("voice-speed").value;
+}
+
+function speakScript(){
+  if(!("speechSynthesis" in window)){
+    alert("La synthèse vocale n'est pas disponible dans ce navigateur.");
+    return;
+  }
+
+  const text=document.getElementById("script-output").textContent;
+
+  if(!selectedArticle||text.startsWith("Sélectionne")||text.startsWith("Sujet prêt")){
+    alert("Génère d'abord un script.");
+    return;
+  }
+
+  const voices=speechSynthesis.getVoices();
+  const choice=document.getElementById("voice-choice").value;
+  const utterance=new SpeechSynthesisUtterance(text);
+
+  if(choice!==""&&voices[Number(choice)]){
+    utterance.voice=voices[Number(choice)];
+    utterance.lang=voices[Number(choice)].lang;
+  }else{
+    const language=document.getElementById("script-language").value;
+    utterance.lang=language==="fr"?"fr-FR":language==="en"?"en-US":"ar";
+  }
+
+  utterance.rate=Number(document.getElementById("voice-speed").value);
+  utterance.onstart=()=>{
+    document.getElementById("voice-status").textContent="Narration en cours...";
+  };
+  utterance.onend=()=>{
+    document.getElementById("voice-status").textContent="Narration terminée.";
+  };
+  utterance.onerror=()=>{
+    document.getElementById("voice-status").textContent=
+      "Lecture impossible. Essaie une autre voix.";
+  };
+
+  speechSynthesis.cancel();
+  speechSynthesis.speak(utterance);
+}
+
+function stopVoice(){
+  if("speechSynthesis" in window){
+    speechSynthesis.cancel();
+    document.getElementById("voice-status").textContent="Narration arrêtée.";
   }
 }
 
 function testApp(){
   document.getElementById("system-status").textContent=
     "FOOTBALL ZONE fonctionne en mode démonstration.";
+}
+
+if("speechSynthesis" in window){
+  loadVoices();
+  speechSynthesis.onvoiceschanged=loadVoices;
 }
 
 loadRadar();
