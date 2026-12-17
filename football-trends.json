@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T19:52:33.562875+00:00",
+  "updated_at": "2026-12-17T20:56:26.719308+00:00",
   "stories": [
     {
       "source": "BBC",
@@ -113,18 +113,23 @@
     },
     {
       "source": "Guardian",
+      "title": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
+      "url": "https://www.theguardian.com/football/2026/dec/17/rb-leipzig-ready-block-january-move-arsenal-antonio-nusa"
+    },
+    {
+      "source": "Guardian",
       "title": "Police called after masked man invades Bayern Munich’s training ground",
       "url": "https://www.theguardian.com/football/2026/dec/17/police-called-after-masked-man-invades-bayern-munichs-training-ground"
     },
     {
       "source": "Guardian",
-      "title": "Paul Ince charged with assaulting a police officer and motoring offences",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/17/paul-ince-charged-with-assaulting-a-police-officer-and-motoring-offences"
+      "title": "‘Football was the one that I was willing to take all the risks for’: Brad Friedel on his long path to Shrewsbury",
+      "url": "https://www.theguardian.com/football/2026/dec/17/brad-friedel-shrewsbury-career-interview"
     },
     {
       "source": "Guardian",
-      "title": "‘Football was the one that I was willing to take all the risks for’: Brad Friedel on his long path to Shrewsbury",
-      "url": "https://www.theguardian.com/football/2026/dec/17/brad-friedel-shrewsbury-career-interview"
+      "title": "Paul Ince charged with assaulting a police officer and motoring offences",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/17/paul-ince-charged-with-assaulting-a-police-officer-and-motoring-offences"
     },
     {
       "source": "Guardian",
@@ -135,11 +140,6 @@
       "source": "Guardian",
       "title": "Manchester United playing the right tune to be the Premier League’s Christmas No 20 | Max Rushden",
       "url": "https://www.theguardian.com/football/2026/dec/17/manchester-united-premier-league-christmas-bottom-table-mauricio-pochettino"
-    },
-    {
-      "source": "Guardian",
-      "title": "Wenger to ignore break clause and stay at Fifa after criticising Infantino plan",
-      "url": "https://www.theguardian.com/football/2026/dec/17/arsene-wenger-to-stay-at-fifa-break-clause-contract-gianni-infantino"
     },
     {
       "source": "Guardian",
@@ -178,6 +178,11 @@
     },
     {
       "source": "Guardian",
+      "title": "Wenger to ignore break clause and stay at Fifa after criticising Infantino plan",
+      "url": "https://www.theguardian.com/football/2026/dec/17/arsene-wenger-to-stay-at-fifa-break-clause-contract-gianni-infantino"
+    },
+    {
+      "source": "Guardian",
       "title": "Willie Johnston obituary",
       "url": "https://www.theguardian.com/football/2026/dec/17/willie-johnston-obituary"
     },
@@ -195,11 +200,6 @@
       "source": "Guardian",
       "title": "Newcastle confirm plan to leave St James’ Park for new £1.3bn Leazes Park stadium",
       "url": "https://www.theguardian.com/football/2026/dec/16/newcastle-plan-new-stadium-leave-st-james-park-1bn-leazes-park"
-    },
-    {
-      "source": "Guardian",
-      "title": "Some football clubs have looked to profit from associated charities, report claims",
-      "url": "https://www.theguardian.com/football/2026/dec/16/some-football-clubs-have-looked-to-profit-from-associated-charities-report-claims"
     }
   ]
 }
