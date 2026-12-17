@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-12-17T11:55:04.621312+00:00",
+  "updated_at": "2026-12-17T13:19:29.540189+00:00",
   "stories": [
+    {
+      "source": "BBC",
+      "title": "England's World Cup group stage TV picks revealed",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq4gnnez1928o?at_medium=RSS&at_campaign=rss"
+    },
     {
       "source": "BBC",
       "title": "Will Sheikh Mansour be forced to sell Man City?",
@@ -15,6 +20,16 @@
       "source": "BBC",
       "title": "The evolution of Arsenal - what is the next step for Arteta?",
       "url": "https://www.bbc.co.uk/sport/football/articles/cqvg2jnmw42no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
+      "title": "Ipswich boss O'Neil's future uncertain ahead of Brighton clash",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjwy55pln6yko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
+      "title": "Fletcher has 'lot of potential' despite lack of United minutes",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqevrr0mgnj7o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
@@ -68,13 +83,13 @@
     },
     {
       "source": "BBC",
-      "title": "Fifa to revamp Peace Prize after Trump controversy",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm0ev00gwz47o?at_medium=RSS&at_campaign=rss"
+      "title": "Chelsea ease past OH Leuven to reach Champions League quarter-finals",
+      "url": "https://www.bbc.co.uk/sport/football/videos/crn800443g1yo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
-      "title": "Chelsea ease past OH Leuven to reach Champions League quarter-finals",
-      "url": "https://www.bbc.co.uk/sport/football/videos/crn800443g1yo?at_medium=RSS&at_campaign=rss"
+      "title": "Russo scores hat-trick as Arsenal thrash Inter",
+      "url": "https://www.bbc.co.uk/sport/articles/ck7822nvnxq8o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
@@ -87,24 +102,14 @@
       "url": "https://www.bbc.co.uk/sport/football/videos/c98r7440xzgyo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "source": "BBC",
-      "title": "Two big mistakes cost Spurs in defeat by Hull - De Zerbi ",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmkg5xp2r0wxo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "Kane is crowned BBC's Sports Personality of the Year",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cwz0kz3gjlp5o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "Man Utd target Schlotterbeck move - Thursday's gossip",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cx62pyme4d35o?at_medium=RSS&at_campaign=rss"
+      "source": "Guardian",
+      "title": "The Football Daily Christmas Awards 2026",
+      "url": "https://www.theguardian.com/football/2026/dec/17/the-football-daily-christmas-awards-2026"
     },
     {
       "source": "Guardian",
-      "title": "Wenger to ignore break clause and stay at Fifa after criticising Infantino plan",
-      "url": "https://www.theguardian.com/football/2026/dec/17/arsene-wenger-to-stay-at-fifa-break-clause-contract-gianni-infantino"
+      "title": "Manchester United playing the right tune to be the Premier League’s Christmas No 20 | Max Rushden",
+      "url": "https://www.theguardian.com/football/2026/dec/17/manchester-united-premier-league-christmas-bottom-table-mauricio-pochettino"
     },
     {
       "source": "Guardian",
@@ -113,13 +118,13 @@
     },
     {
       "source": "Guardian",
-      "title": "Muñoz at the double as Liverpool sweep aside Bournemouth to reach Carabao Cup semis",
-      "url": "https://www.theguardian.com/football/2026/dec/16/liverpool-bournemouth-carabao-cup-quarter-final-match-report"
+      "title": "Wenger to ignore break clause and stay at Fifa after criticising Infantino plan",
+      "url": "https://www.theguardian.com/football/2026/dec/17/arsene-wenger-to-stay-at-fifa-break-clause-contract-gianni-infantino"
     },
     {
       "source": "Guardian",
-      "title": "‘It’s chalk and cheese … David v Goliath’: Fleetwood hunt another Carabao Cup giantkilling",
-      "url": "https://www.theguardian.com/football/2026/dec/17/fleetwood-hunt-another-carabao-cup-giantkilling-everton"
+      "title": "From brain surgery to WSL comeback: Lenna Gunning-Williams’s rapid return for Spurs",
+      "url": "https://www.theguardian.com/football/2026/dec/17/lenna-gunning-williams-interview-moving-the-goalposts"
     },
     {
       "source": "Guardian",
@@ -128,23 +133,18 @@
     },
     {
       "source": "Guardian",
+      "title": "‘It’s chalk and cheese … David v Goliath’: Fleetwood hunt another Carabao Cup giantkilling",
+      "url": "https://www.theguardian.com/football/2026/dec/17/fleetwood-hunt-another-carabao-cup-giantkilling-everton"
+    },
+    {
+      "source": "Guardian",
+      "title": "Muñoz at the double as Liverpool sweep aside Bournemouth to reach Carabao Cup semis",
+      "url": "https://www.theguardian.com/football/2026/dec/16/liverpool-bournemouth-carabao-cup-quarter-final-match-report"
+    },
+    {
+      "source": "Guardian",
       "title": "Arsenal Women agree deal to take Nick Cushing from Denver Summit as head coach",
       "url": "https://www.theguardian.com/football/2026/dec/16/arsenal-women-nick-cushing-head-coach-denver-summit"
-    },
-    {
-      "source": "Guardian",
-      "title": "Shaw helps see off Austria Vienna but Manchester City must settle for WCL playoffs",
-      "url": "https://www.theguardian.com/football/2026/dec/16/manchester-city-austria-vienna-womens-champions-league-match-report"
-    },
-    {
-      "source": "Guardian",
-      "title": "Newcastle confirm plan to leave St James’ Park for new £1.3bn Leazes Park stadium",
-      "url": "https://www.theguardian.com/football/2026/dec/16/newcastle-plan-new-stadium-leave-st-james-park-1bn-leazes-park"
-    },
-    {
-      "source": "Guardian",
-      "title": "Some football clubs have looked to profit from associated charities, report claims",
-      "url": "https://www.theguardian.com/football/2026/dec/16/some-football-clubs-have-looked-to-profit-from-associated-charities-report-claims"
     },
     {
       "source": "Guardian",
@@ -178,6 +178,16 @@
     },
     {
       "source": "Guardian",
+      "title": "Newcastle confirm plan to leave St James’ Park for new £1.3bn Leazes Park stadium",
+      "url": "https://www.theguardian.com/football/2026/dec/16/newcastle-plan-new-stadium-leave-st-james-park-1bn-leazes-park"
+    },
+    {
+      "source": "Guardian",
+      "title": "Some football clubs have looked to profit from associated charities, report claims",
+      "url": "https://www.theguardian.com/football/2026/dec/16/some-football-clubs-have-looked-to-profit-from-associated-charities-report-claims"
+    },
+    {
+      "source": "Guardian",
       "title": "Arsenal won Premier League in 2025-26 despite heading top-tier injury table",
       "url": "https://www.theguardian.com/football/2026/dec/16/arsenal-won-premier-league-despite-also-heading-injury-table"
     },
@@ -190,16 +200,6 @@
       "source": "Guardian",
       "title": "Pochettino’s horse racing venture revives Manchester United’s Rock Of Gibraltar ghosts",
       "url": "https://www.theguardian.com/football/2026/dec/16/mauricio-pochettino-horse-racing-bug-rock-of-gibraltar-manchester-united-fans"
-    },
-    {
-      "source": "Guardian",
-      "title": "West Ham co-owner David Sullivan faces new sexual misconduct claims",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/16/west-ham-co-owner-david-sullivan-sexual-misconduct-claims"
-    },
-    {
-      "source": "Guardian",
-      "title": "Prince William claims Premier League financial rules are ‘not fit for purpose’",
-      "url": "https://www.theguardian.com/football/2026/dec/15/prince-william-claims-premier-league-financial-rules-are-not-fit-for-purpose"
     }
   ]
 }
