@@ -55,12 +55,12 @@
       <p class="sub">Génération d'un script de narration à partir du sujet.</p>
       <div class="row">
         <div class="field"><label class="note" for="script-lang">Langue</label>
-          <select id="script-lang" onchange="generateScript()">
+          <select id="script-lang" onchange="regenerateIfUntouched()">
             <option value="fr">Français</option><option value="en">English</option><option value="ar">العربية الفصحى</option><option value="dz">Darija algérienne</option>
           </select>
         </div>
         <div class="field"><label class="note" for="script-length">Durée</label>
-          <select id="script-length" onchange="generateScript()"><option value="short">30 secondes</option><option value="medium" selected>60 secondes</option><option value="long">90 secondes</option></select>
+          <select id="script-length" onchange="regenerateIfUntouched()"><option value="short">30 secondes</option><option value="medium" selected>60 secondes</option><option value="long">90 secondes</option></select>
         </div>
       </div>
       <div class="row" style="margin-top:9px"><button onclick="generateScript()">Générer le script</button><button class="secondary" onclick="copyScript()">Copier</button></div>
@@ -133,7 +133,7 @@ async function loadRadar() {
     const response = await fetch("./football-trends.json?t=" + Date.now(), {cache:"no-store"});
     if (!response.ok) throw new Error("Fichier indisponible (" + response.status + ")");
     const data = await response.json();
-    const items = Array.isArray(data) ? data : (data.articles || data.trends || data.items || []);
+    const items = Array.isArray(data) ? data : (data.stories || data.articles || data.trends || data.items || []);
     if (!items.length) {
       list.innerHTML = '<p class="note">Aucune tendance trouvée. Vérifie le workflow GitHub Actions et le fichier football-trends.json.</p>';
       status.textContent = "Fichier chargé, aucune actualité.";
@@ -155,6 +155,11 @@ async function loadRadar() {
   }
 }
 
+function hasWord(text, word) {
+  const esc = word.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  return new RegExp("(^|[^\\p{L}])" + esc + "([^\\p{L}]|$)", "u").test(text);
+}
+
 function scoreTopic() {
   const topic = $("topic").value.trim();
   if (!topic) { $("score-result").textContent = "Saisis d'abord un sujet."; return; }
@@ -162,16 +167,23 @@ function scoreTopic() {
   const terms = {
     star: ["mbappé","messi","ronaldo","haaland","vinicius","salah","benzema","neymar"],
     club: ["real madrid","barcelone","barcelona","manchester","psg","liverpool","arsenal","maroc","algérie"],
-    emotion: ["choc","incroyable","scandale","officiel","urgent","surprise","historique","incroyable","explose"],
+    emotion: ["choc","incroyable","scandale","officiel","urgent","surprise","historique","explose"],
     action: ["transfert","blessure","finale","but","victoire","défaite","limogé","signe","départ","record"]
   };
   let score = 35;
-  Object.values(terms).forEach((words, i) => { if (words.some(word => lower.includes(word))) score += [18,14,13,12][i]; });
+  Object.values(terms).forEach((words, i) => { if (words.some(word => hasWord(lower, word))) score += [18,14,13,12][i]; });
   if (topic.length > 35) score += 5;
   if (topic.includes("?") || topic.includes("!")) score += 3;
   score = Math.min(95, score);
   const level = score >= 80 ? "Très fort potentiel" : score >= 65 ? "Bon potentiel" : score >= 50 ? "Potentiel moyen" : "À retravailler";
-  $("score-result").innerHTML = '<span class="score">' + score + '/100 · ' + level + '</span><br><span class="note">Score heuristique indicatif : vérifie l'actualité, l'intérêt du public et l'originalité avant publication.</span>';
+  $("score-result").innerHTML = '<span class="score">' + score + '/100 · ' + level + '</span><br><span class="note">Score heuristique indicatif : vérifie l’actualité, l’intérêt du public et l’originalité avant publication.</span>';
+}
+
+let lastGenerated = "";
+function regenerateIfUntouched() {
+  const current = $("script-output").value;
+  if (!current.trim() || current === lastGenerated) generateScript();
+  else $("script-status").textContent = "Script modifié à la main conservé. Clique sur « Générer le script » pour le remplacer.";
 }
 
 function generateScript() {
@@ -180,15 +192,16 @@ function generateScript() {
   const length = $("script-length").value;
   const duration = length === "short" ? 30 : length === "long" ? 90 : 60;
   const scripts = {
-    fr: `Voici ce qu'il faut retenir sur ${topic}.\\n\\nLe sujet fait parler les supporters et pourrait avoir des conséquences importantes pour la suite. Mais attention : il faut distinguer les informations confirmées des rumeurs.\\n\\nPour bien comprendre, suivons les faits, le contexte et les prochaines étapes. Une annonce officielle ou une nouvelle déclaration pourrait encore changer la situation.\\n\\nEt toi, qu'en penses-tu ? Donne ton avis en commentaire et abonne-toi pour suivre toute l'actualité du football.`,
-    en: `Here is what you need to know about ${topic}.\\n\\nFans are talking about this story, and it could have important consequences. But remember to separate confirmed information from rumours.\\n\\nLet's look at the facts, the context and what could happen next. An official statement or a new development may still change the situation.\\n\\nWhat do you think? Share your opinion in the comments and follow us for more football updates.`,
-    ar: `إليكم أهم ما يجب معرفته حول ${topic}.\\n\\nهذا الموضوع يثير اهتمام جماهير كرة القدم وقد تكون له انعكاسات مهمة. لكن يجب دائماً التمييز بين المعلومات المؤكدة والشائعات.\\n\\nدعونا نتابع الحقائق والسياق وما يمكن أن يحدث لاحقاً. وقد يغيّر أي إعلان رسمي جديد مجرى الأحداث.\\n\\nما رأيكم؟ شاركونا آراءكم في التعليقات وتابعونا لمعرفة آخر أخبار كرة القدم.`,
-    dz: `هادي أهم التفاصيل حول ${topic}.\\n\\nالموضوع راهو داير النقاش بين جماهير الكرة، وممكن تكون عندو تأثيرات مهمة. بصح لازم نفرقو بين الخبر المؤكد والإشاعة.\\n\\nنتبعو الحقائق والسياق وواش ممكن يصرا من بعد. أي تصريح رسمي جديد يقدر يبدل الأمور.\\n\\nواش رايكم؟ خليولنا رأيكم في التعليقات وتابعونا باش توصلكم آخر أخبار الكرة.`
+    fr: `Voici ce qu'il faut retenir sur ${topic}.\n\nLe sujet fait parler les supporters et pourrait avoir des conséquences importantes pour la suite. Mais attention : il faut distinguer les informations confirmées des rumeurs.\n\nPour bien comprendre, suivons les faits, le contexte et les prochaines étapes. Une annonce officielle ou une nouvelle déclaration pourrait encore changer la situation.\n\nEt toi, qu'en penses-tu ? Donne ton avis en commentaire et abonne-toi pour suivre toute l'actualité du football.`,
+    en: `Here is what you need to know about ${topic}.\n\nFans are talking about this story, and it could have important consequences. But remember to separate confirmed information from rumours.\n\nLet's look at the facts, the context and what could happen next. An official statement or a new development may still change the situation.\n\nWhat do you think? Share your opinion in the comments and follow us for more football updates.`,
+    ar: `إليكم أهم ما يجب معرفته حول ${topic}.\n\nهذا الموضوع يثير اهتمام جماهير كرة القدم وقد تكون له انعكاسات مهمة. لكن يجب دائماً التمييز بين المعلومات المؤكدة والشائعات.\n\nدعونا نتابع الحقائق والسياق وما يمكن أن يحدث لاحقاً. وقد يغيّر أي إعلان رسمي جديد مجرى الأحداث.\n\nما رأيكم؟ شاركونا آراءكم في التعليقات وتابعونا لمعرفة آخر أخبار كرة القدم.`,
+    dz: `هادي أهم التفاصيل حول ${topic}.\n\nالموضوع راهو داير النقاش بين جماهير الكرة، وممكن تكون عندو تأثيرات مهمة. بصح لازم نفرقو بين الخبر المؤكد والإشاعة.\n\nنتبعو الحقائق والسياق وواش ممكن يصرا من بعد. أي تصريح رسمي جديد يقدر يبدل الأمور.\n\nواش رايكم؟ خليولنا رأيكم في التعليقات وتابعونا باش توصلكم آخر أخبار الكرة.`
   };
   let text = scripts[lang] || scripts.fr;
-  if (duration === 30) text = text.split("\\n\\n").slice(0,3).join("\\n\\n");
-  if (duration === 90) text += lang === "en" ? "\\n\\nWe will keep following this story and bring you verified updates as they become available." : lang === "ar" ? "\\n\\nسنواصل متابعة هذا الملف ونوافيكم بكل جديد مؤكد." : lang === "dz" ? "\\n\\nنبقاو نتابعو هاد القضية ونجيبو لكم كل جديد مؤكد." : "\\n\\nNous continuerons à suivre ce dossier et à vous apporter les informations vérifiées.";
+  if (duration === 30) text = text.split("\n\n").slice(0,3).join("\n\n");
+  if (duration === 90) text += lang === "en" ? "\n\nWe will keep following this story and bring you verified updates as they become available." : lang === "ar" ? "\n\nسنواصل متابعة هذا الملف ونوافيكم بكل جديد مؤكد." : lang === "dz" ? "\n\nنبقاو نتابعو هاد القضية ونجيبو لكم كل جديد مؤكد." : "\n\nNous continuerons à suivre ce dossier et à vous apporter les informations vérifiées.";
   $("script-output").value = text;
+  lastGenerated = text;
   $("script-status").textContent = "Script généré · durée cible approximative : " + duration + " secondes. Relis et vérifie les faits avant publication.";
 }
 
@@ -280,10 +293,10 @@ function exportSRT() {
     const clean = part.trim();
     if (!clean) return;
     const duration = Math.max(1.5, clean.split(/\s+/).length / 2.5);
-    lines.push((i+1) + "\\n" + stamp(seconds) + " --> " + stamp(seconds+duration) + "\\n" + clean);
+    lines.push((i+1) + "\n" + stamp(seconds) + " --> " + stamp(seconds+duration) + "\n" + clean);
     seconds += duration;
   });
-  downloadBlob(new Blob([lines.join("\\n\\n")], {type:"text/plain;charset=utf-8"}), "sous-titres.srt");
+  downloadBlob(new Blob([lines.join("\n\n")], {type:"text/plain;charset=utf-8"}), "sous-titres.srt");
   $("voice-status").textContent = "Fichier SRT téléchargé. Synchronisation estimée, à ajuster au montage.";
 }
 
@@ -308,7 +321,7 @@ async function startRecording() {
     recorder.ondataavailable = event => { if (event.data && event.data.size) recordedChunks.push(event.data); };
     recorder.onstop = () => {
       const blob = new Blob(recordedChunks, {type:recorder.mimeType || "audio/webm"});
-    
+      downloadBlob(blob, "enregistrement.webm");
       stream.getTracks().forEach(track => track.stop());
       $("rec-status").textContent = "Enregistrement terminé et téléchargé.";
       $("rec-start").disabled = false;
