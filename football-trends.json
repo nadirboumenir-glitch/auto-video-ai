@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T23:47:10.639095+00:00",
+  "updated_at": "2026-12-18T01:21:32.555725+00:00",
   "stories": [
     {
       "source": "BBC",
@@ -103,6 +103,11 @@
     },
     {
       "source": "Guardian",
+      "title": "Premier League: 10 things to look out for this weekend",
+      "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-10-things-to-look-out-for-this-weekend"
+    },
+    {
+      "source": "Guardian",
       "title": "Barry at the double as dominant Everton end Fleetwood’s Carabao Cup adventure",
       "url": "https://www.theguardian.com/football/2026/dec/17/fleetwood-everton-carabao-cup-quarter-final-match-report"
     },
@@ -113,13 +118,13 @@
     },
     {
       "source": "Guardian",
-      "title": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
-      "url": "https://www.theguardian.com/football/2026/dec/17/rb-leipzig-ready-block-january-move-arsenal-antonio-nusa"
+      "title": "‘Football was the one that I was willing to take all the risks for’: Brad Friedel on his long path to Shrewsbury",
+      "url": "https://www.theguardian.com/football/2026/dec/17/brad-friedel-shrewsbury-career-interview"
     },
     {
       "source": "Guardian",
-      "title": "‘Football was the one that I was willing to take all the risks for’: Brad Friedel on his long path to Shrewsbury",
-      "url": "https://www.theguardian.com/football/2026/dec/17/brad-friedel-shrewsbury-career-interview"
+      "title": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
+      "url": "https://www.theguardian.com/football/2026/dec/17/rb-leipzig-ready-block-january-move-arsenal-antonio-nusa"
     },
     {
       "source": "Guardian",
@@ -138,23 +143,18 @@
     },
     {
       "source": "Guardian",
-      "title": "Manchester United playing the right tune to be the Premier League’s Christmas No 20 | Max Rushden",
-      "url": "https://www.theguardian.com/football/2026/dec/17/manchester-united-premier-league-christmas-bottom-table-mauricio-pochettino"
-    },
-    {
-      "source": "Guardian",
       "title": "The Football Daily Christmas Awards 2026",
       "url": "https://www.theguardian.com/football/2026/dec/17/the-football-daily-christmas-awards-2026"
     },
     {
       "source": "Guardian",
-      "title": "From brain surgery to WSL comeback: Lenna Gunning-Williams’s rapid return for Spurs",
-      "url": "https://www.theguardian.com/football/2026/dec/17/lenna-gunning-williams-interview-moving-the-goalposts"
+      "title": "Manchester United playing the right tune to be the Premier League’s Christmas No 20 | Max Rushden",
+      "url": "https://www.theguardian.com/football/2026/dec/17/manchester-united-premier-league-christmas-bottom-table-mauricio-pochettino"
     },
     {
       "source": "Guardian",
-      "title": "How young defenders and wide areas will define MLS Cup for the Whitecaps and Revolution",
-      "url": "https://www.theguardian.com/football/2026/dec/17/mls-cup-three-factors"
+      "title": "From brain surgery to WSL comeback: Lenna Gunning-Williams’s rapid return for Spurs",
+      "url": "https://www.theguardian.com/football/2026/dec/17/lenna-gunning-williams-interview-moving-the-goalposts"
     },
     {
       "source": "Guardian",
