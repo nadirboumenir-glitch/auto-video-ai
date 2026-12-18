@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T05:57:18.133441+00:00",
+  "updated_at": "2026-12-18T07:26:20.902724+00:00",
   "stories": [
     {
       "source": "BBC",
@@ -13,8 +13,23 @@
     },
     {
       "source": "BBC",
+      "title": "Sutton's predictions v Mr Blobby & The Wild Things",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck9870ey46d1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
       "title": "Fan protests, relegation fears - Lazio are Serie A's surprise leaders",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
+      "title": "Time to buy Chelsea attackers? FPL gameweek 16 dilemmas",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c8vg22q2z269o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
+      "title": "Who am I? Plus today's other quizzes",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cklyww39400zo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
@@ -33,18 +48,13 @@
     },
     {
       "source": "BBC",
-      "title": "Sutton's predictions v Mr Blobby & The Wild Things",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck9870ey46d1o?at_medium=RSS&at_campaign=rss"
+      "title": "Man Utd target defender Simakan - Friday's gossip",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm9d77xzz644o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
       "title": "Netflix wins US rights for 2030 & 2034 World Cups",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "Man Utd target defender Simakan - Friday's gossip",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm9d77xzz644o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
@@ -60,16 +70,6 @@
       "source": "BBC",
       "title": "Earps saves five penalties in London City shootout win",
       "url": "https://www.bbc.co.uk/sport/football/articles/c623jjm2lgy8o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "Ipswich boss O'Neil's future uncertain before Brighton match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjwy55pln6yko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "The evolution of Arsenal - what is the next step for Arteta?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqvg2jnmw42no?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
@@ -98,8 +98,8 @@
     },
     {
       "source": "BBC",
-      "title": "Belgian FA considers legal action against Fifa over Balogun",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crlyee33l4x1o?at_medium=RSS&at_campaign=rss"
+      "title": "Ipswich boss O'Neil's future uncertain before Brighton match",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjwy55pln6yko?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "Guardian",
@@ -118,16 +118,6 @@
     },
     {
       "source": "Guardian",
-      "title": "‘Football was the one that I was willing to take all the risks for’: Brad Friedel on his long path to Shrewsbury",
-      "url": "https://www.theguardian.com/football/2026/dec/17/brad-friedel-shrewsbury-career-interview"
-    },
-    {
-      "source": "Guardian",
-      "title": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
-      "url": "https://www.theguardian.com/football/2026/dec/17/rb-leipzig-ready-block-january-move-arsenal-antonio-nusa"
-    },
-    {
-      "source": "Guardian",
       "title": "Paul Ince charged with assaulting a police officer and motoring offences",
       "url": "https://www.theguardian.com/uk-news/2026/dec/17/paul-ince-charged-with-assaulting-a-police-officer-and-motoring-offences"
     },
@@ -138,8 +128,18 @@
     },
     {
       "source": "Guardian",
+      "title": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
+      "url": "https://www.theguardian.com/football/2026/dec/17/rb-leipzig-ready-block-january-move-arsenal-antonio-nusa"
+    },
+    {
+      "source": "Guardian",
       "title": "Manchester United target Al-Nassr’s £45m centre-back Mohamed Simakan",
       "url": "https://www.theguardian.com/football/2026/dec/17/manchester-united-target-al-nassr-mohamed-simakan-transfer"
+    },
+    {
+      "source": "Guardian",
+      "title": "‘Football was the one that I was willing to take all the risks for’: Brad Friedel on his long path to Shrewsbury",
+      "url": "https://www.theguardian.com/football/2026/dec/17/brad-friedel-shrewsbury-career-interview"
     },
     {
       "source": "Guardian",
