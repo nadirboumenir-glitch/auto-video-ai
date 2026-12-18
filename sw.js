@@ -1,8 +1,13 @@
-const CACHE_NAME = "auto-video-ai-v3";
+const CACHE_NAME = "auto-video-ai-v4";
 const FILES = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", event => {
-  event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(FILES)));
+  // Un fichier manquant ne fait plus échouer toute l'installation.
+  event.waitUntil(
+    caches.open(CACHE_NAME).then(cache =>
+      Promise.all(FILES.map(f => cache.add(f).catch(() => {})))
+    )
+  );
   self.skipWaiting();
 });
 
@@ -16,6 +21,13 @@ self.addEventListener("activate", event => {
   );
 });
 
+// Clé de cache sans paramètres (?t=...) pour éviter que le cache grossisse sans fin.
+function cacheKey(request) {
+  const u = new URL(request.url);
+  u.search = "";
+  return u.href;
+}
+
 // Réseau d'abord : les mises à jour arrivent ; le cache sert hors ligne.
 self.addEventListener("fetch", event => {
   if (event.request.method !== "GET") return;
@@ -24,10 +36,10 @@ self.addEventListener("fetch", event => {
       .then(response => {
         if (response.ok && event.request.url.startsWith(self.registration.scope)) {
           const copy = response.clone();
-          event.waitUntil(caches.open(CACHE_NAME).then(c => c.put(event.request, copy)));
+          event.waitUntil(caches.open(CACHE_NAME).then(c => c.put(cacheKey(event.request), copy)));
         }
         return response;
       })
-      .catch(() => caches.match(event.request))
+      .catch(() => caches.match(cacheKey(event.request)))
   );
 });
