@@ -1,564 +1,312 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#101827">
-<link rel="manifest" href="./manifest.webmanifest">
-<title>AUTO VIDEO AI</title>
-<style>
-*{box-sizing:border-box}
-body{margin:0;background:#0b1220;color:white;font-family:Arial,sans-serif}
-header{padding:20px;background:#14243b;font-size:20px;font-weight:bold}
-main{padding:18px}
-h1{color:#55baff}
-h2{font-size:19px}
-p{line-height:1.5;color:#cbd5e1}
-.card{background:#172438;padding:18px;border-radius:14px;margin:15px 0}
-button,select{border:0;border-radius:9px;padding:12px;margin:6px 4px 6px 0}
-button{background:#2778b8;color:white;font-weight:bold}
-button:disabled{opacity:.45}
-select,textarea{background:#0b1220;color:white;border:1px solid #475569;max-width:100%}
-select,input[type=range],textarea,audio{width:100%}
-textarea{min-height:190px;padding:12px;border-radius:10px;font:16px/1.7 Arial,sans-serif}
-label{display:block;margin-top:12px}
-.article{padding:12px 0;border-top:1px solid #334155}
-.article a{display:block;color:#55baff;margin-top:8px}
-.score{color:#62e6a5;font-weight:bold}
-.tag,.note{color:#f5ca72;font-size:13px}
-#subtitle-box{min-height:64px;margin:12px 0;padding:14px;border-radius:10px;background:#000;color:#fff;font-size:20px;font-weight:bold;line-height:1.5;text-align:center;overflow-wrap:anywhere}
-#script-output{white-space:pre-wrap;line-height:1.7;color:#e2e8f0;background:#0b1220;padding:14px;border-radius:10px;overflow-wrap:anywhere}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d18">
+  <meta name="description" content="AUTO VIDEO AI - Football Zone">
+  <title>AUTO VIDEO AI - FOOTBALL ZONE</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <style>
+    :root{color-scheme:dark;--bg:#080d18;--panel:#111a2b;--panel2:#172238;--line:#283750;--txt:#edf3ff;--muted:#9aabc5;--blue:#4388ff;--green:#29c78a;--red:#ff6b75}
+    *{box-sizing:border-box}body{margin:0;background:linear-gradient(160deg,#0b1425,#070b13 60%);color:var(--txt);font-family:Arial,Helvetica,sans-serif;line-height:1.45}
+    main{max-width:900px;margin:auto;padding:18px 14px 60px}.top{text-align:center;padding:18px 8px 22px}.top h1{font-size:clamp(25px,6vw,38px);margin:0 0 5px;letter-spacing:1px}.top p{margin:0;color:var(--muted)}
+    .tag{display:inline-block;margin-top:12px;padding:5px 10px;border:1px solid #2e4569;border-radius:20px;color:#a9c8ff;font-size:12px}
+    .card{background:linear-gradient(145deg,var(--panel),#0e1726);border:1px solid var(--line);border-radius:16px;padding:16px;margin:13px 0;box-shadow:0 8px 24px #0003}
+    h2{font-size:17px;margin:0 0 12px;display:flex;align-items:center;gap:8px}h3{font-size:14px;margin:14px 0 8px}
+    .sub{font-size:12px;color:var(--muted);margin:-5px 0 12px}.row{display:flex;gap:9px;flex-wrap:wrap;align-items:center}
+    input,select,textarea,button{font:inherit}input[type=text],input[type=file],select,textarea{width:100%;background:#091222;color:var(--txt);border:1px solid #30415d;border-radius:10px;padding:11px}
+    textarea{min-height:130px;resize:vertical}button{border:0;border-radius:10px;padding:11px 14px;background:var(--blue);color:white;font-weight:700;cursor:pointer}button.secondary{background:#263650}button.green{background:#16885f}button.red{background:#a83c4a}button:disabled{opacity:.45;cursor:not-allowed}
+    .field{flex:1;min-width:145px}.status{font-size:12px;color:var(--muted);margin-top:9px;white-space:pre-wrap}.good{color:var(--green)}.bad{color:var(--red)}
+    .item{padding:11px 0;border-top:1px solid #26344b}.item:first-child{border-top:0}.item strong{display:block;font-size:14px}.item small{color:var(--muted)}
+    .pill{display:inline-block;background:#1e3558;color:#b9d3ff;border-radius:20px;padding:3px 8px;font-size:11px;margin:4px 4px 0 0}
+    .score{font-weight:bold;color:#8fc2ff}.subtitles{min-height:42px;padding:12px;border-radius:10px;background:#050a12;border:1px solid #26344b;text-align:center;color:#fff;font-size:16px}
+    video{width:100%;max-height:420px;background:#000;border-radius:12px;margin-top:10px}.note{font-size:12px;color:var(--muted);line-height:1.5}.hidden{display:none!important}
+    footer{text-align:center;color:#71829d;font-size:11px;padding:18px}
+    @media(min-width:700px){.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.grid .card{margin:0}.card.full{grid-column:1/-1}}
+  </style>
 </head>
 <body>
-<header>🚀 AUTO VIDEO AI</header>
 <main>
-<h1>⚽ FOOTBALL ZONE</h1>
-<p>Centre de pilotage football international.</p>
+  <header class="top">
+    <h1>AUTO VIDEO AI</h1>
+    <p>FOOTBALL ZONE · Studio de création</p>
+    <span class="tag">VERSION COMPLÈTE · OUTILS LOCAUX</span>
+  </header>
 
-<div class="card">
-<h2>🌍 Langues</h2>
-<p>English · Français · العربية الفصحى · الدارجة الجزائرية</p>
-</div>
+  <section class="card">
+    <h2>⚽ AUTO TREND RADAR</h2>
+    <p class="sub">Actualités football récupérées depuis le fichier football-trends.json du dépôt.</p>
+    <div class="row"><button onclick="loadRadar()">Actualiser les tendances</button><span id="radar-status" class="status">Chargement…</span></div>
+    <div id="trend-list"><p class="note">Les tendances apparaîtront ici.</p></div>
+  </section>
 
-<div class="card">
-<h2>📡 AUTO TREND RADAR</h2>
-<p id="radar-status">Chargement...</p>
-<p id="radar-updated"></p>
-<div id="radar-stories"></div>
-<button onclick="loadRadar()">Actualiser les actualités</button>
-</div>
+  <div class="grid">
+    <section class="card">
+      <h2>📈 AUTO VIRAL OPTIMIZER</h2>
+      <p class="sub">Estimation indicative basée sur les mots-clés du sujet, pas une prédiction de vues.</p>
+      <input id="topic" type="text" placeholder="Ex. : Le transfert de Kylian Mbappé">
+      <div class="row" style="margin-top:9px"><button onclick="scoreTopic()">Analyser le sujet</button></div>
+      <div id="score-result" class="status">Saisis un sujet pour obtenir une estimation.</div>
+    </section>
 
-<div class="card">
-<h2>🧠 AUTO VIRAL OPTIMIZER</h2>
-<p id="optimizer-status">En attente des actualités.</p>
-<div id="top-stories"></div>
-<button onclick="optimize()">Analyser les sujets</button>
-</div>
+    <section class="card">
+      <h2>📝 AUTO SCRIPT AI</h2>
+      <p class="sub">Génération d'un script de narration à partir du sujet.</p>
+      <div class="row">
+        <div class="field"><label class="note" for="script-lang">Langue</label>
+          <select id="script-lang" onchange="generateScript()">
+            <option value="fr">Français</option><option value="en">English</option><option value="ar">العربية الفصحى</option><option value="dz">Darija algérienne</option>
+          </select>
+        </div>
+        <div class="field"><label class="note" for="script-length">Durée</label>
+          <select id="script-length" onchange="generateScript()"><option value="short">30 secondes</option><option value="medium" selected>60 secondes</option><option value="long">90 secondes</option></select>
+        </div>
+      </div>
+      <div class="row" style="margin-top:9px"><button onclick="generateScript()">Générer le script</button><button class="secondary" onclick="copyScript()">Copier</button></div>
+      <textarea id="script-output" placeholder="Le script généré apparaîtra ici…"></textarea>
+      <div id="script-status" class="status"></div>
+    </section>
+  </div>
 
-<div class="card">
-<h2>✍️ AUTO SCRIPT AI</h2>
-<p>Choisis un sujet et prépare ton script.</p>
-<select id="script-language">
-<option value="fr">Français</option>
-<option value="en">English</option>
-<option value="ar">العربية الفصحى</option>
-<option value="dz">الدارجة الجزائرية</option>
-</select>
-<p id="selected-topic">Aucun sujet sélectionné.</p>
-<button onclick="generateScript()">Générer le script</button>
-<button onclick="copyScript()">Copier le script</button>
-<h3>Script vidéo</h3>
-<div id="script-output" dir="auto">Sélectionne un sujet pour commencer.</div>
-</div>
+  <section class="card">
+    <h2>🔊 AUTO VOICE AI</h2>
+    <p class="sub">Lecture vocale avec les voix installées dans le navigateur ou le téléphone.</p>
+    <div class="row">
+      <div class="field"><label class="note" for="voice-select">Voix</label><select id="voice-select"><option value="">Voix par défaut</option></select></div>
+      <div class="field"><label class="note" for="voice-rate">Vitesse : <span id="rate-value">1.0</span></label><input id="voice-rate" type="range" min="0.7" max="1.3" step="0.1" value="1" oninput="showRate()"></div>
+      <div class="field"><label class="note" for="voice-pitch">Tonalité</label><input id="voice-pitch" type="range" min="0.7" max="1.3" step="0.1" value="1"></div>
+    </div>
+    <div class="row" style="margin-top:10px"><button class="green" onclick="speakScript()">▶ Lire le script</button><button class="secondary" onclick="stopVoice()">■ Arrêter</button><button class="secondary" onclick="exportSRT()">Exporter les sous-titres SRT</button></div>
+    <h3>Sous-titres</h3><div id="subtitle-display" class="subtitles">Les sous-titres s'affichent ici pendant la narration.</div>
+    <div id="voice-status" class="status"></div>
+  </section>
 
-<div class="card">
-<h2>🎙️ AUTO VOICE AI</h2>
-<p>Le texte à lire se remplit après « Générer le script ». Tu peux le modifier ou en coller un autre.</p>
-<textarea id="voice-text" dir="auto" placeholder="Texte de la narration" oninput="refreshVoices()"></textarea>
-<label for="voice-language">Langue de lecture</label>
-<select id="voice-language" onchange="refreshVoices()">
-<option value="auto">Détection automatique</option>
-<option value="fr">Français</option>
-<option value="en">English</option>
-<option value="ar">العربية الفصحى</option>
-<option value="dz">الدارجة الجزائرية</option>
-</select>
-<label><input type="checkbox" id="male-first" style="width:auto;margin-right:8px" onchange="saveMale();refreshVoices()">Voix masculine en premier (estimation)</label>
-<label for="voice-choice">Voix détectées sur ce téléphone</label>
-<select id="voice-choice"></select>
-<p class="note" id="voice-note"></p>
-<label for="voice-speed">Vitesse : <span id="speed-value">1.0</span></label>
-<input id="voice-speed" type="range" min="0.7" max="1.3" step="0.1" value="1" oninput="showSpeed()">
-<label for="voice-pitch">Ton : <span id="pitch-value">1.0</span></label>
-<input id="voice-pitch" type="range" min="0.6" max="1.4" step="0.1" value="1" oninput="showSpeed()">
-<button onclick="speakScript()">▶ Écouter la narration</button>
-<button onclick="stopVoice()">⏹ Arrêter</button>
-<p id="voice-status">En attente du script.</p>
-<div id="subtitle-box" dir="auto" aria-live="polite">Les sous-titres s'affichent ici pendant la narration.</div>
-<button onclick="downloadSrt()">⬇ Sous-titres (.srt)</button>
-<p class="note">À l'écran, les sous-titres suivent la vraie lecture de la voix. Le fichier .srt utilise des durées estimées : à recaler au montage.</p>
+  <section class="card">
+    <h2>🎙️ ENREGISTREMENT VOCAL</h2>
+    <p class="sub">Enregistre ta propre narration avec le microphone de l'appareil.</p>
+    <div class="row"><button class="green" id="rec-start" onclick="startRecording()">● Démarrer</button><button class="red" id="rec-stop" onclick="stopRecording()" disabled>■ Arrêter et télécharger</button></div>
+    <div id="rec-status" class="status">Autorisation du microphone demandée au démarrage.</div>
+  </section>
 
-<h3>Enregistrer ma voix (MP3)</h3>
-<p>Lis le texte toi-même : idéal pour la darija. Le MP3 contient ta voix, pas la voix du téléphone.</p>
-<button id="rec-start" onclick="startRecording()">🔴 Enregistrer</button>
-<button id="rec-stop" onclick="stopRecording()" disabled>Terminer</button>
-<p id="rec-status"></p>
-<audio id="rec-player" controls hidden></audio>
-<p><a id="rec-download" hidden style="color:#55baff">⬇ Télécharger le MP3</a></p>
-</div>
+  <section class="card full">
+    <h2>🎬 AUTO VIDEO GENERATOR</h2>
+    <p class="sub">Importe une vidéo réaliste créée avec un service vidéo IA, puis associe-la au sujet et au script de cette application.</p>
+    <label class="note" for="video-file">Choisir une vidéo depuis ton téléphone (MP4, WebM ou MOV)</label>
+    <input id="video-file" type="file" accept="video/mp4,video/webm,video/quicktime,.mp4,.webm,.mov" onchange="importVideo(event)">
+    <video id="video-preview" controls playsinline class="hidden"></video>
+    <div id="video-status" class="status">Aucune vidéo importée.</div>
+    <div class="row" style="margin-top:10px"><button class="secondary" onclick="refreshVideoAssociation()">Actualiser l'association</button><button class="green" id="video-download" onclick="downloadImportedVideo()" disabled>Télécharger la vidéo</button><button class="red" onclick="clearVideo()">Retirer</button></div>
+    <p class="note">Important : cette fonction importe et prévisualise un fichier vidéo. Elle ne génère pas elle-même une vidéo IA et n'envoie pas ton fichier sur un serveur.</p>
+    <div id="video-association" class="status"></div>
+  </section>
 
-<div class="card">
-<h2>🎬 AUTO VIDEO GENERATOR</h2>
-<p>Création des vidéos et montage : prochaine étape d'intégration.</p>
-</div>
+  <section class="card">
+    <h2>🚀 AUTO PUBLISHER</h2>
+    <p class="note">La publication automatique n'est pas activée. Elle nécessite une intégration officielle avec OAuth et les API des plateformes (YouTube, TikTok, Instagram, etc.). Ne colle jamais de mot de passe ni de clé API dans cette page publique.</p>
+    <div class="status">État : publication manuelle uniquement.</div>
+  </section>
 
-<div class="card">
-<h2>📤 AUTO PUBLISHER</h2>
-<p>YouTube · TikTok · Instagram · Facebook</p>
-<p>Publication en attente des connexions officielles.</p>
-</div>
-
-<div class="card">
-<h2>⚙️ État du système</h2>
-<p id="system-status">Application ouverte.</p>
-<button onclick="testApp()">Tester l'application</button>
-</div>
+  <footer>AUTO VIDEO AI · FOOTBALL ZONE · Les fonctions IA externes nécessitent leurs propres services et conditions d'utilisation.</footer>
 </main>
 
 <script>
-let articles=[];
-let rankedArticles=[];
-let selectedArticle=null;
-const $=id=>document.getElementById(id);
+"use strict";
+const $ = id => document.getElementById(id);
+let availableVoices = [];
+let recorder = null;
+let recordedChunks = [];
+let importedVideoURL = null;
+let importedVideoFile = null;
+let subtitleCues = [];
+let activeUtterance = null;
 
-const categories={
-"TRANSFERT":/transfer|transfert|signing|signé|deal|rumour|rumor/i,
-"RÉSULTAT":/win|won|defeat|beat|score|goal|match|victoire|défaite|but|résultat/i,
-"STAR":/messi|ronaldo|mbappé|mbappe|haaland|salah|vinicius|yamal/i,
-"GRAND CLUB":/real madrid|barcelona|barcelone|manchester|liverpool|arsenal|chelsea|bayern|psg|juventus/i,
-"COMPÉTITION":/champions league|world cup|coupe du monde|afcon|can|euros|premier league/i,
-"DÉBAT":/controvers|controverse|debate|débat|referee|arbitre|shock|surprise/i
-};
+function escapeHTML(value) {
+  return String(value ?? "").replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
+}
 
-function scoreArticle(article){
-  const title=article.title||"";
-  let score=25;
-  let tags=[];
-  Object.entries(categories).forEach(([name,pattern])=>{
-    if(pattern.test(title)){
-      score+=name==="STAR"?20:
-             name==="GRAND CLUB"?15:
-             name==="TRANSFERT"?18:
-             name==="COMPÉTITION"?15:
-             name==="DÉBAT"?15:12;
-      tags.push(name);
+async function loadRadar() {
+  const status = $("radar-status");
+  const list = $("trend-list");
+  status.textContent = "Récupération des tendances…";
+  try {
+    const response = await fetch("./football-trends.json?t=" + Date.now(), {cache:"no-store"});
+    if (!response.ok) throw new Error("Fichier indisponible (" + response.status + ")");
+    const data = await response.json();
+    const items = Array.isArray(data) ? data : (data.articles || data.trends || data.items || []);
+    if (!items.length) {
+      list.innerHTML = '<p class="note">Aucune tendance trouvée. Vérifie le workflow GitHub Actions et le fichier football-trends.json.</p>';
+      status.textContent = "Fichier chargé, aucune actualité.";
+      return;
     }
-  });
-  if(/today|latest|breaking|official|confirmed|officially|aujourd'hui|officiel/i.test(title)) score+=10;
-  if(/[!?]/.test(title)) score+=5;
-  if(title.length>=35&&title.length<=120) score+=5;
-  return {score:Math.min(100,score),tags};
-}
-
-async function loadRadar(){
-  const status=$("radar-status");
-  const updated=$("radar-updated");
-  const stories=$("radar-stories");
-  status.textContent="Chargement des actualités...";
-  stories.replaceChildren();
-  try{
-    const response=await fetch("./football-trends.json?t="+Date.now());
-    if(!response.ok) throw new Error("Fichier indisponible");
-    const data=await response.json();
-    articles=Array.isArray(data.stories)?data.stories:[];
-    updated.textContent="Dernière mise à jour : "+
-      (data.updated_at?new Date(data.updated_at).toLocaleString("fr-FR"):"inconnue");
-    status.textContent=articles.length+" actualités récupérées.";
-    articles.slice(0,20).forEach(article=>{
-      const item=document.createElement("div");
-      item.className="article";
-      const title=document.createElement("p");
-      title.textContent=article.title||"Actualité sans titre";
-      const source=document.createElement("small");
-      source.textContent="Source : "+(article.source||"Inconnue");
-      item.append(title,source);
-      if(article.url&&/^https?:\/\//i.test(article.url)){
-        const link=document.createElement("a");
-        link.href=article.url;
-        link.target="_blank";
-        link.rel="noopener noreferrer";
-        link.textContent="Lire l'article ↗";
-        item.append(link);
-      }
-      stories.append(item);
-    });
-    optimize();
-  }catch(error){
-    status.textContent="Actualités indisponibles. Vérifie le fichier football-trends.json.";
+    list.innerHTML = items.slice(0,20).map((item, index) => {
+      const title = item.title || item.name || item.headline || "Actualité sans titre";
+      const source = item.source || item.publisher || item.site || "Source";
+      const date = item.date || item.published || item.pubDate || "";
+      const url = item.url || item.link || "";
+      return '<div class="item"><strong>' + (index+1) + '. ' + escapeHTML(title) + '</strong><small>' + escapeHTML(source) + (date ? " · " + escapeHTML(date) : "") + '</small>' + (url ? '<div><a style="color:#8fc2ff" href="' + escapeHTML(url) + '" target="_blank" rel="noopener">Lire la source</a></div>' : '') + '</div>';
+    }).join("");
+    status.textContent = items.length + " tendance(s) chargée(s).";
+    status.className = "status good";
+  } catch (error) {
+    status.textContent = "Impossible de charger les tendances : " + error.message;
+    status.className = "status bad";
+    list.innerHTML = '<p class="note">Vérifie que football-trends.json existe à la racine du dépôt et que GitHub Pages est à jour.</p>';
   }
 }
 
-function optimize(){
-  const output=$("top-stories");
-  const status=$("optimizer-status");
-  output.replaceChildren();
-  if(!articles.length){
-    status.textContent="Aucune actualité à analyser.";
-    return;
-  }
-  rankedArticles=articles.map(article=>({
-    ...article,...scoreArticle(article)
-  })).sort((a,b)=>b.score-a.score).slice(0,20);
-  status.textContent=rankedArticles.length+" sujets classés.";
-  rankedArticles.forEach((article,index)=>{
-    const item=document.createElement("div");
-    item.className="article";
-    const rank=document.createElement("small");
-    rank.textContent="#"+(index+1)+" · "+(article.source||"Source inconnue");
-    const title=document.createElement("p");
-    title.textContent=article.title;
-    const score=document.createElement("p");
-    score.className="score";
-    score.textContent="Score estimé : "+article.score+"/100";
-    const tags=document.createElement("small");
-    tags.className="tag";
-    tags.textContent=article.tags.length?article.tags.join(" · "):"Sujet général";
-    const choose=document.createElement("button");
-    choose.textContent="Choisir ce sujet";
-    choose.onclick=()=>selectTopic(article);
-    item.append(rank,title,score,tags,document.createElement("br"),choose);
-    output.append(item);
-  });
-}
-
-function selectTopic(article){
-  stopVoice();
-  selectedArticle=article;
-  $("selected-topic").textContent="Sujet sélectionné : "+article.title;
-  $("script-output").textContent=
-    "Sujet prêt. Choisis la langue et appuie sur Générer le script.";
-  $("voice-text").value="";
-  $("voice-status").textContent="Génère d'abord ton script.";
-}
-
-/* Chaque modèle : [titre, accroche, narration, appel, hashtags, source], puis le texte */
-const templates={
-fr:{h:["TITRE","ACCROCHE — 0 à 3 secondes","NARRATION","APPEL À L'ACTION","HASHTAGS","SOURCE À VÉRIFIER"],
-  hook:"Une actualité football à ne pas manquer !",
-  body:t=>`Aujourd'hui, nous nous intéressons à cette actualité : ${t}.\n\nC'est un sujet qui mérite notre attention.\nIl faut vérifier les informations et consulter les sources disponibles avant de tirer des conclusions.\n\nQue va-t-il se passer ensuite ?`,
-  cta:"Donne ton avis en commentaire et partage cette vidéo !",
-  tags:"#Football #ActualitésFootball #FootballZone"},
-en:{h:["TITLE","HOOK — 0 to 3 seconds","NARRATION","CALL TO ACTION","HASHTAGS","SOURCE TO VERIFY"],
-  hook:"Football fans, here's a story you should know!",
-  body:t=>`Today, we're looking at this football story: ${t}.\n\nThis topic deserves attention.\nCheck the available information and original sources before drawing conclusions.\n\nWhat happens next?`,
-  cta:"Share your opinion in the comments!",
-  tags:"#Football #Soccer #FootballNews #FootballZone"},
-ar:{h:["العنوان","المقدمة","التعليق الصوتي","دعوة للتفاعل","الوسوم","المصدر للتحقق"],
-  hook:"خبر كروي يستحق المتابعة!",
-  body:t=>`اليوم نسلط الضوء على هذا الخبر الكروي: ${t}.\n\nهذا الموضوع يستحق الاهتمام.\nيجب التحقق من المعلومات والرجوع إلى المصادر الأصلية قبل استخلاص النتائج.\n\nماذا سيحدث بعد ذلك؟`,
-  cta:"اكتب رأيك في التعليقات وشارك الفيديو!",
-  tags:"#كرة_القدم #أخبار_الكرة #FootballZone"},
-dz:{h:["العنوان","البداية","التعليق","شاركونا","الوسوم","المصدر للتأكد"],
-  hook:"خبر تاع كورة ما لازمش يفوتكم!",
-  body:t=>`اليوم راح نهدرو على هاد الخبر: ${t}.\n\nهاد الموضوع يستاهل نتبعوه.\nلازم نتأكدو من المعلومات ونشوفو المصادر قبل ما نحكمو.\n\nواش راح يصرا من بعد؟`,
-  cta:"قولولنا رايكم في التعليقات وبارطاجيو الفيديو!",
-  tags:"#كرة_القدم #الجزائر #FootballZone"}
-};
-
-function generateScript(){
-  if(!selectedArticle){ alert("Choisis d'abord un sujet."); return; }
-  stopVoice();
-  const language=$("script-language").value;
-  const m=templates[language];
-  const topic=selectedArticle.title;
-  const parts=[topic,m.hook,m.body(topic),m.cta,m.tags,
-    selectedArticle.url||"Source non disponible"];
-  $("script-output").textContent=parts.map((p,i)=>m.h[i]+"\n"+p).join("\n\n");
-  /* La narration ne lit ni les titres de section, ni les hashtags, ni l'URL */
-  $("voice-text").value=[m.hook,m.body(topic),m.cta].join("\n\n");
-  $("voice-language").value=language;
-  refreshVoices();
-  $("voice-status").textContent="Script prêt pour la narration.";
-}
-
-async function copyScript(){
-  const text=$("script-output").textContent;
-  if(!selectedArticle||text.startsWith("Sélectionne")||text.startsWith("Sujet prêt")){
-    alert("Génère d'abord un script.");
-    return;
-  }
-  try{
-    await navigator.clipboard.writeText(text);
-    alert("Script copié !");
-  }catch(error){
-    alert("Copie indisponible. Sélectionne le texte pour le copier.");
-  }
-}
-
-/* ---------- Voix du téléphone ---------- */
-const hasTTS="speechSynthesis" in window;
-const fallbackLang={fr:"fr-FR",en:"en-US",ar:"ar-SA",dz:"ar-DZ"};
-const norm=code=>code.replace(/_/g,"-").toLowerCase();
-const SUB_IDLE="Les sous-titres s'affichent ici pendant la narration.";
-let session=0;
-let currentUtterance=null;
-
-function detectLanguage(text){
-  if(/[\u0600-\u06FF]/.test(text)){
-    return /(^|\s)(واش|راه|راهي|راح|تاع|نتاع|بزاف|كاين|هاد|هاذ|درك|علاش|كيفاش|خاوتي|ماشي)(?=\s|$|[؟!.،])/.test(text)?"dz":"ar";
-  }
-  const count=re=>(text.match(re)||[]).length;
-  const fr=count(/\b(le|la|les|des|une|est|et|pour|avec|dans|sur|ce|cette|nous)\b/gi)+count(/[éèêàçù]/gi);
-  const en=count(/\b(the|is|are|and|for|with|this|that|you|we|of|to)\b/gi);
-  return en>fr?"en":"fr";
-}
-
-function activeLanguage(){
-  const choice=$("voice-language").value;
-  return choice==="auto"?detectLanguage($("voice-text").value):choice;
-}
-
-const maleHints=/\b(male|homme|masculin|hamed|naayf|maged|shakir|tarik|fahed|ahmed|claude|henri|paul|guy|david|mark|george|ryan|thomas|jean|antoine|stefan|daniel|james|alan|aaron|arthur|fred|bob|rishi|oliver)\b/i;
-const femaleHints=/\b(female|femme|féminin|salma|zariyah|hoda|amira|denise|eloise|julie|hortense|aria|jenny|samantha|zira|susan|catherine|sonia|libby|natasha|clara)\b/i;
-function maleScore(v){
-  const n=v.name+" "+v.voiceURI;
-  return maleHints.test(n)?2:femaleHints.test(n)?0:1;
-}
-function saveMale(){
-  try{ localStorage.setItem("avai-male",$("male-first").checked?"1":"0"); }catch(e){}
-}
-function matchingVoices(language){
-  if(!hasTTS) return [];
-  const prefix=language==="dz"?"ar":language;
-  const list=speechSynthesis.getVoices().filter(v=>norm(v.lang).split("-")[0]===prefix);
-  const male=$("male-first");
-  if(male&&male.checked) list.sort((a,b)=>maleScore(b)-maleScore(a));
-  if(language==="dz") list.sort((a,b)=>norm(b.lang).endsWith("dz")-norm(a.lang).endsWith("dz"));
-  return list;
-}
-
-function refreshVoices(){
-  const selector=$("voice-choice");
-  const previous=selector.value;
-  const language=activeLanguage();
-  const list=matchingVoices(language);
-  selector.replaceChildren();
-  selector.add(new Option("Voix par défaut du téléphone",""));
-  list.forEach(v=>selector.add(new Option(v.name+" ("+v.lang+")",v.voiceURI)));
-  if(list.some(v=>v.voiceURI===previous)) selector.value=previous;
-  else if(list.length) selector.value=list[0].voiceURI;
-
-  let note="";
-  if(!hasTTS) note="Ce navigateur n'a pas de synthèse vocale. Ouvre l'application dans Chrome.";
-  else if(!list.length) note="Aucune voix détectée pour cette langue. Tu peux essayer la voix par défaut, installer la langue dans les paramètres Android, ou enregistrer ta voix.";
-  else if(language==="dz"&&!list.some(v=>norm(v.lang).endsWith("dz"))) note="Pas de voix algérienne détectée : une voix arabe de secours lira la darija, avec un autre accent.";
-  $("voice-note").textContent=note;
-  $("voice-text").lang=fallbackLang[language];
-}
-
-/* Chrome peut couper les longs textes : lecture phrase par phrase */
-function splitText(text){
-  const pieces=[];
-  (text.match(/[^.!?؟\n]+[.!?؟]*/g)||[]).forEach(sentence=>{
-    let s=sentence.trim();
-    while(s.length>160){
-      let cut=s.lastIndexOf(" ",160);
-      if(cut<1) cut=160;
-      pieces.push(s.slice(0,cut));
-      s=s.slice(cut).trim();
-    }
-    if(s) pieces.push(s);
-  });
-  return pieces;
-}
-
-function subtitleCues(text){
-  const cues=[];
-  splitText(text).forEach(piece=>{
-    let cur="";
-    piece.split(/\s+/).forEach(w=>{
-      if(cur&&(cur+" "+w).length>42){ cues.push(cur); cur=w; }
-      else cur=(cur+" "+w).trim();
-    });
-    if(cur) cues.push(cur);
-  });
-  return cues;
-}
-function srtTime(sec){
-  const ms=Math.round(sec*1000), p=(n,l=2)=>String(n).padStart(l,"0");
-  return p(Math.floor(ms/3600000))+":"+p(Math.floor(ms%3600000/60000))+":"+p(Math.floor(ms%60000/1000))+","+p(ms%1000,3);
-}
-function downloadSrt(){
-  const cues=subtitleCues($("voice-text").value);
-  if(!cues.length){ alert("Génère un script ou écris un texte."); return; }
-  const cps=14*Number($("voice-speed").value);
-  let t=0.3;
-  const lines=cues.map((cue,i)=>{
-    const end=t+Math.max(1.2,cue.length/cps);
-    const block=(i+1)+"\n"+srtTime(t)+" --> "+srtTime(end)+"\n"+cue+"\n";
-    t=end+0.05;
-    return block;
-  });
-  const blob=new Blob(["\ufeff"+lines.join("\n")],{type:"application/x-subrip;charset=utf-8"});
-  const url=URL.createObjectURL(blob);
-  const a=document.createElement("a");
-  a.href=url; a.download="sous-titres-"+activeLanguage()+"-"+Date.now()+".srt";
-  document.body.append(a); a.click(); a.remove();
-  setTimeout(()=>URL.revokeObjectURL(url),5000);
-  $("voice-status").textContent=cues.length+" sous-titres exportés (durées estimées).";
-}
-
-function showSpeed(){
-  $("speed-value").textContent=Number($("voice-speed").value).toFixed(1);
-  $("pitch-value").textContent=Number($("voice-pitch").value).toFixed(1);
-}
-
-function speakScript(){
-  if(!hasTTS){ alert("La synthèse vocale n'est pas disponible dans ce navigateur."); return; }
-  const pieces=splitText($("voice-text").value);
-  if(!pieces.length){ alert("Génère un script ou écris un texte."); return; }
-  stopVoice();
-  refreshVoices();
-  const run=session;
-  const language=activeLanguage();
-  const voice=speechSynthesis.getVoices().find(v=>v.voiceURI===$("voice-choice").value);
-  let index=0;
-  const next=()=>{
-    if(run!==session) return;
-    if(index>=pieces.length){ $("voice-status").textContent="Narration terminée."; $("subtitle-box").textContent=SUB_IDLE; return; }
-    const text=pieces[index++];
-    const u=new SpeechSynthesisUtterance(text);
-    u.onstart=()=>{ if(run===session) $("subtitle-box").textContent=text; };
-    if(voice){ u.voice=voice; u.lang=voice.lang; }
-    else u.lang=fallbackLang[language];
-    u.rate=Number($("voice-speed").value);
-    u.pitch=Number($("voice-pitch").value);
-    u.onend=next;
-    u.onerror=()=>{
-      if(run===session) $("voice-status").textContent=
-        "Lecture impossible. Essaie une autre voix ou installe la langue.";
-    };
-    currentUtterance=u;
-    $("voice-status").textContent="Narration en cours ("+index+"/"+pieces.length+")...";
-    speechSynthesis.speak(u);
+function scoreTopic() {
+  const topic = $("topic").value.trim();
+  if (!topic) { $("score-result").textContent = "Saisis d'abord un sujet."; return; }
+  const lower = topic.toLowerCase();
+  const terms = {
+    star: ["mbappé","messi","ronaldo","haaland","vinicius","salah","benzema","neymar"],
+    club: ["real madrid","barcelone","barcelona","manchester","psg","liverpool","arsenal","maroc","algérie"],
+    emotion: ["choc","incroyable","scandale","officiel","urgent","surprise","historique","incroyable","explose"],
+    action: ["transfert","blessure","finale","but","victoire","défaite","limogé","signe","départ","record"]
   };
-  next();
+  let score = 35;
+  Object.values(terms).forEach((words, i) => { if (words.some(word => lower.includes(word))) score += [18,14,13,12][i]; });
+  if (topic.length > 35) score += 5;
+  if (topic.includes("?") || topic.includes("!")) score += 3;
+  score = Math.min(95, score);
+  const level = score >= 80 ? "Très fort potentiel" : score >= 65 ? "Bon potentiel" : score >= 50 ? "Potentiel moyen" : "À retravailler";
+  $("score-result").innerHTML = '<span class="score">' + score + '/100 · ' + level + '</span><br><span class="note">Score heuristique indicatif : vérifie l'actualité, l'intérêt du public et l'originalité avant publication.</span>';
 }
 
-function stopVoice(){
-  session++;
-  if(hasTTS){
-    speechSynthesis.cancel();
-    $("voice-status").textContent="Narration arrêtée.";
-    $("subtitle-box").textContent=SUB_IDLE;
+function generateScript() {
+  const topic = $("topic").value.trim() || "l'actualité du football";
+  const lang = $("script-lang").value;
+  const length = $("script-length").value;
+  const duration = length === "short" ? 30 : length === "long" ? 90 : 60;
+  const scripts = {
+    fr: `Voici ce qu'il faut retenir sur ${topic}.\\n\\nLe sujet fait parler les supporters et pourrait avoir des conséquences importantes pour la suite. Mais attention : il faut distinguer les informations confirmées des rumeurs.\\n\\nPour bien comprendre, suivons les faits, le contexte et les prochaines étapes. Une annonce officielle ou une nouvelle déclaration pourrait encore changer la situation.\\n\\nEt toi, qu'en penses-tu ? Donne ton avis en commentaire et abonne-toi pour suivre toute l'actualité du football.`,
+    en: `Here is what you need to know about ${topic}.\\n\\nFans are talking about this story, and it could have important consequences. But remember to separate confirmed information from rumours.\\n\\nLet's look at the facts, the context and what could happen next. An official statement or a new development may still change the situation.\\n\\nWhat do you think? Share your opinion in the comments and follow us for more football updates.`,
+    ar: `إليكم أهم ما يجب معرفته حول ${topic}.\\n\\nهذا الموضوع يثير اهتمام جماهير كرة القدم وقد تكون له انعكاسات مهمة. لكن يجب دائماً التمييز بين المعلومات المؤكدة والشائعات.\\n\\nدعونا نتابع الحقائق والسياق وما يمكن أن يحدث لاحقاً. وقد يغيّر أي إعلان رسمي جديد مجرى الأحداث.\\n\\nما رأيكم؟ شاركونا آراءكم في التعليقات وتابعونا لمعرفة آخر أخبار كرة القدم.`,
+    dz: `هادي أهم التفاصيل حول ${topic}.\\n\\nالموضوع راهو داير النقاش بين جماهير الكرة، وممكن تكون عندو تأثيرات مهمة. بصح لازم نفرقو بين الخبر المؤكد والإشاعة.\\n\\nنتبعو الحقائق والسياق وواش ممكن يصرا من بعد. أي تصريح رسمي جديد يقدر يبدل الأمور.\\n\\nواش رايكم؟ خليولنا رأيكم في التعليقات وتابعونا باش توصلكم آخر أخبار الكرة.`
+  };
+  let text = scripts[lang] || scripts.fr;
+  if (duration === 30) text = text.split("\\n\\n").slice(0,3).join("\\n\\n");
+  if (duration === 90) text += lang === "en" ? "\\n\\nWe will keep following this story and bring you verified updates as they become available." : lang === "ar" ? "\\n\\nسنواصل متابعة هذا الملف ونوافيكم بكل جديد مؤكد." : lang === "dz" ? "\\n\\nنبقاو نتابعو هاد القضية ونجيبو لكم كل جديد مؤكد." : "\\n\\nNous continuerons à suivre ce dossier et à vous apporter les informations vérifiées.";
+  $("script-output").value = text;
+  $("script-status").textContent = "Script généré · durée cible approximative : " + duration + " secondes. Relis et vérifie les faits avant publication.";
+}
+
+async function copyScript() {
+  const text = $("script-output").value;
+  if (!text.trim()) { $("script-status").textContent = "Aucun script à copier."; return; }
+  try {
+    await navigator.clipboard.writeText(text);
+    $("script-status").textContent = "Script copié.";
+  } catch {
+    $("script-output").select();
+    $("script-status").textContent = "Sélectionne le texte puis utilise Copier.";
   }
 }
 
-/* ---------- Enregistrement et MP3 ---------- */
-let recorder=null;
-let mp3Url=null;
-
-function loadMp3Encoder(){
-  if(window.lamejs) return Promise.resolve();
-  return new Promise((resolve,reject)=>{
-    const s=document.createElement("script");
-    s.src="https://cdn.jsdelivr.net/npm/lamejs@1.2.1/lame.min.js";
-    s.onload=resolve;
-    s.onerror=()=>{ s.remove(); reject(new Error("encodeur")); };
-    document.head.append(s);
-  });
-}
-
-async function startRecording(){
-  if(!navigator.mediaDevices||!window.MediaRecorder){
-    $("rec-status").textContent="Enregistrement non disponible dans ce navigateur.";
+function refreshVoices() {
+  if (!("speechSynthesis" in window)) {
+    $("voice-status").textContent = "La synthèse vocale n'est pas prise en charge par ce navigateur.";
     return;
   }
-  stopVoice();
-  $("rec-start").disabled=true;
-  try{
-    const stream=await navigator.mediaDevices.getUserMedia({audio:true});
-    const chunks=[];
-    recorder=new MediaRecorder(stream);
-    recorder.ondataavailable=e=>chunks.push(e.data);
-    recorder.onstop=()=>{
-      stream.getTracks().forEach(t=>t.stop());
-      makeMp3(new Blob(chunks,{type:recorder.mimeType}));
-    };
-    recorder.start();
-    $("rec-stop").disabled=false;
-    $("rec-status").textContent="Enregistrement en cours... Lis ton texte.";
-  }catch(error){
-    $("rec-start").disabled=false;
-    $("rec-status").textContent="Micro inaccessible. Autorise le micro pour ce site dans Chrome.";
-  }
-}
-
-function stopRecording(){
-  $("rec-stop").disabled=true;
-  if(recorder&&recorder.state!=="inactive") recorder.stop();
-}
-
-async function makeMp3(blob){
-  $("rec-status").textContent="Conversion en MP3...";
-  let context;
-  try{
-    await loadMp3Encoder();
-    context=new (window.AudioContext||window.webkitAudioContext)();
-    const audio=await context.decodeAudioData(await blob.arrayBuffer());
-    const input=audio.getChannelData(0);
-    const encoder=new lamejs.Mp3Encoder(1,audio.sampleRate,128);
-    const output=[];
-    for(let i=0;i<input.length;i+=1152){
-      const block=Int16Array.from(input.subarray(i,i+1152),
-        x=>Math.max(-1,Math.min(1,x))*32767);
-      output.push(encoder.encodeBuffer(block));
-      if(i%(1152*200)===0) await new Promise(r=>setTimeout(r));
-    }
-    output.push(encoder.flush());
-    showAudio(new Blob(output,{type:"audio/mpeg"}),"mp3");
-    $("rec-status").textContent="MP3 prêt.";
-  }catch(error){
-    showAudio(blob,blob.type.includes("mp4")?"m4a":"webm");
-    $("rec-status").textContent="Conversion MP3 impossible (vérifie Internet). Ton enregistrement original reste téléchargeable.";
-  }finally{
-    if(context) context.close();
-    $("rec-start").disabled=false;
-  }
-}
-
-function showAudio(blob,extension){
-  if(mp3Url) URL.revokeObjectURL(mp3Url);
-  mp3Url=URL.createObjectURL(blob);
-  const player=$("rec-player"), link=$("rec-download");
-  player.src=mp3Url;
-  player.hidden=false;
-  link.href=mp3Url;
-  link.download="narration-"+Date.now()+"."+extension;
-  link.textContent="⬇ Télécharger le "+extension.toUpperCase();
-  link.hidden=false;
-}
-
-function testApp(){
-  const count=l=>matchingVoices(l).length;
-  $("system-status").textContent=
-    "FOOTBALL ZONE (mode démonstration). Voix détectées : français "+count("fr")+
-    ", anglais "+count("en")+", arabe "+count("ar")+
-    ". Micro : "+(window.MediaRecorder&&navigator.mediaDevices?"compatible":"non compatible")+".";
-}
-
-try{ $("male-first").checked=localStorage.getItem("avai-male")==="1"; }catch(e){}
-refreshVoices();
-if(hasTTS) speechSynthesis.onvoiceschanged=refreshVoices;
-
-loadRadar();
-
-if("serviceWorker" in navigator){
-  window.addEventListener("load",()=>{
-    navigator.serviceWorker.register("./sw.js");
+  availableVoices = speechSynthesis.getVoices();
+  const select = $("voice-select");
+  const previous = select.value;
+  select.innerHTML = '<option value="">Voix par défaut</option>';
+  availableVoices.forEach((voice, index) => {
+    const option = document.createElement("option");
+    option.value = String(index);
+    option.textContent = voice.name + " (" + voice.lang + ")";
+    select.appendChild(option);
   });
+  if (previous && availableVoices[Number(previous)]) select.value = previous;
 }
-</script>
-</body>
-</html>
+function showRate() { $("rate-value").textContent = Number($("voice-rate").value).toFixed(1); }
+function stopVoice() {
+  if ("speechSynthesis" in window) speechSynthesis.cancel();
+  activeUtterance = null;
+  $("subtitle-display").textContent = "Lecture arrêtée.";
+}
+function speakScript() {
+  const text = $("script-output").value.trim();
+  if (!text) { $("voice-status").textContent = "Génère ou écris d'abord un script."; return; }
+  if (!("speechSynthesis" in window)) { $("voice-status").textContent = "Synthèse vocale indisponible sur cet appareil."; return; }
+  speechSynthesis.cancel();
+  const chunks = text.match(/[^.!?؟。]+[.!?؟。]?/g) || [text];
+  subtitleCues = [];
+  let cursor = 0;
+  chunks.forEach(part => {
+    const clean = part.trim();
+    if (clean) {
+      const words = clean.split(/\s+/).length;
+      const duration = Math.max(1.2, words / 2.5);
+      subtitleCues.push({start:cursor,end:cursor+duration,text:clean});
+      cursor += duration;
+    }
+  });
+  const selected = $("voice-select").value;
+  const voice = selected !== "" ? availableVoices[Number(selected)] : null;
+  chunks.filter(part => part.trim()).forEach((part, index, arr) => {
+    const utterance = new SpeechSynthesisUtterance(part.trim());
+    if (voice) utterance.voice = voice;
+    utterance.rate = Number($("voice-rate").value);
+    utterance.pitch = Number($("voice-pitch").value);
+    utterance.onstart = () => { $("subtitle-display").textContent = part.trim(); };
+    utterance.onend = () => {
+      if (index === arr.length - 1) $("subtitle-display").textContent = "Narration terminée.";
+    };
+    utterance.onerror = event => { $("voice-status").textContent = "Erreur vocale : " + event.error; };
+    activeUtterance = utterance;
+    speechSynthesis.speak(utterance);
+  });
+  $("voice-status").textContent = "Lecture en cours. La disponibilité des voix dépend de ton téléphone et de ton navigateur.";
+}
+
+function exportSRT() {
+  const text = $("script-output").value.trim();
+  if (!text) { $("voice-status").textContent = "Aucun script à exporter."; return; }
+  const parts = text.match(/[^.!?؟。]+[.!?؟。]?/g) || [text];
+  let seconds = 0;
+  const lines = [];
+  const stamp = value => {
+    const ms = Math.floor((value % 1) * 1000);
+    const total = Math.floor(value);
+    const h = String(Math.floor(total/3600)).padStart(2,"0");
+    const m = String(Math.floor((total%3600)/60)).padStart(2,"0");
+    const s = String(total%60).padStart(2,"0");
+    return h + ":" + m + ":" + s + "," + String(ms).padStart(3,"0");
+  };
+  parts.forEach((part, i) => {
+    const clean = part.trim();
+    if (!clean) return;
+    const duration = Math.max(1.5, clean.split(/\s+/).length / 2.5);
+    lines.push((i+1) + "\\n" + stamp(seconds) + " --> " + stamp(seconds+duration) + "\\n" + clean);
+    seconds += duration;
+  });
+  downloadBlob(new Blob([lines.join("\\n\\n")], {type:"text/plain;charset=utf-8"}), "sous-titres.srt");
+  $("voice-status").textContent = "Fichier SRT téléchargé. Synchronisation estimée, à ajuster au montage.";
+}
+
+function downloadBlob(blob, filename) {
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url; a.download = filename;
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1500);
+}
+
+async function startRecording() {
+  if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || !window.MediaRecorder) {
+    $("rec-status").textContent = "Enregistrement non disponible dans ce navigateur.";
+    return;
+  }
+  try {
+    const stream = await navigator.mediaDevices.getUserMedia({audio:true});
+    recordedChunks = [];
+    const mime = MediaRecorder.isTypeSupported("audio/webm;codecs=opus") ? "audio/webm;codecs=opus" : "";
+    recorder = new MediaRecorder(stream, mime ? {mimeType:mime} : undefined);
+    recorder.ondataavailable = event => { if (event.data && event.data.size) recordedChunks.push(event.data); };
+    recorder.onstop = () => {
+      const blob = new Blob(recordedChunks, {type:recorder.mimeType || "audio/webm"});
+      downloadBlob(blob, "narration-football-zone.webm");
+ 
