@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T14:09:08.037093+00:00",
+  "updated_at": "2026-12-18T14:59:37.636182+00:00",
   "stories": [
     {
       "source": "BBC",
@@ -103,7 +103,7 @@
     },
     {
       "source": "Guardian",
-      "title": "Women’s Champions League draw; Endrick wants to leave Madrid; Maresca on City transfer business: football – live",
+      "title": "Marseille to play Europa League home games in empty stadium; Endrick seeks Madrid exit; WCL draw: football – live",
       "url": "https://www.theguardian.com/football/live/2026/dec/18/weekend-football-countdown-premier-league-latest-and-more-football-news-live"
     },
     {
@@ -123,13 +123,13 @@
     },
     {
       "source": "Guardian",
-      "title": "‘Football is never linear’: Jaidon Anthony on Hackney cage football, wing play and Brentford",
-      "url": "https://www.theguardian.com/football/2026/dec/18/jaidon-anthony-interview-brentford"
+      "title": "Premier League: 10 things to look out for this weekend",
+      "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-10-things-to-look-out-for-this-weekend"
     },
     {
       "source": "Guardian",
-      "title": "Premier League: 10 things to look out for this weekend",
-      "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-10-things-to-look-out-for-this-weekend"
+      "title": "‘Football is never linear’: Jaidon Anthony on Hackney cage football, wing play and Brentford",
+      "url": "https://www.theguardian.com/football/2026/dec/18/jaidon-anthony-interview-brentford"
     },
     {
       "source": "Guardian",
@@ -178,6 +178,11 @@
     },
     {
       "source": "Guardian",
+      "title": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
+      "url": "https://www.theguardian.com/football/2026/dec/17/rb-leipzig-ready-block-january-move-arsenal-antonio-nusa"
+    },
+    {
+      "source": "Guardian",
       "title": "Panathinaikos 1-1 Brighton, Ajax 1-2 Getafe: Conference League: league phase finale – as it happened",
       "url": "https://www.theguardian.com/football/live/2026/dec/17/conference-league-phase-finale-clockwatch-live-updates"
     },
@@ -195,11 +200,6 @@
       "source": "Guardian",
       "title": "Wenger to ignore break clause and stay at Fifa after criticising Infantino plan",
       "url": "https://www.theguardian.com/football/2026/dec/17/arsene-wenger-to-stay-at-fifa-break-clause-contract-gianni-infantino"
-    },
-    {
-      "source": "Guardian",
-      "title": "Willie Johnston obituary",
-      "url": "https://www.theguardian.com/football/2026/dec/17/willie-johnston-obituary"
     }
   ]
 }
