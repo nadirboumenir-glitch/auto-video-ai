@@ -1,10 +1,15 @@
 {
-  "updated_at": "2026-12-18T09:05:32.534737+00:00",
+  "updated_at": "2026-12-18T10:01:53.396175+00:00",
   "stories": [
     {
       "source": "BBC",
       "title": "'Bring on relegation' - why some Man Utd fans want the drop",
       "url": "https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
+      "title": "Araujo opens up on Barca struggles, sleeping tablets and Reds move",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
@@ -97,14 +102,9 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/cq4gnnez1928o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "source": "BBC",
-      "title": "92 of 92: 'Shambolic' Rotherham struggling to arrest slide",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cme8770r5y50o?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "source": "Guardian",
-      "title": "Premier League: 10 things to look out for this weekend",
-      "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-10-things-to-look-out-for-this-weekend"
+      "title": "Premier League news, Women’s Champions League draw and more: football – live",
+      "url": "https://www.theguardian.com/football/live/2026/dec/18/weekend-football-countdown-premier-league-latest-and-more-football-news-live"
     },
     {
       "source": "Guardian",
@@ -123,6 +123,16 @@
     },
     {
       "source": "Guardian",
+      "title": "Premier League: 10 things to look out for this weekend",
+      "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-10-things-to-look-out-for-this-weekend"
+    },
+    {
+      "source": "Guardian",
+      "title": "‘Leeds was a big learning point’: Jack Harrison on being valued and aiming high in MLS",
+      "url": "https://www.theguardian.com/football/2026/dec/18/jack-harrison-new-england-revolution-mls-cup-leeds"
+    },
+    {
+      "source": "Guardian",
       "title": "Panathinaikos 1-1 Brighton, Ajax 1-2 Getafe: Conference League: league phase finale – as it happened",
       "url": "https://www.theguardian.com/football/live/2026/dec/17/conference-league-phase-finale-clockwatch-live-updates"
     },
@@ -138,11 +148,6 @@
     },
     {
       "source": "Guardian",
-      "title": "Manchester United target Al-Nassr’s £45m centre-back Mohamed Simakan",
-      "url": "https://www.theguardian.com/football/2026/dec/17/manchester-united-target-al-nassr-mohamed-simakan-transfer"
-    },
-    {
-      "source": "Guardian",
       "title": "The Football Daily Christmas Awards 2026",
       "url": "https://www.theguardian.com/football/2026/dec/17/the-football-daily-christmas-awards-2026"
     },
@@ -150,11 +155,6 @@
       "source": "Guardian",
       "title": "‘Football was the one that I was willing to take all the risks for’: Brad Friedel on his long path to Shrewsbury",
       "url": "https://www.theguardian.com/football/2026/dec/17/brad-friedel-shrewsbury-career-interview"
-    },
-    {
-      "source": "Guardian",
-      "title": "From brain surgery to WSL comeback: Lenna Gunning-Williams’s rapid return for Spurs",
-      "url": "https://www.theguardian.com/football/2026/dec/17/lenna-gunning-williams-interview-moving-the-goalposts"
     },
     {
       "source": "Guardian",
@@ -178,6 +178,11 @@
     },
     {
       "source": "Guardian",
+      "title": "Manchester United target Al-Nassr’s £45m centre-back Mohamed Simakan",
+      "url": "https://www.theguardian.com/football/2026/dec/17/manchester-united-target-al-nassr-mohamed-simakan-transfer"
+    },
+    {
+      "source": "Guardian",
       "title": "Police called after masked man invades Bayern Munich’s training ground",
       "url": "https://www.theguardian.com/football/2026/dec/17/police-called-after-masked-man-invades-bayern-munichs-training-ground"
     },
@@ -195,11 +200,6 @@
       "source": "Guardian",
       "title": "‘Decisions were made’: Matt Turner on the dream of winning MLS Cup and his USMNT snubs",
       "url": "https://www.theguardian.com/football/2026/dec/17/matt-turner-interview-mls-cup-usmnt-new-england-revolution"
-    },
-    {
-      "source": "Guardian",
-      "title": "Arsenal Women agree deal to take Nick Cushing from Denver Summit as head coach",
-      "url": "https://www.theguardian.com/football/2026/dec/16/arsenal-women-nick-cushing-head-coach-denver-summit"
     }
   ]
 }
