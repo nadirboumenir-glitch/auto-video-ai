@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T13:15:34.409915+00:00",
+  "updated_at": "2026-12-18T14:09:08.037093+00:00",
   "stories": [
     {
       "source": "BBC",
@@ -43,11 +43,6 @@
     },
     {
       "source": "BBC",
-      "title": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
       "title": "Why the Scottish Premiership is Europe's most entertaining league",
       "url": "https://www.bbc.co.uk/sport/football/articles/crvg26n3p871o?at_medium=RSS&at_campaign=rss"
     },
@@ -60,6 +55,11 @@
       "source": "BBC",
       "title": "Man Utd target defender Simakan - Friday's gossip",
       "url": "https://www.bbc.co.uk/sport/football/articles/cm9d77xzz644o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
+      "title": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
@@ -108,6 +108,21 @@
     },
     {
       "source": "Guardian",
+      "title": "Look back in wonder – but Manchester City museum leaves out certain recent history",
+      "url": "https://www.theguardian.com/football/2026/dec/18/looking-back-in-wonder-manchester-city-museum-comes-with-strings-attached"
+    },
+    {
+      "source": "Guardian",
+      "title": "Premier League news: Pochettino denies United must spend big and backs Rashford",
+      "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-news-manchester-united-city"
+    },
+    {
+      "source": "Guardian",
+      "title": "Nick Cushing may not set pulses raising but is a safe-hands choice for Arsenal | Tom Garry",
+      "url": "https://www.theguardian.com/football/2026/dec/18/nick-cushing-arsenal-women-wsl"
+    },
+    {
+      "source": "Guardian",
       "title": "‘Football is never linear’: Jaidon Anthony on Hackney cage football, wing play and Brentford",
       "url": "https://www.theguardian.com/football/2026/dec/18/jaidon-anthony-interview-brentford"
     },
@@ -115,11 +130,6 @@
       "source": "Guardian",
       "title": "Premier League: 10 things to look out for this weekend",
       "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-10-things-to-look-out-for-this-weekend"
-    },
-    {
-      "source": "Guardian",
-      "title": "Nick Cushing may not set pulses raising but is a safe-hands choice for Arsenal | Tom Garry",
-      "url": "https://www.theguardian.com/football/2026/dec/18/nick-cushing-arsenal-women-wsl"
     },
     {
       "source": "Guardian",
@@ -133,18 +143,8 @@
     },
     {
       "source": "Guardian",
-      "title": "Panathinaikos 1-1 Brighton, Ajax 1-2 Getafe: Conference League: league phase finale – as it happened",
-      "url": "https://www.theguardian.com/football/live/2026/dec/17/conference-league-phase-finale-clockwatch-live-updates"
-    },
-    {
-      "source": "Guardian",
       "title": "Paul Ince charged with assaulting a police officer and motoring offences",
       "url": "https://www.theguardian.com/uk-news/2026/dec/17/paul-ince-charged-with-assaulting-a-police-officer-and-motoring-offences"
-    },
-    {
-      "source": "Guardian",
-      "title": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
-      "url": "https://www.theguardian.com/football/2026/dec/17/rb-leipzig-ready-block-january-move-arsenal-antonio-nusa"
     },
     {
       "source": "Guardian",
@@ -178,6 +178,11 @@
     },
     {
       "source": "Guardian",
+      "title": "Panathinaikos 1-1 Brighton, Ajax 1-2 Getafe: Conference League: league phase finale – as it happened",
+      "url": "https://www.theguardian.com/football/live/2026/dec/17/conference-league-phase-finale-clockwatch-live-updates"
+    },
+    {
+      "source": "Guardian",
       "title": "Manchester United target Al-Nassr’s £45m centre-back Mohamed Simakan",
       "url": "https://www.theguardian.com/football/2026/dec/17/manchester-united-target-al-nassr-mohamed-simakan-transfer"
     },
@@ -195,11 +200,6 @@
       "source": "Guardian",
       "title": "Willie Johnston obituary",
       "url": "https://www.theguardian.com/football/2026/dec/17/willie-johnston-obituary"
-    },
-    {
-      "source": "Guardian",
-      "title": "‘Decisions were made’: Matt Turner on the dream of winning MLS Cup and his USMNT snubs",
-      "url": "https://www.theguardian.com/football/2026/dec/17/matt-turner-interview-mls-cup-usmnt-new-england-revolution"
     }
   ]
 }
