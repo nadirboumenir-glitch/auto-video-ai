@@ -308,5 +308,126 @@ async function startRecording() {
     recorder.ondataavailable = event => { if (event.data && event.data.size) recordedChunks.push(event.data); };
     recorder.onstop = () => {
       const blob = new Blob(recordedChunks, {type:recorder.mimeType || "audio/webm"});
-      downloadBlob(blob, "narration-football-zone.webm");
+    
+      stream.getTracks().forEach(track => track.stop());
+      $("rec-status").textContent = "Enregistrement terminé et téléchargé.";
+      $("rec-start").disabled = false;
+      $("rec-stop").disabled = true;
+    };
+    recorder.start();
+    $("rec-start").disabled = true;
+    $("rec-stop").disabled = false;
+    $("rec-status").textContent = "Enregistrement en cours…";
+  } catch (error) {
+    $("rec-status").textContent = "Impossible d'accéder au microphone : " + error.message;
+  }
+}
+
+function stopRecording() {
+  if (recorder && recorder.state !== "inactive") {
+    recorder.stop();
+  }
+}
+
+function importVideo(event) {
+  const file = event.target.files && event.target.files[0];
+  if (!file) return;
+
+  if (!file.type.startsWith("video/") &&
+      !/\.(mp4|webm|mov)$/i.test(file.name)) {
+    $("video-status").textContent = "Format vidéo non reconnu.";
+    return;
+  }
+
+  if (importedVideoURL) {
+    URL.revokeObjectURL(importedVideoURL);
+  }
+
+  importedVideoFile = file;
+  importedVideoURL = URL.createObjectURL(file);
+
+  const video = $("video-preview");
+  video.pause();
+  video.src = importedVideoURL;
+  video.classList.remove("hidden");
+  video.load();
+
+  $("video-download").disabled = false;
+  $("video-status").textContent = "Vidéo sélectionnée : " + file.name + " — chargement de l'aperçu…";
+  $("video-status").className = "status good";
+
+  video.onloadedmetadata = () => {
+    $("video-status").textContent =
+      "Vidéo importée avec succès : " + file.name +
+      " · Durée : " + Math.round(video.duration) + " secondes.";
+  };
+
+  video.onerror = () => {
+    $("video-status").textContent =
+      "Le fichier est sélectionné, mais son format ne peut pas être lu par ce navigateur.";
+    $("video-status").className = "status bad";
+  };
+
+  refreshVideoAssociation();
+}
+
+function refreshVideoAssociation() {
+  const topic = $("topic").value.trim() || "Aucun sujet renseigné";
+  const script = $("script-output").value.trim();
+
+  $("video-association").textContent =
+    "Sujet associé : " + topic +
+    "\nScript : " + (script ? "Disponible" : "Aucun script généré") +
+    "\nVidéo : " + (importedVideoFile ? importedVideoFile.name : "Aucune vidéo");
+}
+
+function downloadImportedVideo() {
+  if (!importedVideoFile || !importedVideoURL) {
+    $("video-status").textContent = "Aucune vidéo importée.";
+    return;
+  }
+
+  const a = document.createElement("a");
+  a.href = importedVideoURL;
+  a.download = importedVideoFile.name;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+}
+
+function clearVideo() {
+  const video = $("video-preview");
+  video.pause();
+  video.removeAttribute("src");
+  video.load();
+  video.classList.add("hidden");
+
+  if (importedVideoURL) URL.revokeObjectURL(importedVideoURL);
+
+  importedVideoURL = null;
+  importedVideoFile = null;
+  $("video-file").value = "";
+  $("video-download").disabled = true;
+  $("video-status").textContent = "Aucune vidéo importée.";
+  $("video-association").textContent = "";
+}
+
+window.addEventListener("DOMContentLoaded", () => {
+  loadRadar();
+  refreshVoices();
+  showRate();
+  refreshVideoAssociation();
+
+  if ("speechSynthesis" in window) {
+    speechSynthesis.onvoiceschanged = refreshVoices;
+  }
+
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("./sw.js").catch(() => {});
+  }
+});
+</script>
+</body>
+</html>
+
  
