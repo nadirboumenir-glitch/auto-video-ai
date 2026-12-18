@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-12-18T07:26:20.902724+00:00",
+  "updated_at": "2026-12-18T09:05:32.534737+00:00",
   "stories": [
+    {
+      "source": "BBC",
+      "title": "'Bring on relegation' - why some Man Utd fans want the drop",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o?at_medium=RSS&at_campaign=rss"
+    },
     {
       "source": "BBC",
       "title": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
@@ -18,13 +23,18 @@
     },
     {
       "source": "BBC",
-      "title": "Fan protests, relegation fears - Lazio are Serie A's surprise leaders",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss"
+      "title": "Brazil striker Endrick wants to leave Real Madrid",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c64gnn74r9y3o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
-      "title": "Time to buy Chelsea attackers? FPL gameweek 16 dilemmas",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c8vg22q2z269o?at_medium=RSS&at_campaign=rss"
+      "title": "Man Utd target defender Simakan - Friday's gossip",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm9d77xzz644o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
+      "title": "Fan protests, relegation fears - Lazio are Serie A's surprise leaders",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
@@ -33,8 +43,13 @@
     },
     {
       "source": "BBC",
-      "title": "Will Sheikh Mansour be forced to sell Man City?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm20qyn31l4zo?at_medium=RSS&at_campaign=rss"
+      "title": "Time to buy Chelsea attackers? FPL gameweek 16 dilemmas",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c8vg22q2z269o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
+      "title": "Netflix wins US rights for 2030 & 2034 World Cups",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
@@ -48,28 +63,8 @@
     },
     {
       "source": "BBC",
-      "title": "Man Utd target defender Simakan - Friday's gossip",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm9d77xzz644o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "Netflix wins US rights for 2030 & 2034 World Cups",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
       "title": "Edwards in Norwich frame as Canaries assess options",
       "url": "https://www.bbc.co.uk/sport/football/articles/cq2d9ywegdedo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "England's World Cup group stage TV picks revealed",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq4gnnez1928o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "Earps saves five penalties in London City shootout win",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c623jjm2lgy8o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
@@ -98,13 +93,28 @@
     },
     {
       "source": "BBC",
-      "title": "Ipswich boss O'Neil's future uncertain before Brighton match",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjwy55pln6yko?at_medium=RSS&at_campaign=rss"
+      "title": "England's World Cup group stage TV picks revealed",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq4gnnez1928o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
+      "title": "92 of 92: 'Shambolic' Rotherham struggling to arrest slide",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cme8770r5y50o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "Guardian",
       "title": "Premier League: 10 things to look out for this weekend",
       "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-10-things-to-look-out-for-this-weekend"
+    },
+    {
+      "source": "Guardian",
+      "title": "‘Football is never linear’: Jaidon Anthony on Hackney cage football, wing play and Brentford",
+      "url": "https://www.theguardian.com/football/2026/dec/18/jaidon-anthony-interview-brentford"
+    },
+    {
+      "source": "Guardian",
+      "title": "Nick Cushing may not set pulses raising but is a safe-hands choice for Arsenal | Tom Garry",
+      "url": "https://www.theguardian.com/football/2026/dec/18/nick-cushing-arsenal-women-wsl"
     },
     {
       "source": "Guardian",
@@ -123,11 +133,6 @@
     },
     {
       "source": "Guardian",
-      "title": "Police called after masked man invades Bayern Munich’s training ground",
-      "url": "https://www.theguardian.com/football/2026/dec/17/police-called-after-masked-man-invades-bayern-munichs-training-ground"
-    },
-    {
-      "source": "Guardian",
       "title": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
       "url": "https://www.theguardian.com/football/2026/dec/17/rb-leipzig-ready-block-january-move-arsenal-antonio-nusa"
     },
@@ -138,18 +143,13 @@
     },
     {
       "source": "Guardian",
-      "title": "‘Football was the one that I was willing to take all the risks for’: Brad Friedel on his long path to Shrewsbury",
-      "url": "https://www.theguardian.com/football/2026/dec/17/brad-friedel-shrewsbury-career-interview"
-    },
-    {
-      "source": "Guardian",
       "title": "The Football Daily Christmas Awards 2026",
       "url": "https://www.theguardian.com/football/2026/dec/17/the-football-daily-christmas-awards-2026"
     },
     {
       "source": "Guardian",
-      "title": "Manchester United playing the right tune to be the Premier League’s Christmas No 20 | Max Rushden",
-      "url": "https://www.theguardian.com/football/2026/dec/17/manchester-united-premier-league-christmas-bottom-table-mauricio-pochettino"
+      "title": "‘Football was the one that I was willing to take all the risks for’: Brad Friedel on his long path to Shrewsbury",
+      "url": "https://www.theguardian.com/football/2026/dec/17/brad-friedel-shrewsbury-career-interview"
     },
     {
       "source": "Guardian",
@@ -178,6 +178,11 @@
     },
     {
       "source": "Guardian",
+      "title": "Police called after masked man invades Bayern Munich’s training ground",
+      "url": "https://www.theguardian.com/football/2026/dec/17/police-called-after-masked-man-invades-bayern-munichs-training-ground"
+    },
+    {
+      "source": "Guardian",
       "title": "Wenger to ignore break clause and stay at Fifa after criticising Infantino plan",
       "url": "https://www.theguardian.com/football/2026/dec/17/arsene-wenger-to-stay-at-fifa-break-clause-contract-gianni-infantino"
     },
@@ -195,11 +200,6 @@
       "source": "Guardian",
       "title": "Arsenal Women agree deal to take Nick Cushing from Denver Summit as head coach",
       "url": "https://www.theguardian.com/football/2026/dec/16/arsenal-women-nick-cushing-head-coach-denver-summit"
-    },
-    {
-      "source": "Guardian",
-      "title": "Newcastle confirm plan to leave St James’ Park for new £1.3bn Leazes Park stadium",
-      "url": "https://www.theguardian.com/football/2026/dec/16/newcastle-plan-new-stadium-leave-st-james-park-1bn-leazes-park"
     }
   ]
 }
