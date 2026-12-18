@@ -1,5 +1,5 @@
-const CACHE_NAME = "auto-video-ai-v4";
-const FILES = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png"];
+const CACHE_NAME = "auto-video-ai-v6";
+const FILES = ["./", "./index.html", "./style.css", "./app.js", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", event => {
   // Un fichier manquant ne fait plus échouer toute l'installation.
