@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#080d18">
+  <meta name="description" content="AUTO VIDEO AI - Football Zone">
+  <title>AUTO VIDEO AI - FOOTBALL ZONE</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main>
+  <header class="top">
+    <h1>AUTO VIDEO AI</h1>
+    <p>FOOTBALL ZONE · Studio de création</p>
+    <span class="tag">VERSION COMPLÈTE · OUTILS LOCAUX</span><br><button id="install-btn" class="hidden mini" style="margin-top:10px" onclick="installApp()">Installer l’application</button>
+  </header>
+
+  <!-- ONGLET 1 : trouver un sujet -->
+  <div class="tab active" id="tab-radar">
+  <section class="card">
+    <h2>⚽ AUTO TREND RADAR</h2>
+    <p class="sub">Actualités football récupérées depuis le fichier football-trends.json du dépôt.</p>
+    <div class="row"><button onclick="loadRadar()">Actualiser les tendances</button><span id="radar-status" class="status">Chargement…</span></div>
+    <div id="trend-list"><p class="note">Les tendances apparaîtront ici.</p></div>
+  </section>
+  </div>
+
+  <!-- ONGLET 2 : écrire le script -->
+  <div class="tab" id="tab-create"><div class="grid">
+  <section class="card">
+      <h2>📈 AUTO VIRAL OPTIMIZER</h2>
+      <p class="sub">Estimation indicative basée sur les mots-clés du sujet, pas une prédiction de vues.</p>
+      <input id="topic" type="text" placeholder="Ex. : Le transfert de Kylian Mbappé">
+      <div class="row" style="margin-top:9px"><button onclick="scoreTopic()">Analyser le sujet</button></div>
+      <div id="score-result" class="status">Saisis un sujet pour obtenir une estimation.</div>
+    </section>
+  <section class="card">
+      <h2>📝 AUTO SCRIPT AI</h2>
+      <p class="sub">Génération d'un script de narration à partir du sujet.</p>
+      <div class="row">
+        <div class="field"><label class="note" for="script-lang">Langue</label>
+          <select id="script-lang" onchange="regenerateIfUntouched()">
+            <option value="fr">Français</option><option value="en">English</option><option value="ar">العربية الفصحى</option><option value="dz">Darija algérienne</option>
+          </select>
+        </div>
+        <div class="field"><label class="note" for="script-length">Durée</label>
+          <select id="script-length" onchange="regenerateIfUntouched()"><option value="short">30 secondes</option><option value="medium" selected>60 secondes</option><option value="long">90 secondes</option></select>
+        </div>
+      </div>
+      <div class="row" style="margin-top:9px"><button onclick="generateScript()">Générer le script</button><button class="secondary" onclick="copyScript()">Copier</button></div>
+      <textarea id="script-output" placeholder="Le script généré apparaîtra ici…"></textarea>
+      <div id="script-status" class="status"></div>
+    </section>
+  </div></div>
+
+  <!-- ONGLET 3 : voix, micro, vidéo -->
+  <div class="tab" id="tab-studio">
+  <section class="card">
+    <h2>🔊 AUTO VOICE AI</h2>
+    <p class="sub">Lecture vocale avec les voix installées dans le navigateur ou le téléphone.</p>
+    <div class="row">
+      <div class="field"><label class="note" for="voice-select">Voix</label><select id="voice-select"><option value="">Voix par défaut</option></select></div>
+      <div class="field"><label class="note" for="voice-rate">Vitesse : <span id="rate-value">1.0</span></label><input id="voice-rate" type="range" min="0.7" max="1.3" step="0.1" value="1" oninput="showRate()"></div>
+      <div class="field"><label class="note" for="voice-pitch">Tonalité</label><input id="voice-pitch" type="range" min="0.7" max="1.3" step="0.1" value="1"></div>
+    </div>
+    <div class="row" style="margin-top:10px"><button class="green" onclick="speakScript()">▶ Lire le script</button><button class="secondary" onclick="stopVoice()">■ Arrêter</button><button class="secondary" onclick="exportSRT()">Exporter les sous-titres SRT</button></div>
+    <h3>Sous-titres</h3><div id="subtitle-display" class="subtitles">Les sous-titres s'affichent ici pendant la narration.</div>
+    <div id="voice-status" class="status"></div>
+  </section>
+  <section class="card">
+    <h2>🎙️ ENREGISTREMENT VOCAL</h2>
+    <p class="sub">Enregistre ta propre narration avec le microphone de l'appareil.</p>
+    <div class="row"><button class="green" id="rec-start" onclick="startRecording()">● Démarrer</button><button class="red" id="rec-stop" onclick="stopRecording()" disabled>■ Arrêter et télécharger</button></div>
+    <div id="rec-status" class="status">Autorisation du microphone demandée au démarrage.</div>
+  </section>
+  <section class="card full">
+    <h2>🎬 AUTO VIDEO GENERATOR</h2>
+    <p class="sub">Importe une vidéo réaliste créée avec un service vidéo IA, puis associe-la au sujet et au script de cette application.</p>
+    <label class="note" for="video-file">Choisir une vidéo depuis ton téléphone (MP4, WebM ou MOV)</label>
+    <input id="video-file" type="file" accept="video/mp4,video/webm,video/quicktime,.mp4,.webm,.mov" onchange="importVideo(event)">
+    <video id="video-preview" controls playsinline class="hidden"></video>
+    <div id="video-status" class="status">Aucune vidéo importée.</div>
+    <div class="row" style="margin-top:10px"><button class="secondary" onclick="refreshVideoAssociation()">Actualiser l'association</button><button class="green" id="video-download" onclick="downloadImportedVideo()" disabled>Télécharger la vidéo</button><button class="red" onclick="clearVideo()">Retirer</button></div>
+    <p class="note">Important : cette fonction importe et prévisualise un fichier vidéo. Elle ne génère pas elle-même une vidéo IA et n'envoie pas ton fichier sur un serveur.</p>
+    <div id="video-association" class="status"></div>
+  </section>
+  </div>
+
+  <!-- ONGLET 4 : chaînes, validation, publication -->
+  <div class="tab" id="tab-channels">
+  <section class="card full">
+    <h2>📺 CHAÎNES · PACKS · VALIDATION</h2>
+    <p class="sub">Crée un pack (titre, description, hashtags, script) pour une chaîne. Rien n’est publié sans ta validation.</p>
+    <div class="row"><div class="field"><label class="note" for="channel-select">Chaîne du nouveau pack</label><select id="channel-select"></select></div>
+    <div class="field"><label class="note" for="channel-filter">Afficher</label><select id="channel-filter" onchange="renderProjects()"></select></div></div>
+    <div class="row" style="margin-top:9px"><button onclick="createPack()">Créer le pack</button><button class="secondary" onclick="exportProjects()">Exporter (JSON)</button></div>
+    <div id="proj-status" class="status"></div><div id="proj-list"></div>
+  </section>
+  <section class="card full">
+    <h2>🚀 PUBLICATION ASSISTÉE</h2>
+    <p class="note">La publication 100 % automatique n’est pas activée : les API officielles (YouTube, TikTok, Instagram) exigent une connexion OAuth et un serveur, car une clé secrète ne doit jamais être mise dans une page publique. Ici, après ta validation, le pack est copié et la page d’envoi officielle s’ouvre : tu publies toi-même la vidéo.</p>
+  </section>
+  </div>
+
+  <footer>AUTO VIDEO AI · FOOTBALL ZONE · Les fonctions IA externes nécessitent leurs propres services et conditions d'utilisation.</footer>
+</main>
+<nav class="nav" aria-label="Navigation principale"><button id="nav-radar" onclick="showTab('radar')"><span>📡</span>Radar</button><button id="nav-create" onclick="showTab('create')"><span>✍️</span>Créer</button><button id="nav-studio" onclick="showTab('studio')"><span>🎙️</span>Studio</button><button id="nav-channels" onclick="showTab('channels')"><span>📺</span>Chaînes</button></nav>
+<script src="./app.js"></script>
+</body>
+</html>
