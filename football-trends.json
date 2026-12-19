@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-12-19T17:45:42.790661+00:00",
+  "updated_at": "2026-12-19T18:57:45.019683+00:00",
   "stories": [
+    {
+      "source": "BBC",
+      "title": "Donnarumma slips up again to leave questions over Man City keeper",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss"
+    },
     {
       "source": "BBC",
       "title": "Jaissle's improving Newcastle are Premier League's best away team",
@@ -23,6 +28,21 @@
     },
     {
       "source": "BBC",
+      "title": "WSL leaders Chelsea beat gutsy Brighton to extend unbeaten run",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c6wy0kk7epjvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
+      "title": "Earps saves penalty on WSL return in narrow London City win over Villa",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqn4e4803eewo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
+      "title": "Man City 'deserved' to win against 'complicated' Hull - Maresca",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqvg2gekk9v7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
       "title": "Diaz and Upamecano earn Bayern win over Werder Bremen",
       "url": "https://www.bbc.co.uk/sport/football/videos/cr4gngwy0l24o?at_medium=RSS&at_campaign=rss"
     },
@@ -30,21 +50,6 @@
       "source": "BBC",
       "title": "'Irritated and angry' -  Frank's notes reveal player welfare worries",
       "url": "https://www.bbc.co.uk/sport/football/videos/cmlydy6k1512o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "Chelsea ease past OH Leuven to reach Champions League quarter-finals",
-      "url": "https://www.bbc.co.uk/sport/football/videos/crn800443g1yo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "Russo scores hat-trick as Arsenal thrash Inter",
-      "url": "https://www.bbc.co.uk/sport/articles/ck7822nvnxq8o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "Man City put three past Austria Vienna but miss out on top four",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c6pqrrevpzw1o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
@@ -68,18 +73,8 @@
     },
     {
       "source": "BBC",
-      "title": "Football Daily",
-      "url": "https://www.bbc.co.uk/sounds/play/p0ptztml?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
       "title": "Muller and Gauld help Vancouver win first MLS Cup",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "'We wanted to win for Demi' – Tenerife dedicate win to De Miguel",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gnn1g0vz8o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
@@ -98,8 +93,13 @@
     },
     {
       "source": "BBC",
-      "title": "Hull punish Spurs' early errors to extend unbeaten run",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c98r7440xzgyo?at_medium=RSS&at_campaign=rss"
+      "title": "Chelsea ease past OH Leuven to reach Champions League quarter-finals",
+      "url": "https://www.bbc.co.uk/sport/football/videos/crn800443g1yo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
+      "title": "Russo scores hat-trick as Arsenal thrash Inter",
+      "url": "https://www.bbc.co.uk/sport/articles/ck7822nvnxq8o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "Guardian",
@@ -108,17 +108,17 @@
     },
     {
       "source": "Guardian",
-      "title": "Haaland double earns Manchester City win despite late Donnarumma howler",
+      "title": "Haaland double seals Manchester City win against Hull despite Donnarumma howler",
       "url": "https://www.theguardian.com/football/2026/dec/19/manchester-city-hull-premier-league-match-report"
     },
     {
       "source": "Guardian",
-      "title": "Calvert-Lewin double helps Leeds sink Fulham to extend unbeaten home run",
+      "title": "Calvert-Lewin strikes as Leeds punish 10-man Fulham to extend unbeaten home run",
       "url": "https://www.theguardian.com/football/2026/dec/19/leeds-fulham-premier-league-match-report"
     },
     {
       "source": "Guardian",
-      "title": "Sakamoto grabs late point for Coventry to extend Bournemouth’s poor run",
+      "title": "Sakamoto grabs late point for Coventry as Bournemouth’s struggles continue",
       "url": "https://www.theguardian.com/football/2026/dec/19/bournemouth-coventry-premier-league-match-report"
     },
     {
@@ -128,7 +128,7 @@
     },
     {
       "source": "Guardian",
-      "title": "Championship roundup: Ajala banishes West Ham’s away-day blues at Birmingham",
+      "title": "Championship roundup: Boro top at Christmas; Burnley hold Stoke; nine-man Norwich beat Wolves",
       "url": "https://www.theguardian.com/football/2026/dec/19/championship-roundup-birmingham-west-ham-middlesbrough-wolves-stoke"
     },
     {
