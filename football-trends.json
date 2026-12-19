@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T23:47:38.373186+00:00",
+  "updated_at": "2026-12-19T01:20:57.523713+00:00",
   "stories": [
     {
       "source": "BBC",
@@ -103,13 +103,13 @@
     },
     {
       "source": "Guardian",
-      "title": "Dead ball experts: a story of life, death and a football pitch in a park | Barney Ronay",
-      "url": "https://www.theguardian.com/football/2026/dec/18/story-life-death-football-pitch-london-honor-oak-park"
+      "title": "MLS Cup: Vancouver Whitecaps v New England Revolution – live",
+      "url": "https://www.theguardian.com/football/live/2026/dec/18/mls-cup-vancouver-whitecaps-new-england-revolution-live-updates-score"
     },
     {
       "source": "Guardian",
-      "title": "Nick Cushing targets trophies after being appointed Arsenal Women head coach",
-      "url": "https://www.theguardian.com/football/2026/dec/18/nick-cushing-arsenal-women-wsl-womens-super-league"
+      "title": "Dead ball experts: a story of life, death and a football pitch in a park | Barney Ronay",
+      "url": "https://www.theguardian.com/football/2026/dec/18/story-life-death-football-pitch-london-honor-oak-park"
     },
     {
       "source": "Guardian",
@@ -118,8 +118,8 @@
     },
     {
       "source": "Guardian",
-      "title": "USMNT in final stages of hiring Roberto Martínez as next coach",
-      "url": "https://www.theguardian.com/football/2026/dec/18/usmnt-roberto-martinez-coach-hiring"
+      "title": "Nick Cushing targets trophies after being appointed Arsenal Women head coach",
+      "url": "https://www.theguardian.com/football/2026/dec/18/nick-cushing-arsenal-women-wsl-womens-super-league"
     },
     {
       "source": "Guardian",
@@ -178,6 +178,11 @@
     },
     {
       "source": "Guardian",
+      "title": "USMNT in final stages of hiring Roberto Martínez as next coach",
+      "url": "https://www.theguardian.com/football/2026/dec/18/usmnt-roberto-martinez-coach-hiring"
+    },
+    {
+      "source": "Guardian",
       "title": "Netflix has no plans to sub-license games to free US broadcasters amid backlash to World Cup paywall",
       "url": "https://www.theguardian.com/football/2026/dec/18/netflix-fifa-world-cup-paywall-sublicense-tv-rights"
     },
@@ -195,11 +200,6 @@
       "source": "Guardian",
       "title": "Paul Ince charged with assaulting a police officer and motoring offences",
       "url": "https://www.theguardian.com/uk-news/2026/dec/17/paul-ince-charged-with-assaulting-a-police-officer-and-motoring-offences"
-    },
-    {
-      "source": "Guardian",
-      "title": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
-      "url": "https://www.theguardian.com/football/2026/dec/17/rb-leipzig-ready-block-january-move-arsenal-antonio-nusa"
     }
   ]
 }
