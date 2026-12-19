@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T08:55:08.520030+00:00",
+  "updated_at": "2026-12-19T09:52:54.420476+00:00",
   "stories": [
     {
       "source": "BBC",
@@ -103,7 +103,7 @@
     },
     {
       "source": "Guardian",
-      "title": "Liverpoool take on Tottenham as football’s festive season kicks off – matchday live",
+      "title": "Liverpool take on Tottenham as football’s festive season kicks off – matchday live",
       "url": "https://www.theguardian.com/football/live/2026/dec/19/matchday-live-news-updates-premier-league-wsl-efl"
     },
     {
@@ -183,23 +183,23 @@
     },
     {
       "source": "Guardian",
-      "title": "USMNT in final stages of hiring Roberto Martínez as next coach",
-      "url": "https://www.theguardian.com/football/2026/dec/18/usmnt-roberto-martinez-coach-hiring"
-    },
-    {
-      "source": "Guardian",
       "title": "Netflix has no plans to sub-license games to free US broadcasters amid backlash to World Cup paywall",
       "url": "https://www.theguardian.com/football/2026/dec/18/netflix-fifa-world-cup-paywall-sublicense-tv-rights"
     },
     {
       "source": "Guardian",
-      "title": "For Vancouver, MLS Cup is about a history honored – and hopefully continued",
-      "url": "https://www.theguardian.com/football/2026/dec/17/vancouver-whitecaps-revs-mls-cup-bc-place-relocation"
+      "title": "USMNT in final stages of hiring Roberto Martínez as next coach",
+      "url": "https://www.theguardian.com/football/2026/dec/18/usmnt-roberto-martinez-coach-hiring"
     },
     {
       "source": "Guardian",
       "title": "Barry at the double as dominant Everton end Fleetwood’s Carabao Cup adventure",
       "url": "https://www.theguardian.com/football/2026/dec/17/fleetwood-everton-carabao-cup-quarter-final-match-report"
+    },
+    {
+      "source": "Guardian",
+      "title": "For Vancouver, MLS Cup is about a history honored – and hopefully continued",
+      "url": "https://www.theguardian.com/football/2026/dec/17/vancouver-whitecaps-revs-mls-cup-bc-place-relocation"
     }
   ]
 }
