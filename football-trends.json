@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T10:49:57.936271+00:00",
+  "updated_at": "2026-12-19T11:48:57.643089+00:00",
   "stories": [
     {
       "source": "BBC",
@@ -23,13 +23,13 @@
     },
     {
       "source": "BBC",
-      "title": "Chiesa seeking Liverpool exit - Saturday's gossip",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgwpjpypjo?at_medium=RSS&at_campaign=rss"
+      "title": "Who am I? Plus today's other quizzes",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm9q88v15x15o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
-      "title": "Who am I? Plus today's other quizzes",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm9q88v15x15o?at_medium=RSS&at_campaign=rss"
+      "title": "Door 'even more closed' on Endrick exit - Mourinho",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
@@ -45,6 +45,11 @@
       "source": "BBC",
       "title": "Why the Scottish Premiership is Europe's most entertaining league",
       "url": "https://www.bbc.co.uk/sport/football/articles/crvg26n3p871o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
+      "title": "Chiesa seeking Liverpool exit - Saturday's gossip",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgwpjpypjo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
@@ -78,11 +83,6 @@
     },
     {
       "source": "BBC",
-      "title": "Rays of hope in difficult times - what to look out for in the EFL",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6z0kkke9e0xo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
       "title": "Diaz and Upamecano earn Bayern win over Werder Bremen",
       "url": "https://www.bbc.co.uk/sport/football/videos/cr4gngwy0l24o?at_medium=RSS&at_campaign=rss"
     },
@@ -108,6 +108,11 @@
     },
     {
       "source": "Guardian",
+      "title": "Brentford v Newcastle United: Premier League – live",
+      "url": "https://www.theguardian.com/football/live/2026/dec/19/brentford-v-newcastle-united-premier-league-live"
+    },
+    {
+      "source": "Guardian",
       "title": "Xaver Schlager: ‘We train our body every day but we should also train our mind’",
       "url": "https://www.theguardian.com/football/2026/dec/19/xaver-schlager-interview-nottingham-forest-football"
     },
@@ -118,13 +123,13 @@
     },
     {
       "source": "Guardian",
-      "title": "Whitecaps reach the mountaintop with 1-0 win over Revolution in MLS Cup",
-      "url": "https://www.theguardian.com/football/2026/dec/18/mls-cup-vancovuer-whitecaps-new-england-revolution"
+      "title": "Dead ball experts: a story of life, death and a football pitch in a park | Barney Ronay",
+      "url": "https://www.theguardian.com/football/2026/dec/18/story-life-death-football-pitch-london-honor-oak-park"
     },
     {
       "source": "Guardian",
-      "title": "Dead ball experts: a story of life, death and a football pitch in a park | Barney Ronay",
-      "url": "https://www.theguardian.com/football/2026/dec/18/story-life-death-football-pitch-london-honor-oak-park"
+      "title": "Whitecaps reach the mountaintop with 1-0 win over Revolution in MLS Cup",
+      "url": "https://www.theguardian.com/football/2026/dec/18/mls-cup-vancovuer-whitecaps-new-england-revolution"
     },
     {
       "source": "Guardian",
@@ -140,11 +145,6 @@
       "source": "Guardian",
       "title": "‘Dangerous’ Manchester United too good to go down, insists Mikel Arteta",
       "url": "https://www.theguardian.com/football/2026/dec/18/manchester-united-too-good-to-go-down-insists-mikel-arteta-arsenal"
-    },
-    {
-      "source": "Guardian",
-      "title": "Premier League news: Pochettino denies United must spend big and backs Rashford",
-      "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-news-manchester-united-city"
     },
     {
       "source": "Guardian",
@@ -183,6 +183,11 @@
     },
     {
       "source": "Guardian",
+      "title": "Premier League news: Pochettino denies United must spend big and backs Rashford",
+      "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-news-manchester-united-city"
+    },
+    {
+      "source": "Guardian",
       "title": "Netflix has no plans to sub-license games to free US broadcasters amid backlash to World Cup paywall",
       "url": "https://www.theguardian.com/football/2026/dec/18/netflix-fifa-world-cup-paywall-sublicense-tv-rights"
     },
@@ -195,11 +200,6 @@
       "source": "Guardian",
       "title": "Barry at the double as dominant Everton end Fleetwood’s Carabao Cup adventure",
       "url": "https://www.theguardian.com/football/2026/dec/17/fleetwood-everton-carabao-cup-quarter-final-match-report"
-    },
-    {
-      "source": "Guardian",
-      "title": "For Vancouver, MLS Cup is about a history honored – and hopefully continued",
-      "url": "https://www.theguardian.com/football/2026/dec/17/vancouver-whitecaps-revs-mls-cup-bc-place-relocation"
     }
   ]
 }
