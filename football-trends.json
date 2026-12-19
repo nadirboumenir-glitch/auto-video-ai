@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T20:51:18.188336+00:00",
+  "updated_at": "2026-12-19T21:48:26.278654+00:00",
   "stories": [
     {
       "source": "BBC",
@@ -38,7 +38,7 @@
     },
     {
       "source": "BBC",
-      "title": "Steve McClaren takes interim charge of Rotherham after Bruce sacking",
+      "title": "McClaren takes interim charge of Rotherham after Bruce sacking",
       "url": "https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o?at_medium=RSS&at_campaign=rss"
     },
     {
@@ -118,8 +118,8 @@
     },
     {
       "source": "Guardian",
-      "title": "Newcastle hit four to crush Brentford after costly Caoimhín Kelleher red card",
-      "url": "https://www.theguardian.com/football/2026/dec/19/brentford-newcastle-premier-league-match-report"
+      "title": "Ex-England manager Steve McClaren takes interim charge at League Two’s bottom club",
+      "url": "https://www.theguardian.com/football/2026/dec/19/ex-england-manager-steve-mcclaren-takes-interim-charge-at-league-twos-bottom-club"
     },
     {
       "source": "Guardian",
@@ -128,13 +128,13 @@
     },
     {
       "source": "Guardian",
-      "title": "Sakamoto grabs late point for Coventry as Bournemouth’s struggles continue",
-      "url": "https://www.theguardian.com/football/2026/dec/19/bournemouth-coventry-premier-league-match-report"
+      "title": "Newcastle hit four to crush Brentford after costly Caoimhín Kelleher red card",
+      "url": "https://www.theguardian.com/football/2026/dec/19/brentford-newcastle-premier-league-match-report"
     },
     {
       "source": "Guardian",
-      "title": "Championship roundup: Boro top at Christmas; Burnley hold Stoke; nine-man Norwich beat Wolves",
-      "url": "https://www.theguardian.com/football/2026/dec/19/championship-roundup-birmingham-west-ham-middlesbrough-wolves-stoke"
+      "title": "Sakamoto grabs late point for Coventry as Bournemouth’s struggles continue",
+      "url": "https://www.theguardian.com/football/2026/dec/19/bournemouth-coventry-premier-league-match-report"
     },
     {
       "source": "Guardian",
@@ -178,6 +178,11 @@
     },
     {
       "source": "Guardian",
+      "title": "Championship roundup: Boro top at Christmas; Burnley hold Stoke; nine-man Norwich beat Wolves",
+      "url": "https://www.theguardian.com/football/2026/dec/19/championship-roundup-birmingham-west-ham-middlesbrough-wolves-stoke"
+    },
+    {
+      "source": "Guardian",
       "title": "‘Dangerous’ Manchester United too good to go down, insists Mikel Arteta",
       "url": "https://www.theguardian.com/football/2026/dec/18/manchester-united-too-good-to-go-down-insists-mikel-arteta-arsenal"
     },
@@ -195,11 +200,6 @@
       "source": "Guardian",
       "title": "USMNT in final stages of hiring Roberto Martínez as next coach",
       "url": "https://www.theguardian.com/football/2026/dec/18/usmnt-roberto-martinez-coach-hiring"
-    },
-    {
-      "source": "Guardian",
-      "title": "Barry at the double as dominant Everton end Fleetwood’s Carabao Cup adventure",
-      "url": "https://www.theguardian.com/football/2026/dec/17/fleetwood-everton-carabao-cup-quarter-final-match-report"
     }
   ]
 }
