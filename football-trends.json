@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-12-19T16:53:55.995537+00:00",
+  "updated_at": "2026-12-19T17:45:42.790661+00:00",
   "stories": [
+    {
+      "source": "BBC",
+      "title": "Jaissle's improving Newcastle are Premier League's best away team",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e23g8zvxo?at_medium=RSS&at_campaign=rss"
+    },
     {
       "source": "BBC",
       "title": "Fernandez v Cherki - Man City's revolving door at number 10",
@@ -15,21 +20,6 @@
       "source": "BBC",
       "title": "Do Celtic face goalkeeping conundrum for critical spell?",
       "url": "https://www.bbc.co.uk/sport/football/articles/cm2d96wnp87zo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "Chiesa seeking Liverpool exit - Saturday's gossip",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgwpjpypjo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "The people in football with a mission to save lives",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "The future is now? Breaking down Netflix's £3.1bn World Cup swoop",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
@@ -63,13 +53,8 @@
     },
     {
       "source": "BBC",
-      "title": "Who am I? Plus today's other quizzes",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm9q88v15x15o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "Muller and Gauld help Vancouver win first MLS Cup",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss"
+      "title": "The people in football with a mission to save lives",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
@@ -78,8 +63,8 @@
     },
     {
       "source": "BBC",
-      "title": "Frank 'irritated and angry' as Palace face 14 matches in 45 days",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjkgkgwvv9yko?at_medium=RSS&at_campaign=rss"
+      "title": "Why the Scottish Premiership is Europe's most entertaining league",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crvg26n3p871o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
@@ -88,13 +73,13 @@
     },
     {
       "source": "BBC",
-      "title": "Why the Scottish Premiership is Europe's most entertaining league",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crvg26n3p871o?at_medium=RSS&at_campaign=rss"
+      "title": "Muller and Gauld help Vancouver win first MLS Cup",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
-      "title": "Rays of hope in difficult times - what to look out for in the EFL",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6z0kkke9e0xo?at_medium=RSS&at_campaign=rss"
+      "title": "'We wanted to win for Demi' – Tenerife dedicate win to De Miguel",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gnn1g0vz8o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
@@ -102,14 +87,39 @@
       "url": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "source": "Guardian",
-      "title": "Manchester City v Hull, Leeds v Fulham: Premier League, EFL and more – live",
-      "url": "https://www.theguardian.com/football/live/2026/dec/19/manchester-city-hull-leeds-fulham-bournemouth-coventry-premier-league-updates"
+      "source": "BBC",
+      "title": "Who am I? Plus today's other quizzes",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm9q88v15x15o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
+      "title": "Chiesa seeking Liverpool exit - Saturday's gossip",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgwpjpypjo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
+      "title": "Hull punish Spurs' early errors to extend unbeaten run",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c98r7440xzgyo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "Guardian",
       "title": "Liverpool v Tottenham: Premier League – live",
       "url": "https://www.theguardian.com/football/live/2026/dec/19/liverpool-v-tottenham-premier-league-live"
+    },
+    {
+      "source": "Guardian",
+      "title": "Haaland double earns Manchester City win despite late Donnarumma howler",
+      "url": "https://www.theguardian.com/football/2026/dec/19/manchester-city-hull-premier-league-match-report"
+    },
+    {
+      "source": "Guardian",
+      "title": "Calvert-Lewin double helps Leeds sink Fulham to extend unbeaten home run",
+      "url": "https://www.theguardian.com/football/2026/dec/19/leeds-fulham-premier-league-match-report"
+    },
+    {
+      "source": "Guardian",
+      "title": "Sakamoto grabs late point for Coventry to extend Bournemouth’s poor run",
+      "url": "https://www.theguardian.com/football/2026/dec/19/bournemouth-coventry-premier-league-match-report"
     },
     {
       "source": "Guardian",
@@ -123,13 +133,13 @@
     },
     {
       "source": "Guardian",
-      "title": "Mary Earps saves another penalty as London City Lionesses beat Aston Villa",
-      "url": "https://www.theguardian.com/football/2026/dec/19/mary-earps-saves-another-penalty-as-london-city-lionesses-beat-aston-villa"
+      "title": "European football: Afonso Moreira double sends Leverkusen top and puts pressure on Dortmund",
+      "url": "https://www.theguardian.com/football/2026/dec/19/european-football-borussia-dortmund-barcelona-milan-roma-psg"
     },
     {
       "source": "Guardian",
-      "title": "Hearts have free hit at Ibrox as future Blooms and short-termism saps Old Firm",
-      "url": "https://www.theguardian.com/football/2026/dec/19/hearts-free-hit-rangers-tony-bloom"
+      "title": "Mary Earps saves another penalty as London City Lionesses beat Aston Villa",
+      "url": "https://www.theguardian.com/football/2026/dec/19/mary-earps-saves-another-penalty-as-london-city-lionesses-beat-aston-villa"
     },
     {
       "source": "Guardian",
@@ -138,23 +148,13 @@
     },
     {
       "source": "Guardian",
+      "title": "Hearts have free hit at Ibrox as future Blooms and short-termism saps Old Firm",
+      "url": "https://www.theguardian.com/football/2026/dec/19/hearts-free-hit-rangers-tony-bloom"
+    },
+    {
+      "source": "Guardian",
       "title": "Xaver Schlager: ‘We train our body every day but we should also train our mind’",
       "url": "https://www.theguardian.com/football/2026/dec/19/xaver-schlager-interview-nottingham-forest-football"
-    },
-    {
-      "source": "Guardian",
-      "title": "Nick Cushing targets trophies after being appointed Arsenal Women head coach",
-      "url": "https://www.theguardian.com/football/2026/dec/18/nick-cushing-arsenal-women-wsl-womens-super-league"
-    },
-    {
-      "source": "Guardian",
-      "title": "Dead ball experts: a story of life, death and a football pitch in a park | Barney Ronay",
-      "url": "https://www.theguardian.com/football/2026/dec/18/story-life-death-football-pitch-london-honor-oak-park"
-    },
-    {
-      "source": "Guardian",
-      "title": "Look back in wonder – but Manchester City museum leaves out certain recent history",
-      "url": "https://www.theguardian.com/football/2026/dec/18/looking-back-in-wonder-manchester-city-museum-comes-with-strings-attached"
     },
     {
       "source": "Guardian",
@@ -178,28 +178,28 @@
     },
     {
       "source": "Guardian",
-      "title": "European football: Lazio tighten grip on top spot in Serie A after thrashing Frosinone",
-      "url": "https://www.theguardian.com/football/2026/dec/18/europe-lazio-serie-a-frosinone-bundesliga-bayern-munich-werder-bremen"
-    },
-    {
-      "source": "Guardian",
-      "title": "Premier League news: Pochettino denies United must spend big and backs Rashford",
-      "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-news-manchester-united-city"
-    },
-    {
-      "source": "Guardian",
       "title": "‘Dangerous’ Manchester United too good to go down, insists Mikel Arteta",
       "url": "https://www.theguardian.com/football/2026/dec/18/manchester-united-too-good-to-go-down-insists-mikel-arteta-arsenal"
     },
     {
       "source": "Guardian",
-      "title": "Premier League team news: predicted lineups for the weekend action",
-      "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-team-news-predicted-lineups-for-the-weekend-action"
+      "title": "European football: Lazio tighten grip on top spot in Serie A after thrashing Frosinone",
+      "url": "https://www.theguardian.com/football/2026/dec/18/europe-lazio-serie-a-frosinone-bundesliga-bayern-munich-werder-bremen"
     },
     {
       "source": "Guardian",
       "title": "Netflix has no plans to sub-license games to free US broadcasters amid backlash to World Cup paywall",
       "url": "https://www.theguardian.com/football/2026/dec/18/netflix-fifa-world-cup-paywall-sublicense-tv-rights"
+    },
+    {
+      "source": "Guardian",
+      "title": "USMNT in final stages of hiring Roberto Martínez as next coach",
+      "url": "https://www.theguardian.com/football/2026/dec/18/usmnt-roberto-martinez-coach-hiring"
+    },
+    {
+      "source": "Guardian",
+      "title": "Barry at the double as dominant Everton end Fleetwood’s Carabao Cup adventure",
+      "url": "https://www.theguardian.com/football/2026/dec/17/fleetwood-everton-carabao-cup-quarter-final-match-report"
     }
   ]
 }
