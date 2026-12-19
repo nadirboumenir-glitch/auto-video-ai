@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T15:49:12.118521+00:00",
+  "updated_at": "2026-12-19T16:53:55.995537+00:00",
   "stories": [
     {
       "source": "BBC",
@@ -108,6 +108,11 @@
     },
     {
       "source": "Guardian",
+      "title": "Liverpool v Tottenham: Premier League – live",
+      "url": "https://www.theguardian.com/football/live/2026/dec/19/liverpool-v-tottenham-premier-league-live"
+    },
+    {
+      "source": "Guardian",
       "title": "Newcastle hit four to crush Brentford after costly Caoimhín Kelleher red card",
       "url": "https://www.theguardian.com/football/2026/dec/19/brentford-newcastle-premier-league-match-report"
     },
@@ -150,11 +155,6 @@
       "source": "Guardian",
       "title": "Look back in wonder – but Manchester City museum leaves out certain recent history",
       "url": "https://www.theguardian.com/football/2026/dec/18/looking-back-in-wonder-manchester-city-museum-comes-with-strings-attached"
-    },
-    {
-      "source": "Guardian",
-      "title": "Trey Nyoni revels in ‘perfect goal’ as part of rapid rise at Liverpool",
-      "url": "https://www.theguardian.com/football/2026/dec/18/trey-nyoni-rapid-liverpool-rise-puts-pressure-dominik-szoboszlai-ryan-gravenberch"
     },
     {
       "source": "Guardian",
