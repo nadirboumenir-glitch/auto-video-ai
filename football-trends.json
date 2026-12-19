@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T13:05:33.121002+00:00",
+  "updated_at": "2026-12-19T13:53:04.773424+00:00",
   "stories": [
     {
       "source": "BBC",
@@ -108,8 +108,8 @@
     },
     {
       "source": "Guardian",
-      "title": "Xaver Schlager: ‘We train our body every day but we should also train our mind’",
-      "url": "https://www.theguardian.com/football/2026/dec/19/xaver-schlager-interview-nottingham-forest-football"
+      "title": "Manchester City v Hull, Leeds v Fulham: Premier League, EFL and more – live",
+      "url": "https://www.theguardian.com/football/live/2026/dec/19/manchester-city-hull-leeds-fulham-bournemouth-coventry-premier-league-updates"
     },
     {
       "source": "Guardian",
@@ -123,8 +123,8 @@
     },
     {
       "source": "Guardian",
-      "title": "Dead ball experts: a story of life, death and a football pitch in a park | Barney Ronay",
-      "url": "https://www.theguardian.com/football/2026/dec/18/story-life-death-football-pitch-london-honor-oak-park"
+      "title": "Xaver Schlager: ‘We train our body every day but we should also train our mind’",
+      "url": "https://www.theguardian.com/football/2026/dec/19/xaver-schlager-interview-nottingham-forest-football"
     },
     {
       "source": "Guardian",
@@ -138,13 +138,13 @@
     },
     {
       "source": "Guardian",
-      "title": "‘Dangerous’ Manchester United too good to go down, insists Mikel Arteta",
-      "url": "https://www.theguardian.com/football/2026/dec/18/manchester-united-too-good-to-go-down-insists-mikel-arteta-arsenal"
+      "title": "Dead ball experts: a story of life, death and a football pitch in a park | Barney Ronay",
+      "url": "https://www.theguardian.com/football/2026/dec/18/story-life-death-football-pitch-london-honor-oak-park"
     },
     {
       "source": "Guardian",
-      "title": "Premier League news: Pochettino denies United must spend big and backs Rashford",
-      "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-news-manchester-united-city"
+      "title": "‘Dangerous’ Manchester United too good to go down, insists Mikel Arteta",
+      "url": "https://www.theguardian.com/football/2026/dec/18/manchester-united-too-good-to-go-down-insists-mikel-arteta-arsenal"
     },
     {
       "source": "Guardian",
@@ -178,6 +178,11 @@
     },
     {
       "source": "Guardian",
+      "title": "Premier League news: Pochettino denies United must spend big and backs Rashford",
+      "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-news-manchester-united-city"
+    },
+    {
+      "source": "Guardian",
       "title": "Premier League team news: predicted lineups for the weekend action",
       "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-team-news-predicted-lineups-for-the-weekend-action"
     },
@@ -195,11 +200,6 @@
       "source": "Guardian",
       "title": "Barry at the double as dominant Everton end Fleetwood’s Carabao Cup adventure",
       "url": "https://www.theguardian.com/football/2026/dec/17/fleetwood-everton-carabao-cup-quarter-final-match-report"
-    },
-    {
-      "source": "Guardian",
-      "title": "For Vancouver, MLS Cup is about a history honored – and hopefully continued",
-      "url": "https://www.theguardian.com/football/2026/dec/17/vancouver-whitecaps-revs-mls-cup-bc-place-relocation"
     }
   ]
 }
