@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T07:58:07.636586+00:00",
+  "updated_at": "2026-12-19T08:55:08.520030+00:00",
   "stories": [
     {
       "source": "BBC",
@@ -103,6 +103,21 @@
     },
     {
       "source": "Guardian",
+      "title": "Liverpoool take on Tottenham as football’s festive season kicks off – matchday live",
+      "url": "https://www.theguardian.com/football/live/2026/dec/19/matchday-live-news-updates-premier-league-wsl-efl"
+    },
+    {
+      "source": "Guardian",
+      "title": "Xaver Schlager: ‘We train our body every day but we should also train our mind’",
+      "url": "https://www.theguardian.com/football/2026/dec/19/xaver-schlager-interview-nottingham-forest-football"
+    },
+    {
+      "source": "Guardian",
+      "title": "Hearts have free hit at Ibrox as future Blooms and short-termism saps Old Firm",
+      "url": "https://www.theguardian.com/football/2026/dec/19/hearts-free-hit-rangers-tony-bloom"
+    },
+    {
+      "source": "Guardian",
       "title": "Whitecaps reach the mountaintop with 1-0 win over Revolution in MLS Cup",
       "url": "https://www.theguardian.com/football/2026/dec/18/mls-cup-vancovuer-whitecaps-new-england-revolution"
     },
@@ -123,11 +138,6 @@
     },
     {
       "source": "Guardian",
-      "title": "Trey Nyoni revels in ‘perfect goal’ as part of rapid rise at Liverpool",
-      "url": "https://www.theguardian.com/football/2026/dec/18/trey-nyoni-rapid-liverpool-rise-puts-pressure-dominik-szoboszlai-ryan-gravenberch"
-    },
-    {
-      "source": "Guardian",
       "title": "‘Dangerous’ Manchester United too good to go down, insists Mikel Arteta",
       "url": "https://www.theguardian.com/football/2026/dec/18/manchester-united-too-good-to-go-down-insists-mikel-arteta-arsenal"
     },
@@ -138,23 +148,13 @@
     },
     {
       "source": "Guardian",
-      "title": "Premier League team news: predicted lineups for the weekend action",
-      "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-team-news-predicted-lineups-for-the-weekend-action"
-    },
-    {
-      "source": "Guardian",
-      "title": "Premier League: 10 things to look out for this weekend",
-      "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-10-things-to-look-out-for-this-weekend"
-    },
-    {
-      "source": "Guardian",
       "title": "Look back in wonder – but Manchester City museum leaves out certain recent history",
       "url": "https://www.theguardian.com/football/2026/dec/18/looking-back-in-wonder-manchester-city-museum-comes-with-strings-attached"
     },
     {
       "source": "Guardian",
-      "title": "‘Football is never linear’: Jaidon Anthony on Hackney cage football, wing play and Brentford",
-      "url": "https://www.theguardian.com/football/2026/dec/18/jaidon-anthony-interview-brentford"
+      "title": "Trey Nyoni revels in ‘perfect goal’ as part of rapid rise at Liverpool",
+      "url": "https://www.theguardian.com/football/2026/dec/18/trey-nyoni-rapid-liverpool-rise-puts-pressure-dominik-szoboszlai-ryan-gravenberch"
     },
     {
       "source": "Guardian",
@@ -178,6 +178,11 @@
     },
     {
       "source": "Guardian",
+      "title": "Premier League team news: predicted lineups for the weekend action",
+      "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-team-news-predicted-lineups-for-the-weekend-action"
+    },
+    {
+      "source": "Guardian",
       "title": "USMNT in final stages of hiring Roberto Martínez as next coach",
       "url": "https://www.theguardian.com/football/2026/dec/18/usmnt-roberto-martinez-coach-hiring"
     },
@@ -195,11 +200,6 @@
       "source": "Guardian",
       "title": "Barry at the double as dominant Everton end Fleetwood’s Carabao Cup adventure",
       "url": "https://www.theguardian.com/football/2026/dec/17/fleetwood-everton-carabao-cup-quarter-final-match-report"
-    },
-    {
-      "source": "Guardian",
-      "title": "Paul Ince charged with assaulting a police officer and motoring offences",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/17/paul-ince-charged-with-assaulting-a-police-officer-and-motoring-offences"
     }
   ]
 }
