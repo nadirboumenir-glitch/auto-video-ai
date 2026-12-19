@@ -1,11 +1,6 @@
 {
-  "updated_at": "2026-12-19T13:53:04.773424+00:00",
+  "updated_at": "2026-12-19T14:50:01.409665+00:00",
   "stories": [
-    {
-      "source": "BBC",
-      "title": "Door 'even more closed' on Endrick exit - Mourinho",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&at_campaign=rss"
-    },
     {
       "source": "BBC",
       "title": "Fernandez v Cherki - Man City's revolving door at number 10",
@@ -13,8 +8,8 @@
     },
     {
       "source": "BBC",
-      "title": "Sutton's predictions v Mr Blobby & The Wild Things",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck9870ey46d1o?at_medium=RSS&at_campaign=rss"
+      "title": "Door 'even more closed' on Endrick exit - Mourinho",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
@@ -23,43 +18,13 @@
     },
     {
       "source": "BBC",
-      "title": "Who am I? Plus today's other quizzes",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm9q88v15x15o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
       "title": "Do Celtic face goalkeeping conundrum for critical spell?",
       "url": "https://www.bbc.co.uk/sport/football/articles/cm2d96wnp87zo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
-      "title": "Muller and Gauld help Vancouver win first MLS Cup",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
       "title": "The people in football with a mission to save lives",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "The future is now? Breaking down Netflix's £3.1bn World Cup swoop",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "Why the Scottish Premiership is Europe's most entertaining league",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crvg26n3p871o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "Frank 'irritated and angry' as Palace face 14 matches in 45 days",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjkgkgwvv9yko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "Rangers 'deeply concerned' over Rommens penalty denial",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6y808vm2r2zo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
@@ -88,28 +53,63 @@
     },
     {
       "source": "BBC",
+      "title": "The future is now? Breaking down Netflix's £3.1bn World Cup swoop",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
+      "title": "Sutton's predictions v Mr Blobby & The Wild Things",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck9870ey46d1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
+      "title": "Who am I? Plus today's other quizzes",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm9q88v15x15o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
+      "title": "Muller and Gauld help Vancouver win first MLS Cup",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
+      "title": "Rangers 'deeply concerned' over Rommens penalty denial",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6y808vm2r2zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
+      "title": "Frank 'irritated and angry' as Palace face 14 matches in 45 days",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjkgkgwvv9yko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
+      "title": "Football Daily",
+      "url": "https://www.bbc.co.uk/sounds/play/p0ptztml?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
+      "title": "Why the Scottish Premiership is Europe's most entertaining league",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crvg26n3p871o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
+      "title": "Rays of hope in difficult times - what to look out for in the EFL",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6z0kkke9e0xo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
       "title": "Why Arsenal spent £850k to make Cushing head coach",
       "url": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "Arsenal to face PSG in Champions League play-off",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "Guardian",
-      "title": "Brentford v Newcastle United: Premier League – live",
-      "url": "https://www.theguardian.com/football/live/2026/dec/19/brentford-v-newcastle-united-premier-league-live"
     },
     {
       "source": "Guardian",
       "title": "Manchester City v Hull, Leeds v Fulham: Premier League, EFL and more – live",
       "url": "https://www.theguardian.com/football/live/2026/dec/19/manchester-city-hull-leeds-fulham-bournemouth-coventry-premier-league-updates"
+    },
+    {
+      "source": "Guardian",
+      "title": "Newcastle hit four to crush Brentford after costly Caoimhín Kelleher red card",
+      "url": "https://www.theguardian.com/football/2026/dec/19/brentford-newcastle-premier-league-match-report"
     },
     {
       "source": "Guardian",
