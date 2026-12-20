@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T23:44:01.898868+00:00",
+  "updated_at": "2026-12-20T01:17:27.770982+00:00",
   "stories": [
     {
       "source": "BBC",
@@ -83,23 +83,23 @@
     },
     {
       "source": "BBC",
+      "title": "'He's forcing it' - What went wrong with Donnarumma blunder?",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cq3dgd7x4epno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
+      "title": "Why Spurs should have been given a penalty in Liverpool loss",
+      "url": "https://www.bbc.co.uk/programmes/p0pv6rqq?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
       "title": "WSL leaders Chelsea beat gutsy Brighton to extend unbeaten run",
       "url": "https://www.bbc.co.uk/sport/football/videos/c6wy0kk7epjvo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
-      "title": "Earps saves penalty on WSL return in narrow London City win over Villa",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cqn4e4803eewo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "Spurs denied 'clear penalty' in Liverpool defeat - De Zerbi",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cvn0d07gz05jo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "Liverpool deserved win in 'high-level' game - Iraola",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c60mdmy8lv92o?at_medium=RSS&at_campaign=rss"
+      "title": "Could Valdimarsson have saved Barnes' free-kick?",
+      "url": "https://www.bbc.co.uk/sport/football/videos/crwy4yzp51l7o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "Guardian",
@@ -178,6 +178,11 @@
     },
     {
       "source": "Guardian",
+      "title": "European football: Afonso Moreira double sends Leverkusen top; Juventus beat Roma",
+      "url": "https://www.theguardian.com/football/2026/dec/19/european-football-borussia-dortmund-barcelona-milan-roma-psg"
+    },
+    {
+      "source": "Guardian",
       "title": "Championship roundup: Boro top at Christmas; Burnley hold Stoke; nine-man Norwich beat Wolves",
       "url": "https://www.theguardian.com/football/2026/dec/19/championship-roundup-birmingham-west-ham-middlesbrough-wolves-stoke"
     },
@@ -195,11 +200,6 @@
       "source": "Guardian",
       "title": "Netflix has no plans to sub-license games to free US broadcasters amid backlash to World Cup paywall",
       "url": "https://www.theguardian.com/football/2026/dec/18/netflix-fifa-world-cup-paywall-sublicense-tv-rights"
-    },
-    {
-      "source": "Guardian",
-      "title": "USMNT in final stages of hiring Roberto Martínez as next coach",
-      "url": "https://www.theguardian.com/football/2026/dec/18/usmnt-roberto-martinez-coach-hiring"
     }
   ]
 }
