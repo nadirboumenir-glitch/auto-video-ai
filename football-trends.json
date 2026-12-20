@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T15:53:33.113620+00:00",
+  "updated_at": "2026-12-20T17:16:48.100017+00:00",
   "stories": [
     {
       "source": "BBC",
@@ -10,21 +10,6 @@
       "source": "BBC",
       "title": "Pochettino was once his 'protection', now Arteta is the benchmark",
       "url": "https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "Why Real Madrid are thriving in Europe but stumbling in La Liga",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "Donnarumma slips up again to leave questions over Man City keeper",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "Who am I? Plus today's other quizzes",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c9y7rr8e7dn2o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
@@ -53,33 +38,28 @@
     },
     {
       "source": "BBC",
-      "title": "Sutton's predictions v Mr Blobby & The Wild Things",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck9870ey46d1o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
       "title": "'Disappointing and embarrassing' - what now for Bristol City?",
       "url": "https://www.bbc.co.uk/sport/football/articles/cwzr5r0zngn6o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
-      "title": "Spurs crying out for a goalscorer - and a penalty",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c98r7r2m84n4o?at_medium=RSS&at_campaign=rss"
+      "title": "Sutton's predictions v Mr Blobby & The Wild Things",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck9870ey46d1o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
-      "title": "Two-goal Gakpo offers Liverpool timely reminder of quality",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o?at_medium=RSS&at_campaign=rss"
+      "title": "Who am I? Plus today's other quizzes",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9y7rr8e7dn2o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
-      "title": "'Best referees in the galaxy' - Arbeloa fumes after loss",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cvde1epdw0jzo?at_medium=RSS&at_campaign=rss"
+      "title": "Why Real Madrid are thriving in Europe but stumbling in La Liga",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
-      "title": "McClaren takes interim charge of Rotherham after Bruce sacking",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o?at_medium=RSS&at_campaign=rss"
+      "title": "Donnarumma slips up again to leave questions over Man City keeper",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
@@ -102,9 +82,24 @@
       "url": "https://www.bbc.co.uk/sport/football/videos/crwy4yzp51l7o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "source": "Guardian",
-      "title": "Sunderland v Crystal Palace, Brighton v Ipswich, Nottingham Forest v Everton: Premier League – live",
-      "url": "https://www.theguardian.com/football/live/2026/dec/20/brighton-ipswich-nottingham-forest-everton-sunderland-crystal-palace-premier-league-live-updates"
+      "source": "BBC",
+      "title": "Earps saves penalty on WSL return in narrow London City win over Villa",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqn4e4803eewo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
+      "title": "Two-goal Gakpo offers Liverpool timely reminder of quality",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
+      "title": "Watkins attracting Premier League interest - Sunday's gossip",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
+      "title": "'Best referees in the galaxy' - Arbeloa fumes after loss",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cvde1epdw0jzo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "Guardian",
@@ -113,8 +108,28 @@
     },
     {
       "source": "Guardian",
-      "title": "Manchester United v Tottenham, Manchester City 5-1 Everton: Women’s Super League – live",
+      "title": "Sunderland snatch last-gasp draw as Palace edge off bottom despite squandering lead",
+      "url": "https://www.theguardian.com/football/2026/dec/20/sunderland-crystal-palace-premier-league-match-report"
+    },
+    {
+      "source": "Guardian",
+      "title": "Ipswich fans turn on O’Neil after Gómez double inspires Brighton thrashing",
+      "url": "https://www.theguardian.com/football/2026/dec/20/brighton-ipswich-premier-league-match-report"
+    },
+    {
+      "source": "Guardian",
+      "title": "Ndoye and Delap on target as Nottingham Forest hold on to defeat Everton",
+      "url": "https://www.theguardian.com/football/2026/dec/20/nottingham-forest-everton-premier-league-match-report"
+    },
+    {
+      "source": "Guardian",
+      "title": "Manchester United 0-1 Tottenham, Manchester City 5-1 Everton: Women’s Super League – live",
       "url": "https://www.theguardian.com/football/live/2026/dec/20/charlton-v-arsenal-manchester-city-v-everton-womens-super-league-live"
+    },
+    {
+      "source": "Guardian",
+      "title": "Rangers thump Hearts at home to render title race a strictly Glasgow affair",
+      "url": "https://www.theguardian.com/football/2026/dec/20/rangers-hearts-scottish-premiership-match-report"
     },
     {
       "source": "Guardian",
@@ -133,21 +148,6 @@
     },
     {
       "source": "Guardian",
-      "title": "Haaland double seals Manchester City win against Hull despite Donnarumma howler",
-      "url": "https://www.theguardian.com/football/2026/dec/19/manchester-city-hull-premier-league-match-report"
-    },
-    {
-      "source": "Guardian",
-      "title": "Calvert-Lewin strikes as Leeds punish 10-man Fulham to extend unbeaten home run",
-      "url": "https://www.theguardian.com/football/2026/dec/19/leeds-fulham-premier-league-match-report"
-    },
-    {
-      "source": "Guardian",
-      "title": "Newcastle hit four to crush Brentford after costly Caoimhín Kelleher red card",
-      "url": "https://www.theguardian.com/football/2026/dec/19/brentford-newcastle-premier-league-match-report"
-    },
-    {
-      "source": "Guardian",
       "title": "European football: Afonso Moreira double sends Leverkusen top; Juventus beat Roma",
       "url": "https://www.theguardian.com/football/2026/dec/19/european-football-borussia-dortmund-barcelona-milan-roma-psg"
     },
@@ -158,13 +158,13 @@
     },
     {
       "source": "Guardian",
-      "title": "Sakamoto grabs late point for Coventry as Bournemouth’s struggles continue",
-      "url": "https://www.theguardian.com/football/2026/dec/19/bournemouth-coventry-premier-league-match-report"
+      "title": "Calvert-Lewin strikes as Leeds punish 10-man Fulham to extend unbeaten home run",
+      "url": "https://www.theguardian.com/football/2026/dec/19/leeds-fulham-premier-league-match-report"
     },
     {
       "source": "Guardian",
-      "title": "Championship roundup: Boro top at Christmas; Burnley hold Stoke; nine-man Norwich beat Wolves",
-      "url": "https://www.theguardian.com/football/2026/dec/19/championship-roundup-birmingham-west-ham-middlesbrough-wolves-stoke"
+      "title": "Newcastle hit four to crush Brentford after costly Caoimhín Kelleher red card",
+      "url": "https://www.theguardian.com/football/2026/dec/19/brentford-newcastle-premier-league-match-report"
     },
     {
       "source": "Guardian",
@@ -198,8 +198,8 @@
     },
     {
       "source": "Guardian",
-      "title": "Ex-England manager Steve McClaren takes interim charge at League Two’s bottom club",
-      "url": "https://www.theguardian.com/football/2026/dec/19/ex-england-manager-steve-mcclaren-takes-interim-charge-at-league-twos-bottom-club"
+      "title": "Haaland double seals Manchester City win against Hull despite Donnarumma howler",
+      "url": "https://www.theguardian.com/football/2026/dec/19/manchester-city-hull-premier-league-match-report"
     }
   ]
 }
