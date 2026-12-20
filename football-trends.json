@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-12-20T17:16:48.100017+00:00",
+  "updated_at": "2026-12-20T18:01:55.165123+00:00",
   "stories": [
+    {
+      "source": "BBC",
+      "title": "Moyes questions desire as Everton's season continues to drift",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6399kvl4re1o?at_medium=RSS&at_campaign=rss"
+    },
     {
       "source": "BBC",
       "title": "Man Utd's January signings need 'mentality for a relegation battle'",
@@ -58,8 +63,23 @@
     },
     {
       "source": "BBC",
-      "title": "Donnarumma slips up again to leave questions over Man City keeper",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss"
+      "title": "Arsenal sweep past Charlton for third win in a row under Clarke-Reed",
+      "url": "https://www.bbc.co.uk/sport/football/videos/ckx22e43vdl7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
+      "title": "Spurs end Man Utd's unbeaten run to boost European hopes",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c5kgg2nlpw38o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
+      "title": "'Proud that we kept believing' - Le Bris on late Palace draw",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c8lyyw562kn1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
+      "title": "'Things are just not going our way' - Frank on Sunderland draw",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmd99dlx3enzo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
@@ -68,23 +88,8 @@
     },
     {
       "source": "BBC",
-      "title": "Why Spurs should have been given a penalty in Liverpool loss",
-      "url": "https://www.bbc.co.uk/programmes/p0pv6rqq?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "WSL leaders Chelsea beat gutsy Brighton to extend unbeaten run",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c6wy0kk7epjvo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "Could Valdimarsson have saved Barnes' free-kick?",
-      "url": "https://www.bbc.co.uk/sport/football/videos/crwy4yzp51l7o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "Earps saves penalty on WSL return in narrow London City win over Villa",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cqn4e4803eewo?at_medium=RSS&at_campaign=rss"
+      "title": "Donnarumma slips up again to leave questions over Man City keeper",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
@@ -95,11 +100,6 @@
       "source": "BBC",
       "title": "Watkins attracting Premier League interest - Sunday's gossip",
       "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "'Best referees in the galaxy' - Arbeloa fumes after loss",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cvde1epdw0jzo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "Guardian",
@@ -123,8 +123,8 @@
     },
     {
       "source": "Guardian",
-      "title": "Manchester United 0-1 Tottenham, Manchester City 5-1 Everton: Women’s Super League – live",
-      "url": "https://www.theguardian.com/football/live/2026/dec/20/charlton-v-arsenal-manchester-city-v-everton-womens-super-league-live"
+      "title": "Everton’s Hikaru Kitagawa taken to hospital for tests on neck injury in WSL",
+      "url": "https://www.theguardian.com/football/2026/dec/20/everton-manchester-city-tottenham-united-arsenal-wsl"
     },
     {
       "source": "Guardian",
