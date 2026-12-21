@@ -1,15 +1,20 @@
 {
-  "updated_at": "2026-12-21T13:25:51.625910+00:00",
+  "updated_at": "2026-12-21T15:08:20.409581+00:00",
   "stories": [
     {
       "source": "BBC",
-      "title": "Man Utd bottom of the table at Christmas - what does history tell us?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss"
+      "title": "Striker, centre-back and left-back - rock-bottom Man Utd's January transfer plan",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
       "title": "England assistant Barry on Ipswich job shortlist",
       "url": "https://www.bbc.co.uk/sport/football/articles/cwp99rp8emgzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
+      "title": "Martinez confirmed as new USA manager",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cvp86877252eo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
@@ -33,6 +38,11 @@
     },
     {
       "source": "BBC",
+      "title": "Gardening, walking, choirs - Colwill enjoys 'slow' life",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cv1j6jde5gk9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
       "title": "Ipswich sack manager O'Neil after just six months",
       "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss"
     },
@@ -48,18 +58,8 @@
     },
     {
       "source": "BBC",
-      "title": "Winning bears & Donkey Derbies - how Burton warmed up for Blackpool win",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c62004qqv5z8o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
       "title": "State of play as European football enters winter break",
       "url": "https://www.bbc.co.uk/sport/football/articles/c6800ekrn2j1o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "Top at Christmas - are McInnes' Rangers finally the real deal?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c62eedw4x7r8o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
@@ -88,23 +88,33 @@
     },
     {
       "source": "BBC",
-      "title": "Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po?at_medium=RSS&at_campaign=rss"
+      "title": "Top at Christmas - are McInnes' Rangers finally the real deal?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c62eedw4x7r8o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
-      "title": "Arsenal eye winger Nusa as Arteta bids to boost attack",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c65yylgk5jn7o?at_medium=RSS&at_campaign=rss"
+      "title": "Winning bears & Donkey Derbies - how Burton warmed up for Blackpool win",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c62004qqv5z8o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
-      "title": "Football Daily",
-      "url": "https://www.bbc.co.uk/iplayer/episode/m0035lxg?at_medium=RSS&at_campaign=rss"
+      "title": "Man Utd bottom of the table at Christmas - what does history tell us?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "Guardian",
       "title": "The 100 best male footballers in the world 2026 – Nos 100-71",
       "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026"
+    },
+    {
+      "source": "Guardian",
+      "title": "Roberto Martínez accepts USMNT job eager to lead the ‘underdogs’ again",
+      "url": "https://www.theguardian.com/football/2026/dec/21/roberto-martinez-usmnt-hired-coach"
+    },
+    {
+      "source": "Guardian",
+      "title": "Napoli embroiled in blame game as De Laurentiis refuses to mince his words",
+      "url": "https://www.theguardian.com/football/2026/dec/21/napoli-aurelio-de-laurentiis-massimiliano-allegri-rafa-marin-noa-lang-serie-a"
     },
     {
       "source": "Guardian",
@@ -123,11 +133,6 @@
     },
     {
       "source": "Guardian",
-      "title": "Stranger things: welcome to the upside down where Arsenal stumble and Maguire is majestic | Barney Ronay",
-      "url": "https://www.theguardian.com/football/2026/dec/20/mikel-arteta-mauricio-pochettino-arsenal-manchester-united-premier-league"
-    },
-    {
-      "source": "Guardian",
       "title": "Tottenham agree €10m deal with Trabzonspor for sale of Richarlison",
       "url": "https://www.theguardian.com/football/2026/dec/21/tottenham-agree-deal-richarlison-trabzonspor"
     },
@@ -138,13 +143,8 @@
     },
     {
       "source": "Guardian",
-      "title": "Ipswich sack Gary O’Neil after six months with club in Premier League relegation zone",
-      "url": "https://www.theguardian.com/football/2026/dec/20/ipswich-gary-oneil-sacked-manager"
-    },
-    {
-      "source": "Guardian",
-      "title": "European football: Mbappé scores twice in Real Madrid win, Napoli draw piles pressure on Allegri",
-      "url": "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club"
+      "title": "Stranger things: welcome to the upside down where Arsenal stumble and Maguire is majestic | Barney Ronay",
+      "url": "https://www.theguardian.com/football/2026/dec/20/mikel-arteta-mauricio-pochettino-arsenal-manchester-united-premier-league"
     },
     {
       "source": "Guardian",
@@ -178,6 +178,16 @@
     },
     {
       "source": "Guardian",
+      "title": "Ipswich sack Gary O’Neil after six months with club in Premier League relegation zone",
+      "url": "https://www.theguardian.com/football/2026/dec/20/ipswich-gary-oneil-sacked-manager"
+    },
+    {
+      "source": "Guardian",
+      "title": "European football: Mbappé scores twice in Real Madrid win, Napoli draw piles pressure on Allegri",
+      "url": "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club"
+    },
+    {
+      "source": "Guardian",
       "title": "Sunderland snatch last-gasp draw as Palace edge off bottom despite squandering lead",
       "url": "https://www.theguardian.com/football/2026/dec/20/sunderland-crystal-palace-premier-league-match-report"
     },
@@ -190,16 +200,6 @@
       "source": "Guardian",
       "title": "Gakpo double punishes Tottenham as Liverpool stay in touch at the top",
       "url": "https://www.theguardian.com/football/2026/dec/19/liverpool-tottenham-premier-league-match-report"
-    },
-    {
-      "source": "Guardian",
-      "title": "Calvert-Lewin strikes as Leeds punish 10-man Fulham to extend unbeaten home run",
-      "url": "https://www.theguardian.com/football/2026/dec/19/leeds-fulham-premier-league-match-report"
-    },
-    {
-      "source": "Guardian",
-      "title": "Newcastle hit four to crush Brentford after costly Caoimhín Kelleher red card",
-      "url": "https://www.theguardian.com/football/2026/dec/19/brentford-newcastle-premier-league-match-report"
     }
   ]
 }
