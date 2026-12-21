@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T15:08:20.409581+00:00",
+  "updated_at": "2026-12-21T16:03:15.490373+00:00",
   "stories": [
     {
       "source": "BBC",
@@ -58,8 +58,8 @@
     },
     {
       "source": "BBC",
-      "title": "State of play as European football enters winter break",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6800ekrn2j1o?at_medium=RSS&at_campaign=rss"
+      "title": "No doubt Celtic still need McGregor, says Jackson",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqzrrgj3m4k1o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
@@ -88,6 +88,11 @@
     },
     {
       "source": "BBC",
+      "title": "State of play as European football enters winter break",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6800ekrn2j1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
       "title": "Top at Christmas - are McInnes' Rangers finally the real deal?",
       "url": "https://www.bbc.co.uk/sport/football/articles/c62eedw4x7r8o?at_medium=RSS&at_campaign=rss"
     },
@@ -97,14 +102,19 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/c62004qqv5z8o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "source": "BBC",
-      "title": "Man Utd bottom of the table at Christmas - what does history tell us?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "source": "Guardian",
       "title": "The 100 best male footballers in the world 2026 – Nos 100-71",
       "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026"
+    },
+    {
+      "source": "Guardian",
+      "title": "Arsenal’s resolution for 2027: ditch dependency on making things difficult",
+      "url": "https://www.theguardian.com/football/2026/dec/21/arsenal-kai-havertz-manchester-united-premier-league"
+    },
+    {
+      "source": "Guardian",
+      "title": "Manchester United target January move for Ollie Watkins in fight to avoid drop",
+      "url": "https://www.theguardian.com/football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window"
     },
     {
       "source": "Guardian",
@@ -133,11 +143,6 @@
     },
     {
       "source": "Guardian",
-      "title": "Tottenham agree €10m deal with Trabzonspor for sale of Richarlison",
-      "url": "https://www.theguardian.com/football/2026/dec/21/tottenham-agree-deal-richarlison-trabzonspor"
-    },
-    {
-      "source": "Guardian",
       "title": "Revitalised Nicolas Jackson ready for Stamford Bridge return with Aston Villa",
       "url": "https://www.theguardian.com/football/2026/dec/21/premier-league-aston-villa-nicolas-jackson-unai-emery-chelsea"
     },
@@ -150,11 +155,6 @@
       "source": "Guardian",
       "title": "Premier League: 10 talking points from the weekend’s action",
       "url": "https://www.theguardian.com/football/2026/dec/21/premier-league-10-talking-points-from-the-weekend-action"
-    },
-    {
-      "source": "Guardian",
-      "title": "Rangers thump Hearts at home to render title race a strictly Glasgow affair",
-      "url": "https://www.theguardian.com/football/2026/dec/20/rangers-hearts-scottish-premiership-match-report"
     },
     {
       "source": "Guardian",
@@ -178,8 +178,18 @@
     },
     {
       "source": "Guardian",
+      "title": "Tottenham agree €10m deal with Trabzonspor for sale of Richarlison",
+      "url": "https://www.theguardian.com/football/2026/dec/21/tottenham-agree-deal-richarlison-trabzonspor"
+    },
+    {
+      "source": "Guardian",
       "title": "Ipswich sack Gary O’Neil after six months with club in Premier League relegation zone",
       "url": "https://www.theguardian.com/football/2026/dec/20/ipswich-gary-oneil-sacked-manager"
+    },
+    {
+      "source": "Guardian",
+      "title": "Rangers thump Hearts at home to render title race a strictly Glasgow affair",
+      "url": "https://www.theguardian.com/football/2026/dec/20/rangers-hearts-scottish-premiership-match-report"
     },
     {
       "source": "Guardian",
@@ -190,16 +200,6 @@
       "source": "Guardian",
       "title": "Sunderland snatch last-gasp draw as Palace edge off bottom despite squandering lead",
       "url": "https://www.theguardian.com/football/2026/dec/20/sunderland-crystal-palace-premier-league-match-report"
-    },
-    {
-      "source": "Guardian",
-      "title": "Ndoye and Delap on target as Nottingham Forest hold on to defeat Everton",
-      "url": "https://www.theguardian.com/football/2026/dec/20/nottingham-forest-everton-premier-league-match-report"
-    },
-    {
-      "source": "Guardian",
-      "title": "Gakpo double punishes Tottenham as Liverpool stay in touch at the top",
-      "url": "https://www.theguardian.com/football/2026/dec/19/liverpool-tottenham-premier-league-match-report"
     }
   ]
 }
