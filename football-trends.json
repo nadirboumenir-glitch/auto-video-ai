@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-12-21T20:58:18.564914+00:00",
+  "updated_at": "2026-12-21T21:55:44.807843+00:00",
   "stories": [
+    {
+      "source": "BBC",
+      "title": "Man City appeal hearing concludes with outcome expected in January",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss"
+    },
     {
       "source": "BBC",
       "title": "Striker, centre-back and left-back - rock-bottom Man Utd's January transfer plan",
@@ -53,11 +58,6 @@
     },
     {
       "source": "BBC",
-      "title": "Who am I? Plus today's other quizzes",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c5dj11e8xxxro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
       "title": "Arsenal edge five-goal contest to leave Man Utd bottom at Christmas",
       "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&at_campaign=rss"
     },
@@ -83,6 +83,11 @@
     },
     {
       "source": "BBC",
+      "title": "Who am I? Plus today's other quizzes",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c5dj11e8xxxro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
       "title": "No doubt Celtic still need McGregor, says Jackson",
       "url": "https://www.bbc.co.uk/sport/football/articles/cqzrrgj3m4k1o?at_medium=RSS&at_campaign=rss"
     },
@@ -95,11 +100,6 @@
       "source": "BBC",
       "title": "Ipswich sack manager O'Neil after just six months",
       "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "Top at Christmas - are McInnes' Rangers finally the real deal?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c62eedw4x7r8o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "Guardian",
@@ -128,8 +128,13 @@
     },
     {
       "source": "Guardian",
-      "title": "Roberto Martínez accepts USMNT job eager to lead the ‘underdogs’ again",
-      "url": "https://www.theguardian.com/football/2026/dec/21/roberto-martinez-usmnt-hired-coach"
+      "title": "Arsenal’s resolution for 2027: ditch dependency on making things difficult",
+      "url": "https://www.theguardian.com/football/2026/dec/21/arsenal-kai-havertz-manchester-united-premier-league"
+    },
+    {
+      "source": "Guardian",
+      "title": "Roberto Martínez has a chance to write the USMNT’s next chapter – and rewrite his own legacy | Jeff Rueter",
+      "url": "https://www.theguardian.com/football/2026/dec/21/roberto-martinez-usmnt-coach-legacy-analysis"
     },
     {
       "source": "Guardian",
@@ -143,12 +148,7 @@
     },
     {
       "source": "Guardian",
-      "title": "Ice-cool Schick leads Leverkusen’s enviable armada to top of the Bundesliga",
-      "url": "https://www.theguardian.com/football/2026/dec/21/patrik-schick-bayer-leverkusen-eintracht-frankfurt-top-of-bundesliga"
-    },
-    {
-      "source": "Guardian",
-      "title": "Manchester United, take heart: the teams bottom on Christmas Day who beat the drop | Michael Butler",
+      "title": "Manchester United, take heart: the teams bottom on Christmas Day who beat the drop",
       "url": "https://www.theguardian.com/football/2026/dec/21/manchester-united-christmas-day-bottom-relegation-west-brom-sunderland-leicester-wolves-premier-league"
     },
     {
