@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T11:05:21.383661+00:00",
+  "updated_at": "2026-12-21T11:59:33.943618+00:00",
   "stories": [
     {
       "source": "BBC",
@@ -23,11 +23,6 @@
     },
     {
       "source": "BBC",
-      "title": "Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
       "title": "'I felt I was representing all girls' - life as a female Premier League official",
       "url": "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o?at_medium=RSS&at_campaign=rss"
     },
@@ -38,8 +33,8 @@
     },
     {
       "source": "BBC",
-      "title": "Arsenal eye winger Nusa as Arteta bids to boost attack",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c65yylgk5jn7o?at_medium=RSS&at_campaign=rss"
+      "title": "Bayern confident of Ngumoha deal - Monday's gossip",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm366new5y0jo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
@@ -48,13 +43,18 @@
     },
     {
       "source": "BBC",
-      "title": "Top at Christmas - are McInnes' Rangers finally the real deal?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c62eedw4x7r8o?at_medium=RSS&at_campaign=rss"
+      "title": "Winning bears & Donkey Derbies - how Burton warmed up for Blackpool win",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c62004qqv5z8o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
-      "title": "Bayern confident of Ngumoha deal - Monday's gossip",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm366new5y0jo?at_medium=RSS&at_campaign=rss"
+      "title": "Arsenal eye winger Nusa as Arteta bids to boost attack",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c65yylgk5jn7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
+      "title": "Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
@@ -83,6 +83,16 @@
     },
     {
       "source": "BBC",
+      "title": "Football Daily",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0035lxg?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
+      "title": "Top at Christmas - are McInnes' Rangers finally the real deal?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c62eedw4x7r8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
       "title": "Guimaraes shines but off day for Mount - Arsenal v Man Utd player ratings",
       "url": "https://www.bbc.co.uk/sport/football/articles/c65yylxwvyl5o?at_medium=RSS&at_campaign=rss"
     },
@@ -92,19 +102,19 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/c9m22nxnnl0eo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "source": "BBC",
-      "title": "Moyes questions desire as Everton's season continues to drift",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6399kvl4re1o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "Man Utd players need to acknowledge relegation battle - Rooney",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "source": "Guardian",
       "title": "The 100 best male footballers in the world 2026 – Nos 100-71",
       "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026"
+    },
+    {
+      "source": "Guardian",
+      "title": "Chelsea exploring possible re-signing of Sam Kerr from Gotham FC in January",
+      "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-exploring-re-signing-sam-kerr-gotham-fc"
+    },
+    {
+      "source": "Guardian",
+      "title": "WSL talking points: Mead back among goals as Earps saves another penalty",
+      "url": "https://www.theguardian.com/football/2026/dec/21/wsl-talking-points-beth-mead-mary-earps"
     },
     {
       "source": "Guardian",
@@ -115,6 +125,11 @@
       "source": "Guardian",
       "title": "Stranger things: welcome to the upside down where Arsenal stumble and Maguire is majestic | Barney Ronay",
       "url": "https://www.theguardian.com/football/2026/dec/20/mikel-arteta-mauricio-pochettino-arsenal-manchester-united-premier-league"
+    },
+    {
+      "source": "Guardian",
+      "title": "Tottenham agree €10m deal with Trabzonspor for sale of Richarlison",
+      "url": "https://www.theguardian.com/football/2026/dec/21/tottenham-agree-deal-richarlison-trabzonspor"
     },
     {
       "source": "Guardian",
@@ -133,21 +148,6 @@
     },
     {
       "source": "Guardian",
-      "title": "Sunderland snatch last-gasp draw as Palace edge off bottom despite squandering lead",
-      "url": "https://www.theguardian.com/football/2026/dec/20/sunderland-crystal-palace-premier-league-match-report"
-    },
-    {
-      "source": "Guardian",
-      "title": "Ndoye and Delap on target as Nottingham Forest hold on to defeat Everton",
-      "url": "https://www.theguardian.com/football/2026/dec/20/nottingham-forest-everton-premier-league-match-report"
-    },
-    {
-      "source": "Guardian",
-      "title": "Everton’s Hikaru Kitagawa out of hospital after neck injury scare in WSL",
-      "url": "https://www.theguardian.com/football/2026/dec/20/everton-manchester-city-tottenham-united-arsenal-wsl"
-    },
-    {
-      "source": "Guardian",
       "title": "Rangers thump Hearts at home to render title race a strictly Glasgow affair",
       "url": "https://www.theguardian.com/football/2026/dec/20/rangers-hearts-scottish-premiership-match-report"
     },
@@ -155,26 +155,6 @@
       "source": "Guardian",
       "title": "Barnsley’s survival hopes take another ‘kick in the teeth’ after dramatic derby defeat",
       "url": "https://www.theguardian.com/football/2026/dec/20/barnsley-league-one-huddersfield-feature"
-    },
-    {
-      "source": "Guardian",
-      "title": "European football: Afonso Moreira double sends Leverkusen top; Juventus beat Roma",
-      "url": "https://www.theguardian.com/football/2026/dec/19/european-football-borussia-dortmund-barcelona-milan-roma-psg"
-    },
-    {
-      "source": "Guardian",
-      "title": "Gakpo double punishes Tottenham as Liverpool stay in touch at the top",
-      "url": "https://www.theguardian.com/football/2026/dec/19/liverpool-tottenham-premier-league-match-report"
-    },
-    {
-      "source": "Guardian",
-      "title": "Calvert-Lewin strikes as Leeds punish 10-man Fulham to extend unbeaten home run",
-      "url": "https://www.theguardian.com/football/2026/dec/19/leeds-fulham-premier-league-match-report"
-    },
-    {
-      "source": "Guardian",
-      "title": "Newcastle hit four to crush Brentford after costly Caoimhín Kelleher red card",
-      "url": "https://www.theguardian.com/football/2026/dec/19/brentford-newcastle-premier-league-match-report"
     },
     {
       "source": "Guardian",
@@ -198,8 +178,28 @@
     },
     {
       "source": "Guardian",
-      "title": "Xabi Alonso will not offer Alejandro Garnacho a way back from Aston Villa",
-      "url": "https://www.theguardian.com/football/2026/dec/20/xabi-alonso-will-not-offer-alejandro-garnacho-a-way-back-from-aston-villa"
+      "title": "Sunderland snatch last-gasp draw as Palace edge off bottom despite squandering lead",
+      "url": "https://www.theguardian.com/football/2026/dec/20/sunderland-crystal-palace-premier-league-match-report"
+    },
+    {
+      "source": "Guardian",
+      "title": "Ndoye and Delap on target as Nottingham Forest hold on to defeat Everton",
+      "url": "https://www.theguardian.com/football/2026/dec/20/nottingham-forest-everton-premier-league-match-report"
+    },
+    {
+      "source": "Guardian",
+      "title": "Gakpo double punishes Tottenham as Liverpool stay in touch at the top",
+      "url": "https://www.theguardian.com/football/2026/dec/19/liverpool-tottenham-premier-league-match-report"
+    },
+    {
+      "source": "Guardian",
+      "title": "Calvert-Lewin strikes as Leeds punish 10-man Fulham to extend unbeaten home run",
+      "url": "https://www.theguardian.com/football/2026/dec/19/leeds-fulham-premier-league-match-report"
+    },
+    {
+      "source": "Guardian",
+      "title": "Newcastle hit four to crush Brentford after costly Caoimhín Kelleher red card",
+      "url": "https://www.theguardian.com/football/2026/dec/19/brentford-newcastle-premier-league-match-report"
     }
   ]
 }
