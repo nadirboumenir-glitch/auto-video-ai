@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T07:44:48.951957+00:00",
+  "updated_at": "2026-12-21T09:21:33.499119+00:00",
   "stories": [
     {
       "source": "BBC",
@@ -43,11 +43,6 @@
     },
     {
       "source": "BBC",
-      "title": "Guimaraes shines but off day for Mount - Arsenal v Man Utd player ratings",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c65yylxwvyl5o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
       "title": "Bayern confident of Ngumoha deal - Monday's gossip",
       "url": "https://www.bbc.co.uk/sport/football/articles/cm366new5y0jo?at_medium=RSS&at_campaign=rss"
     },
@@ -88,6 +83,11 @@
     },
     {
       "source": "BBC",
+      "title": "Guimaraes shines but off day for Mount - Arsenal v Man Utd player ratings",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c65yylxwvyl5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
       "title": "Another collapse and a worrying injury - Palace rue latest costly finale",
       "url": "https://www.bbc.co.uk/sport/football/articles/c9m22nxnnl0eo?at_medium=RSS&at_campaign=rss"
     },
@@ -98,8 +98,13 @@
     },
     {
       "source": "BBC",
-      "title": "Spurs make WSL strides as Man Utd seek forward power",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm7003e48ed6o?at_medium=RSS&at_campaign=rss"
+      "title": "Man Utd players need to acknowledge relegation battle - Rooney",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Guardian",
+      "title": "The 100 best male footballers in the world 2026 – Nos 100-71",
+      "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026"
     },
     {
       "source": "Guardian",
@@ -113,13 +118,13 @@
     },
     {
       "source": "Guardian",
-      "title": "Ipswich sack Gary O’Neil after six months with club in Premier League relegation zone",
-      "url": "https://www.theguardian.com/football/2026/dec/20/ipswich-gary-oneil-sacked-manager"
+      "title": "Revitalised Nicolas Jackson ready for Stamford Bridge return with Aston Villa",
+      "url": "https://www.theguardian.com/football/2026/dec/21/premier-league-aston-villa-nicolas-jackson-unai-emery-chelsea"
     },
     {
       "source": "Guardian",
-      "title": "Xabi Alonso will not offer Alejandro Garnacho a way back from Aston Villa",
-      "url": "https://www.theguardian.com/football/2026/dec/20/xabi-alonso-will-not-offer-alejandro-garnacho-a-way-back-from-aston-villa"
+      "title": "Ipswich sack Gary O’Neil after six months with club in Premier League relegation zone",
+      "url": "https://www.theguardian.com/football/2026/dec/20/ipswich-gary-oneil-sacked-manager"
     },
     {
       "source": "Guardian",
@@ -140,11 +145,6 @@
       "source": "Guardian",
       "title": "Everton’s Hikaru Kitagawa out of hospital after neck injury scare in WSL",
       "url": "https://www.theguardian.com/football/2026/dec/20/everton-manchester-city-tottenham-united-arsenal-wsl"
-    },
-    {
-      "source": "Guardian",
-      "title": "How the Guardian ranked the 100 best male footballers in the world 2026",
-      "url": "https://www.theguardian.com/football/2026/dec/20/100-best-male-footballers-in-the-world-2026-methodology-panel"
     },
     {
       "source": "Guardian",
@@ -198,8 +198,8 @@
     },
     {
       "source": "Guardian",
-      "title": "Unhappy De Zerbi says Spurs denied ‘clear penalty’ in defeat at Liverpool",
-      "url": "https://www.theguardian.com/football/2026/dec/19/unhappy-de-zerbi-says-spurs-denied-clear-penalty-in-defeat-at-liverpool"
+      "title": "Xabi Alonso will not offer Alejandro Garnacho a way back from Aston Villa",
+      "url": "https://www.theguardian.com/football/2026/dec/20/xabi-alonso-will-not-offer-alejandro-garnacho-a-way-back-from-aston-villa"
     }
   ]
 }
