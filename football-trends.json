@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T09:06:21.155783+00:00",
+  "updated_at": "2026-12-22T10:05:03.407040+00:00",
   "stories": [
     {
       "source": "BBC",
@@ -25,6 +25,11 @@
       "source": "BBC",
       "title": "Rooney to star in new BBC football quiz show ",
       "url": "https://www.bbc.co.uk/sport/football/articles/cqlyynkd3gjko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
+      "title": "The Arsenal youngster stepping out of his comfort zone to make a name for himself",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c64gnnegex0lo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
@@ -58,11 +63,6 @@
     },
     {
       "source": "BBC",
-      "title": "Burnley under transfer embargo for late accounts",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c9m22n6kzz5do?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
       "title": "Arsenal edge five-goal contest to leave Man Utd bottom at Christmas",
       "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&at_campaign=rss"
     },
@@ -88,18 +88,18 @@
     },
     {
       "source": "BBC",
+      "title": "Imps lost £1.9m in League One title-winning season",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmd9982k58nwo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
       "title": "England assistant Barry on Ipswich job shortlist",
       "url": "https://www.bbc.co.uk/sport/football/articles/cwp99rp8emgzo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
-      "title": "Tottenham agree to sell Richarlison to Trabzonspor ",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "Pocognoli - from humble beginnings to Scotland job",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm9wwjne728qo?at_medium=RSS&at_campaign=rss"
+      "title": "Burnley under transfer embargo for late accounts",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9m22n6kzz5do?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "Guardian",
@@ -178,6 +178,11 @@
     },
     {
       "source": "Guardian",
+      "title": "‘The heart of our communities’: how football clubs like Everton are tackling the Neets crisis",
+      "url": "https://www.theguardian.com/society/2026/dec/22/youth-hubs-football-clubs-neets-training-employment"
+    },
+    {
+      "source": "Guardian",
       "title": "Chelsea exploring possible re-signing of Sam Kerr from Gotham FC in January",
       "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-exploring-re-signing-sam-kerr-gotham-fc"
     },
@@ -195,11 +200,6 @@
       "source": "Guardian",
       "title": "Rangers thump Hearts at home to render title race a strictly Glasgow affair",
       "url": "https://www.theguardian.com/football/2026/dec/20/rangers-hearts-scottish-premiership-match-report"
-    },
-    {
-      "source": "Guardian",
-      "title": "European football: Mbappé scores twice in Real Madrid win, Napoli draw piles pressure on Allegri",
-      "url": "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club"
     }
   ]
 }
