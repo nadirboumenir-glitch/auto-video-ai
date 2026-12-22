@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-21T23:50:43.013696+00:00",
+  "updated_at": "2026-12-22T01:27:15.630246+00:00",
   "stories": [
+    {
+      "source": "BBC",
+      "title": "One rushed and one overturned - Aston Villa's red card chaos",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
+      "title": "Alysson outshines Estevao as Villa's £10m Brazilian find impresses again",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o?at_medium=RSS&at_campaign=rss"
+    },
     {
       "source": "BBC",
       "title": "Man City appeal hearing concludes with outcome expected in January",
@@ -10,6 +20,11 @@
       "source": "BBC",
       "title": "Striker, centre-back and left-back - rock-bottom Man Utd's January transfer plan",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
+      "title": "Who has made Troy's Premier League team of the week?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck988582qyngo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
@@ -33,11 +48,6 @@
     },
     {
       "source": "BBC",
-      "title": "Martinez confirmed as new USA manager",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cvp86877252eo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
       "title": "Man Utd want Espanyol's Fernandez - Tuesday's gossip",
       "url": "https://www.bbc.co.uk/sport/football/articles/cm7885gnddp0o?at_medium=RSS&at_campaign=rss"
     },
@@ -45,16 +55,6 @@
       "source": "BBC",
       "title": "Pocognoli - from humble beginnings to Scotland job",
       "url": "https://www.bbc.co.uk/sport/football/articles/cm9wwjne728qo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "I block critics on social media - Kerkez",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6177gn1ppw9o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "Gardening, walking, choirs - Colwill enjoys 'slow' life",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cv1j6jde5gk9o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
@@ -83,23 +83,23 @@
     },
     {
       "source": "BBC",
+      "title": "Martinez confirmed as new USA manager",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cvp86877252eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
       "title": "Football Daily",
       "url": "https://www.bbc.co.uk/sounds/play/p0pvhhhd?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
-      "title": "Who am I? Plus today's other quizzes",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c5dj11e8xxxro?at_medium=RSS&at_campaign=rss"
+      "title": "I block critics on social media - Kerkez",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6177gn1ppw9o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
-      "title": "No doubt Celtic still need McGregor, says Jackson",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqzrrgj3m4k1o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "BBC Women's Football Weekly",
-      "url": "https://www.bbc.co.uk/sounds/play/p0pvh2t7?at_medium=RSS&at_campaign=rss"
+      "title": "Gardening, walking, choirs - Colwill enjoys 'slow' life",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cv1j6jde5gk9o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "Guardian",
@@ -118,13 +118,13 @@
     },
     {
       "source": "Guardian",
-      "title": "Manchester City’s appeal hearing ‘all finished’ with verdict expected in January",
-      "url": "https://www.theguardian.com/football/2026/dec/21/manchester-city-appeal-hearing-finished-verdict-expected-january-premier-league"
+      "title": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
+      "url": "https://www.theguardian.com/football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window"
     },
     {
       "source": "Guardian",
-      "title": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
-      "url": "https://www.theguardian.com/football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window"
+      "title": "Manchester City’s appeal hearing ‘all finished’ with verdict expected in January",
+      "url": "https://www.theguardian.com/football/2026/dec/21/manchester-city-appeal-hearing-finished-verdict-expected-january-premier-league"
     },
     {
       "source": "Guardian",
