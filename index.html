@@ -70,6 +70,23 @@
     <div id="voice-status" class="status"></div>
   </section>
   <section class="card">
+    <h2>🎧 VOIX NATURELLE (Edge TTS)</h2>
+    <p class="sub">Voix neuronales gratuites, générées sur GitHub (sans carte bancaire). La darija utilise la voix algérienne Ismaël, qui lit de l'arabe : l'accent est algérien, mais certains mots de darija peuvent être déformés.</p>
+    <div class="field"><label class="note" for="edge-voice">Voix</label>
+      <select id="edge-voice">
+        <option value="fr-FR-HenriNeural">Français — Henri (homme)</option>
+        <option value="en-US-GuyNeural">English — Guy (homme)</option>
+        <option value="en-GB-RyanNeural">English UK — Ryan (homme)</option>
+        <option value="ar-SA-HamedNeural">Arabe standard — Hamed (homme)</option>
+        <option value="ar-DZ-IsmaelNeural">Darija algérienne — Ismaël (homme)</option>
+      </select></div>
+    <div class="row" style="margin-top:10px"><button class="green" onclick="requestEdgeVoice()">1. Demander la voix</button><button class="secondary" onclick="fetchEdgeVoice()">2. Récupérer le MP3</button></div>
+    <p class="note">Étape 1 : GitHub s'ouvre avec la demande déjà remplie ; touche « Submit new issue » (connecté à ton compte). Étape 2 : reviens ici après 2 à 3 minutes.</p>
+    <audio id="edge-player" controls hidden style="width:100%;margin-top:8px"></audio>
+    <div class="row"><a id="edge-mp3" class="note" hidden>⬇ Télécharger le MP3</a><a id="edge-srt" class="note" hidden>⬇ Sous-titres SRT (synchronisés)</a></div>
+    <div id="edge-status" class="status"></div>
+  </section>
+  <section class="card">
     <h2>🎙️ ENREGISTREMENT VOCAL</h2>
     <p class="sub">Enregistre ta propre narration avec le microphone de l'appareil.</p>
     <div class="row"><button class="green" id="rec-start" onclick="startRecording()">● Démarrer</button><button class="red" id="rec-stop" onclick="stopRecording()" disabled>■ Arrêter et télécharger</button></div>
