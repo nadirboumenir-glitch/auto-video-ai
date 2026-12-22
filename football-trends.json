@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T16:03:45.274882+00:00",
+  "updated_at": "2026-12-22T17:06:20.194418+00:00",
   "stories": [
     {
       "source": "BBC",
@@ -10,6 +10,11 @@
       "source": "BBC",
       "title": "Six members of Maradona's medical team guilty of contributing to his death",
       "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
+      "title": "Kerr to rejoin Chelsea - just six months after leaving",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
@@ -28,13 +33,13 @@
     },
     {
       "source": "BBC",
-      "title": "Bellingham takes nan as he is honoured by hometown",
-      "url": "https://www.bbc.co.uk/news/articles/ck0jjwgley8do?at_medium=RSS&at_campaign=rss"
+      "title": "Rangers hit with ticket sanctions over fans' pyro use",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmwyyexr9q8vo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
-      "title": "Rangers hit with ticket sanctions over fans' pyro use",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmwyyexr9q8vo?at_medium=RSS&at_campaign=rss"
+      "title": "Bellingham takes nan as he is honoured by hometown",
+      "url": "https://www.bbc.co.uk/news/articles/ck0jjwgley8do?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
@@ -53,13 +58,18 @@
     },
     {
       "source": "BBC",
-      "title": "Alysson outshines Estevao as Villa's £10m Brazilian find impresses again",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o?at_medium=RSS&at_campaign=rss"
+      "title": "Scotland forward Davidson to join Tottenham",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9333v514ynyo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
-      "title": "Scotland forward Davidson to join Tottenham",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c9333v514ynyo?at_medium=RSS&at_campaign=rss"
+      "title": "The Arsenal youngster stepping out of his comfort zone to make a name for himself",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c64gnnegex0lo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
+      "title": "Alysson outshines Estevao as Villa's £10m Brazilian find impresses again",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
@@ -70,11 +80,6 @@
       "source": "BBC",
       "title": "Rooney to star in new BBC football quiz show ",
       "url": "https://www.bbc.co.uk/sport/football/articles/cqlyynkd3gjko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "Neymar extends contract with Santos",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c3vggw4rvwz7o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
@@ -93,18 +98,13 @@
     },
     {
       "source": "BBC",
-      "title": "Legia Warsaw fans sentenced over Villa clashes",
-      "url": "https://www.bbc.co.uk/news/articles/ckz6qq6je168o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
       "title": "Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run",
       "url": "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "Guardian",
-      "title": "The 100 best male footballers in the world 2026 – Nos 100-41",
-      "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026"
+      "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
+      "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death"
     },
     {
       "source": "Guardian",
@@ -113,13 +113,23 @@
     },
     {
       "source": "Guardian",
-      "title": "Jude Bellingham ‘humbled’ to receive freedom of Dudley at emotional ceremony",
-      "url": "https://www.theguardian.com/football/2026/dec/22/jude-bellingham-freedom-of-dudley-ceremony"
+      "title": "Sam Kerr rejoins Chelsea from Gotham FC in shock transfer deal",
+      "url": "https://www.theguardian.com/football/2026/dec/22/sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal"
     },
     {
       "source": "Guardian",
-      "title": "Southampton fined £80,000 over provocative ‘Spygate’ celebrations",
+      "title": "Southampton fined £80,000 over provocative ‘spygate’ celebrations",
       "url": "https://www.theguardian.com/football/2026/dec/22/southampton-fined-80000-over-provocative-spygate-celebrations-middlesbrough"
+    },
+    {
+      "source": "Guardian",
+      "title": "The intense FA camps turning young ‘hobby referees’ into future professionals",
+      "url": "https://www.theguardian.com/football/2026/dec/22/football-association-referees-camp-premier-league"
+    },
+    {
+      "source": "Guardian",
+      "title": "The 100 best male footballers in the world 2026 – Nos 100-41",
+      "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026"
     },
     {
       "source": "Guardian",
@@ -133,23 +143,13 @@
     },
     {
       "source": "Guardian",
-      "title": "Moving the Goalposts | Ten years of Season: ‘Our mission is to counter the male, pale and stale of modern football culture’",
-      "url": "https://www.theguardian.com/football/2026/dec/22/ten-years-of-season-countering-male-pale-and-stale-of-modern-football-culture"
-    },
-    {
-      "source": "Guardian",
-      "title": "The intense FA camps turning young ‘hobby referees’ into future professionals",
-      "url": "https://www.theguardian.com/football/2026/dec/22/football-association-referees-camp-premier-league"
+      "title": "Jude Bellingham ‘humbled’ to receive freedom of Dudley at emotional ceremony",
+      "url": "https://www.theguardian.com/football/2026/dec/22/jude-bellingham-freedom-of-dudley-ceremony"
     },
     {
       "source": "Guardian",
       "title": "‘I don’t see it rewinding’: ex-Fifa exec James Johnson on mega World Cups and soccer’s North American future",
       "url": "https://www.theguardian.com/football/2026/dec/22/james-johnson-canada-soccer-interview-world-cups"
-    },
-    {
-      "source": "Guardian",
-      "title": "Arsenal’s resolution for 2027: ditch dependency on making things difficult",
-      "url": "https://www.theguardian.com/football/2026/dec/21/arsenal-kai-havertz-manchester-united-premier-league"
     },
     {
       "source": "Guardian",
