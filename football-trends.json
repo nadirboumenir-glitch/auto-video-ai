@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T21:54:48.416224+00:00",
+  "updated_at": "2026-12-22T22:52:36.876380+00:00",
   "stories": [
     {
       "source": "BBC",
@@ -103,13 +103,18 @@
     },
     {
       "source": "Guardian",
-      "title": "England assistant Anthony Barry in talks to become Ipswich manager",
-      "url": "https://www.theguardian.com/football/2026/dec/22/ipswich-england-assistant-anthony-barry-new-manager"
+      "title": "‘I prefer to lose than be dishonest’: De Zerbi claims Spurs will not play-act for penalties",
+      "url": "https://www.theguardian.com/football/2026/dec/22/roberto-de-zerbi-spurs-not-play-act-penalties"
     },
     {
       "source": "Guardian",
       "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
       "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death"
+    },
+    {
+      "source": "Guardian",
+      "title": "England assistant Anthony Barry in talks to become Ipswich manager",
+      "url": "https://www.theguardian.com/football/2026/dec/22/ipswich-england-assistant-anthony-barry-new-manager"
     },
     {
       "source": "Guardian",
@@ -123,13 +128,18 @@
     },
     {
       "source": "Guardian",
-      "title": "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
-      "url": "https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso"
+      "title": "Gustav Isaksen double fires Lazio to Supercoppa glory against Inter",
+      "url": "https://www.theguardian.com/football/2026/dec/22/inter-lazio-supercoppa-italiana-final-gustav-isaksen"
     },
     {
       "source": "Guardian",
       "title": "Miles better? The running data that could help Premier League teams go the distance",
       "url": "https://www.theguardian.com/football/2026/dec/22/miles-better-the-running-data-that-could-help-premier-league-teams-go-the-distance"
+    },
+    {
+      "source": "Guardian",
+      "title": "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
+      "url": "https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso"
     },
     {
       "source": "Guardian",
@@ -143,18 +153,8 @@
     },
     {
       "source": "Guardian",
-      "title": "Southampton fined £80,000 over provocative ‘spygate’ celebrations",
-      "url": "https://www.theguardian.com/football/2026/dec/22/southampton-fined-80000-over-provocative-spygate-celebrations-middlesbrough"
-    },
-    {
-      "source": "Guardian",
       "title": "What happens to a club’s academy after an unexpected promotion to the Premier League?",
       "url": "https://www.theguardian.com/sport/2026/dec/22/club-academy-unexpected-promotion-premier-league-ipswich-luton"
-    },
-    {
-      "source": "Guardian",
-      "title": "The intense FA camps turning young ‘hobby referees’ into future professionals",
-      "url": "https://www.theguardian.com/football/2026/dec/22/football-association-referees-camp-premier-league"
     },
     {
       "source": "Guardian",
@@ -178,6 +178,11 @@
     },
     {
       "source": "Guardian",
+      "title": "Southampton fined £80,000 over provocative ‘spygate’ celebrations",
+      "url": "https://www.theguardian.com/football/2026/dec/22/southampton-fined-80000-over-provocative-spygate-celebrations-middlesbrough"
+    },
+    {
+      "source": "Guardian",
       "title": "‘A soft situation’: Alonso unhappy with Chelsea defending after loss to 10-man Aston Villa",
       "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-xabi-alonso-unai-emery-reaction"
     },
@@ -195,11 +200,6 @@
       "source": "Guardian",
       "title": "Gianni Infantino sidelined Fifa council when pledging to spearhead $75m investment in Trump’s Board of Peace",
       "url": "https://www.theguardian.com/football/2026/dec/21/gianni-infantino-sidelined-fifa-council-pledging-donald-trump-board-of-peace"
-    },
-    {
-      "source": "Guardian",
-      "title": "‘The heart of our communities’: how football clubs like Everton are tackling the Neets crisis",
-      "url": "https://www.theguardian.com/society/2026/dec/22/youth-hubs-football-clubs-neets-training-employment"
     }
   ]
 }
