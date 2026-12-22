@@ -149,7 +149,10 @@ function refreshVoices() {
   const select = $("voice-select");
   const previous = select.value;
   select.innerHTML = '<option value="">Voix par défaut</option>';
+  const allowed = ["fr", "en", "ar"]; // français, anglais, arabe (la darija utilise une voix arabe)
   availableVoices.forEach((voice, index) => {
+    const base = voice.lang.replace(/_/g, "-").toLowerCase().split("-")[0];
+    if (!allowed.includes(base)) return;
     const option = document.createElement("option");
     option.value = String(index);
     option.textContent = voice.name + " (" + voice.lang + ")";
@@ -496,3 +499,55 @@ window.addEventListener("DOMContentLoaded", () => {
     navigator.serviceWorker.register("./sw.js").catch(() => {});
   }
 });
+
+
+// ══════════ 4b. VOIX NATURELLE · Edge TTS via GitHub Actions ══════════
+const EDGE_REPO = "nadirboumenir-glitch/auto-video-ai";
+const EDGE_BY_LANG = {fr: "fr-FR-HenriNeural", en: "en-US-GuyNeural", ar: "ar-SA-HamedNeural", dz: "ar-DZ-IsmaelNeural"};
+const edgeSign = n => (n >= 0 ? "+" : "-") + Math.abs(n);
+
+function syncEdgeVoice() {
+  const lang = $("script-lang") && $("script-lang").value;
+  if (EDGE_BY_LANG[lang]) $("edge-voice").value = EDGE_BY_LANG[lang];
+}
+if ($("script-lang")) $("script-lang").addEventListener("change", syncEdgeVoice);
+syncEdgeVoice();
+
+function requestEdgeVoice() {
+  const text = $("script-output").value.trim();
+  if (!text) { $("edge-status").textContent = "Génère ou écris d'abord un script."; return; }
+  if (text.length > 3000) { $("edge-status").textContent = "Script trop long (max 3000 caractères)."; return; }
+  const id = String(Date.now());
+  const rate = edgeSign(Math.round((Number($("voice-rate").value) - 1) * 100)) + "%";
+  const pitch = edgeSign(Math.round((Number($("voice-pitch").value) - 1) * 100)) + "Hz";
+  const body = "voice: " + $("edge-voice").value + "\nrate: " + rate + "\npitch: " + pitch + "\nid: " + id + "\n---\n" + text;
+  const url = "https://github.com/" + EDGE_REPO + "/issues/new?title=" + encodeURIComponent("[VOIX] " + id) + "&body=" + encodeURIComponent(body);
+  if (url.length > 7500) { $("edge-status").textContent = "Script trop long pour cette méthode (environ 1 200 caractères arabes, 2 500 latins). Raccourcis-le."; return; }
+  try { localStorage.setItem("avai.edgeId", id); } catch (e) {}
+  $("edge-status").textContent = "Demande prête (n° " + id + "). Touche « Submit new issue » dans GitHub, puis reviens ici après 2 à 3 minutes.";
+  window.open(url, "_blank", "noopener");
+}
+
+async function fetchEdgeVoice() {
+  let id = null;
+  try { id = localStorage.getItem("avai.edgeId"); } catch (e) {}
+  if (!id) { $("edge-status").textContent = "Aucune demande en cours. Commence par l'étape 1."; return; }
+  $("edge-status").textContent = "Recherche du MP3...";
+  try {
+    const mp3 = await fetch("./voices/" + id + ".mp3?t=" + Date.now(), {cache: "no-store"});
+    if (!mp3.ok) { $("edge-status").textContent = "Pas encore prêt. Vérifie que l'issue a bien été envoyée, puis réessaie dans 1 à 2 minutes."; return; }
+    const mp3Url = URL.createObjectURL(await mp3.blob());
+    const player = $("edge-player");
+    player.src = mp3Url; player.hidden = false;
+    const a = $("edge-mp3"); a.href = mp3Url; a.download = "narration-" + id + ".mp3"; a.hidden = false;
+    const srt = await fetch("./voices/" + id + ".srt?t=" + Date.now(), {cache: "no-store"});
+    if (srt.ok) {
+      const b = $("edge-srt");
+      b.href = URL.createObjectURL(new Blob([await srt.text()], {type: "application/x-subrip"}));
+      b.download = "sous-titres-" + id + ".srt"; b.hidden = false;
+    }
+    $("edge-status").textContent = "MP3 prêt.";
+  } catch (e) {
+    $("edge-status").textContent = "Impossible de récupérer le MP3 (connexion ?).";
+  }
+}
