@@ -1,0 +1,52 @@
+name: VOIX EDGE
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  voice:
+    if: github.actor == github.repository_owner && startsWith(github.event.issue.title, '[VOIX]')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installer Edge TTS
+        run: pip install edge-tts==7.4.2
+
+      - name: Générer la voix
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+        run: python scripts/make_voice.py
+
+      - name: Enregistrer le MP3
+        run: |
+          git config user.name "AUTO VIDEO AI"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A voices
+          git diff --cached --quiet || git commit -m "Voix Edge TTS générée"
+          git pull --rebase
+          git push
+
+      - name: Répondre et fermer l'issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue comment ${{ github.event.issue.number }} --body "MP3 généré. Reviens dans l'application et touche « Récupérer le MP3 » (compte 1 à 2 minutes pour la mise en ligne)."
+          gh issue close ${{ github.event.issue.number }}
+
+      - name: Signaler un échec
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue comment ${{ github.event.issue.number }} --body "La génération a échoué. Ouvre l'onglet Actions du dépôt pour voir l'erreur."
+          gh issue close ${{ github.event.issue.number }}
