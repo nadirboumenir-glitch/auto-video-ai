@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T07:30:22.027826+00:00",
+  "updated_at": "2026-12-23T09:06:44.117975+00:00",
   "stories": [
     {
       "source": "BBC",
@@ -103,13 +103,23 @@
     },
     {
       "source": "Guardian",
-      "title": "‘I prefer to lose than be dishonest’: De Zerbi claims Spurs will not play-act for penalties",
-      "url": "https://www.theguardian.com/football/2026/dec/22/roberto-de-zerbi-spurs-not-play-act-penalties"
+      "title": "The 100 best male footballers in the world 2026 – Nos 100-11",
+      "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026"
+    },
+    {
+      "source": "Guardian",
+      "title": "After review: a clear and obvious history of football’s first decade with VAR",
+      "url": "https://www.theguardian.com/football/2026/dec/23/after-review-a-clear-and-obvious-history-of-footballs-first-decade-with-var"
     },
     {
       "source": "Guardian",
       "title": "England assistant Anthony Barry in talks to become Ipswich manager",
       "url": "https://www.theguardian.com/football/2026/dec/22/ipswich-england-assistant-anthony-barry-new-manager"
+    },
+    {
+      "source": "Guardian",
+      "title": "‘I prefer to lose than be dishonest’: De Zerbi claims Spurs will not play-act for penalties",
+      "url": "https://www.theguardian.com/football/2026/dec/22/roberto-de-zerbi-spurs-not-play-act-penalties"
     },
     {
       "source": "Guardian",
@@ -120,11 +130,6 @@
       "source": "Guardian",
       "title": "Miles better? The running data that could help Premier League teams go the distance",
       "url": "https://www.theguardian.com/football/2026/dec/22/miles-better-the-running-data-that-could-help-premier-league-teams-go-the-distance"
-    },
-    {
-      "source": "Guardian",
-      "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
-      "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death"
     },
     {
       "source": "Guardian",
@@ -140,11 +145,6 @@
       "source": "Guardian",
       "title": "Gustav Isaksen double fires Lazio to Supercoppa glory against Inter",
       "url": "https://www.theguardian.com/football/2026/dec/22/inter-lazio-supercoppa-italiana-final-gustav-isaksen"
-    },
-    {
-      "source": "Guardian",
-      "title": "The 100 best male footballers in the world 2026 – Nos 100-41",
-      "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026"
     },
     {
       "source": "Guardian",
@@ -178,6 +178,11 @@
     },
     {
       "source": "Guardian",
+      "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
+      "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death"
+    },
+    {
+      "source": "Guardian",
       "title": "Southampton fined £80,000 over provocative ‘spygate’ celebrations",
       "url": "https://www.theguardian.com/football/2026/dec/22/southampton-fined-80000-over-provocative-spygate-celebrations-middlesbrough"
     },
@@ -195,11 +200,6 @@
       "source": "Guardian",
       "title": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
       "url": "https://www.theguardian.com/football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window"
-    },
-    {
-      "source": "Guardian",
-      "title": "Gianni Infantino sidelined Fifa council when pledging to spearhead $75m investment in Trump’s Board of Peace",
-      "url": "https://www.theguardian.com/football/2026/dec/21/gianni-infantino-sidelined-fifa-council-pledging-donald-trump-board-of-peace"
     }
   ]
 }
