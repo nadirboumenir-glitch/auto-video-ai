@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T17:58:11.227686+00:00",
+  "updated_at": "2026-12-23T19:13:45.101933+00:00",
   "stories": [
     {
       "source": "BBC",
@@ -183,6 +183,11 @@
     },
     {
       "source": "Guardian",
+      "title": "Cole Palmer’s home burgled during Chelsea’s defeat by Aston Villa",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/23/cole-palmer-home-burgled-chelsea-defeat-aston-villa"
+    },
+    {
+      "source": "Guardian",
       "title": "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
       "url": "https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso"
     },
@@ -195,11 +200,6 @@
       "source": "Guardian",
       "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
       "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death"
-    },
-    {
-      "source": "Guardian",
-      "title": "Southampton fined £80,000 over provocative ‘spygate’ celebrations",
-      "url": "https://www.theguardian.com/football/2026/dec/22/southampton-fined-80000-over-provocative-spygate-celebrations-middlesbrough"
     }
   ]
 }
