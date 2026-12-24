@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-24T11:58:59.672616+00:00",
+  "updated_at": "2026-12-24T13:22:00.358799+00:00",
   "stories": [
+    {
+      "source": "BBC",
+      "title": "Barry to remain with England as Ipswich move off",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
+      "title": "Norwich appoint Tomasson head coach in Clement's absence",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
+      "title": "Richarlison departs Spurs to join Trabzonspor in £10m deal",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
+      "title": "Yeboah, Asprilla, Wanchope - who is your club's cult hero?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c5vg21m8emlro?at_medium=RSS&at_campaign=rss"
+    },
     {
       "source": "BBC",
       "title": "Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season",
@@ -8,13 +28,8 @@
     },
     {
       "source": "BBC",
-      "title": "Norwich to appoint Tomasson as interim head coach",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "Premier League cult heroes - tell us your stories",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c5vg21m8emlro?at_medium=RSS&at_campaign=rss"
+      "title": "Liverpool favour Fajardo as new technical director",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
@@ -43,8 +58,8 @@
     },
     {
       "source": "BBC",
-      "title": "Ex-midfielder Barton in prison for Christmas as bail refused",
-      "url": "https://www.bbc.co.uk/news/articles/cmn88je29wv5o?at_medium=RSS&at_campaign=rss"
+      "title": "Quiz: Can you guess our EFL festive footballers XI?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6y00r7e4pkdo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
@@ -53,13 +68,18 @@
     },
     {
       "source": "BBC",
-      "title": "Who is in Ballon d'Or contention at halfway point?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro?at_medium=RSS&at_campaign=rss"
+      "title": "Ex-midfielder Barton in prison for Christmas as bail refused",
+      "url": "https://www.bbc.co.uk/news/articles/cmn88je29wv5o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
       "title": "Arsenal must 'minimise risk' to Saka - Arteta",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
+      "title": "Who is in Ballon d'Or contention at halfway point?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
@@ -73,28 +93,8 @@
     },
     {
       "source": "BBC",
-      "title": "Ekitike, Bradley recovery 'slower than expected' - Iraola",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
       "title": "Bolton defender Taylor charged with rape",
       "url": "https://www.bbc.co.uk/news/articles/cmdxx93wrx37o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "The lost art of nicknames, and why Brazilians are dropping them",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck987n03gqyvo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "Promes drug smuggling sentence extended",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cj622gp11xqzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "Sunderland's Brobbey suffers 'significant' injury setback",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cv5yy3ye4z0wo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
@@ -103,12 +103,22 @@
     },
     {
       "source": "Guardian",
-      "title": "The 100 best male footballers in the world 2026",
-      "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026"
+      "title": "The 100 best footballers of 2026: our football team are answering your questions – live",
+      "url": "https://www.theguardian.com/football/live/2026/dec/23/100-best-footballers-2026-ask-guardian-football-team"
     },
     {
       "source": "Guardian",
-      "title": "Norwich to appoint Tomasson until end of season after Clement’s cancer diagnosis",
+      "title": "Moving the Goalposts | Brighton plot landmark women’s stadium with hope that ‘others follow suit’",
+      "url": "https://www.theguardian.com/football/2026/dec/24/brighton-womens-stadium-moving-the-goalposts-newsletter"
+    },
+    {
+      "source": "Guardian",
+      "title": "Ipswich pull plug on Anthony Barry move and resume search for new manager",
+      "url": "https://www.theguardian.com/football/2026/dec/24/ipswich-anthony-barry-end-interest-resume-search-new-manager"
+    },
+    {
+      "source": "Guardian",
+      "title": "Norwich appoint Tomasson until end of season after Clement’s cancer diagnosis",
       "url": "https://www.theguardian.com/football/2026/dec/24/norwich-jon-dahl-tomasson-head-coach-philippe-clement-cancer"
     },
     {
@@ -118,18 +128,13 @@
     },
     {
       "source": "Guardian",
-      "title": "Ange Postecoglou wins trophy in first season with Al-Nassr as Ronaldo scores penalty",
-      "url": "https://www.theguardian.com/football/2026/dec/24/australian-ange-postecoglou-trophy-al-nassr-saudi-super-cup-ronaldo-scores-penalty"
+      "title": "Brazil dream turns to nightmare for crisis-hit Indian football – but hope remains",
+      "url": "https://www.theguardian.com/football/2026/dec/24/india-national-team-brazil-friendly-finances-crisis"
     },
     {
       "source": "Guardian",
       "title": "Have Arsenal been underwhelming? Three big questions for the Premier League leaders",
       "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta"
-    },
-    {
-      "source": "Guardian",
-      "title": "USWNT star Sophia Wilson to leave Portland Thorns after seven NWSL seasons",
-      "url": "https://www.theguardian.com/football/2026/dec/23/sophia-wilson-portland-thorns-departure-nwsl-uswnt"
     },
     {
       "source": "Guardian",
@@ -143,18 +148,13 @@
     },
     {
       "source": "Guardian",
+      "title": "Harry Kane and the gamble that paid off to make him the best in the world",
+      "url": "https://www.theguardian.com/football/2026/dec/24/harry-kane-gamble-best-world-bayern-munich-england"
+    },
+    {
+      "source": "Guardian",
       "title": "Chelsea decide the best option to replace Sam Kerr … is to sign Sam Kerr",
       "url": "https://www.theguardian.com/football/2026/dec/23/chelsea-women-sam-kerr-re-signs-gotham-fc-womens-super-league"
-    },
-    {
-      "source": "Guardian",
-      "title": "The 100 best footballers of 2026: put your questions to our football team",
-      "url": "https://www.theguardian.com/football/live/2026/dec/23/100-best-footballers-2026-ask-guardian-football-team"
-    },
-    {
-      "source": "Guardian",
-      "title": "‘Shut up and start pedalling’: Gattuso’s Lazio cast-offs ride to Supercoppa glory | Nicky Bandini",
-      "url": "https://www.theguardian.com/football/2026/dec/23/lazio-revival-gennaro-gattuso-supercoppa-italiana-inter"
     },
     {
       "source": "Guardian",
