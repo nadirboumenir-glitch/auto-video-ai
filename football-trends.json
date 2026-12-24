@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T17:56:45.949608+00:00",
+  "updated_at": "2026-12-24T19:07:35.468737+00:00",
   "stories": [
     {
       "source": "BBC",
@@ -43,13 +43,13 @@
     },
     {
       "source": "BBC",
-      "title": "West Brom 'great escape' hero Hoult dies aged 54",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o?at_medium=RSS&at_campaign=rss"
+      "title": "EFL preview: Boro going up? McClaren going down?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwzdd16yy4r3o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
-      "title": "EFL preview: Boro going up? McClaren going down?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwzdd16yy4r3o?at_medium=RSS&at_campaign=rss"
+      "title": "Arsenal back in for Vinicius Jr - Friday's gossip",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
@@ -63,8 +63,8 @@
     },
     {
       "source": "BBC",
-      "title": "Man Utd push for January Nunez deal - Thursday's gossip",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6x22ywd0p9mo?at_medium=RSS&at_campaign=rss"
+      "title": "West Brom 'great escape' hero Hoult dies aged 54",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
@@ -108,18 +108,28 @@
     },
     {
       "source": "Guardian",
-      "title": "Norwich appoint Tomasson until end of season after Clement’s cancer diagnosis",
-      "url": "https://www.theguardian.com/football/2026/dec/24/norwich-jon-dahl-tomasson-head-coach-philippe-clement-cancer"
-    },
-    {
-      "source": "Guardian",
       "title": "Ipswich pull plug on Anthony Barry move and resume search for new manager",
       "url": "https://www.theguardian.com/football/2026/dec/24/ipswich-anthony-barry-end-interest-resume-search-new-manager"
     },
     {
       "source": "Guardian",
+      "title": "Norwich appoint Tomasson until end of season after Clement’s cancer diagnosis",
+      "url": "https://www.theguardian.com/football/2026/dec/24/norwich-jon-dahl-tomasson-head-coach-philippe-clement-cancer"
+    },
+    {
+      "source": "Guardian",
       "title": "David Moyes grapples with dysfunctional club as dark clouds gather at Everton",
       "url": "https://www.theguardian.com/football/2026/dec/24/david-moyes-everton-premier-league-the-friedkin-group"
+    },
+    {
+      "source": "Guardian",
+      "title": "Manchester United can look to rivals Forest for a sane recruitment strategy",
+      "url": "https://www.theguardian.com/football/2026/dec/24/manchester-united-nottingham-forest-premier-league-recruitment-strategy"
+    },
+    {
+      "source": "Guardian",
+      "title": "Have Arsenal been underwhelming? Three big questions for the Premier League leaders",
+      "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta"
     },
     {
       "source": "Guardian",
@@ -135,16 +145,6 @@
       "source": "Guardian",
       "title": "Brazil dream turns to nightmare for crisis-hit Indian football",
       "url": "https://www.theguardian.com/football/2026/dec/24/india-national-team-brazil-friendly-finances-crisis"
-    },
-    {
-      "source": "Guardian",
-      "title": "Have Arsenal been underwhelming? Three big questions for the Premier League leaders",
-      "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta"
-    },
-    {
-      "source": "Guardian",
-      "title": "Russell Hoult, goalkeeper and hero of West Brom’s ‘great escape’, dies aged 54",
-      "url": "https://www.theguardian.com/football/2026/dec/23/russell-hoult-west-brom-goalkeeper-dies-aged-54"
     },
     {
       "source": "Guardian",
@@ -178,6 +178,11 @@
     },
     {
       "source": "Guardian",
+      "title": "Russell Hoult, goalkeeper and hero of West Brom’s ‘great escape’, dies aged 54",
+      "url": "https://www.theguardian.com/football/2026/dec/23/russell-hoult-west-brom-goalkeeper-dies-aged-54"
+    },
+    {
+      "source": "Guardian",
       "title": "Former Netherlands footballer Quincy Promes jailed for eight years over drug smuggling and stabbing",
       "url": "https://www.theguardian.com/football/2026/dec/23/former-netherlands-footballer-quincy-promes-jailed-drug-smuggling-stabbing"
     },
@@ -195,11 +200,6 @@
       "source": "Guardian",
       "title": "Cole Palmer’s home burgled during Chelsea’s defeat by Aston Villa",
       "url": "https://www.theguardian.com/uk-news/2026/dec/23/cole-palmer-home-burgled-chelsea-defeat-aston-villa"
-    },
-    {
-      "source": "Guardian",
-      "title": "Jude Bellingham ‘humbled’ to receive freedom of Dudley at emotional ceremony",
-      "url": "https://www.theguardian.com/football/2026/dec/22/jude-bellingham-freedom-of-dudley-ceremony"
     }
   ]
 }
