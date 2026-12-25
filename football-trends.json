@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-12-25T11:54:41.613678+00:00",
+  "updated_at": "2026-12-25T13:13:18.588801+00:00",
   "stories": [
+    {
+      "source": "BBC",
+      "title": "66 goals in 10 games - the most remarkable day in English football history?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&at_campaign=rss"
+    },
     {
       "source": "BBC",
       "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
@@ -58,8 +63,8 @@
     },
     {
       "source": "BBC",
-      "title": "Will you beat our mega football nicknames quiz?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c4g4v4mm9r8o?at_medium=RSS&at_campaign=rss"
+      "title": "The country that doesn't play football... yet",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c5y03dermmeo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
@@ -68,23 +73,8 @@
     },
     {
       "source": "BBC",
-      "title": "A secret invite and other 'pinch-me' moments before Leicester woke up    ",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cy7j72nvzmzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "The country that doesn't play football... yet",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c5y03dermmeo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "From non-league to the World Cup - the Semenyo story",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cp9p9r7gg4eo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "How a football team rebuilt after 19 players died in plane crash",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck0ev91zlwgpo?at_medium=RSS&at_campaign=rss"
+      "title": "Life as a Wag in the transfer window",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx2jpgj24vlo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
@@ -93,13 +83,23 @@
     },
     {
       "source": "BBC",
-      "title": "The part-timers who won three Wembley finals in a row",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6y4z21xelk4o?at_medium=RSS&at_campaign=rss"
+      "title": "How a football team rebuilt after 19 players died in plane crash",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck0ev91zlwgpo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
-      "title": "73 goals from dropping deep - we ask Kane to break down how he did it",
-      "url": "https://www.bbc.co.uk/sport/articles/cx2z7rjn2p2o?at_medium=RSS&at_campaign=rss"
+      "title": "A secret invite and other 'pinch-me' moments before Leicester woke up    ",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cy7j72nvzmzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
+      "title": "From non-league to the World Cup - the Semenyo story",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cp9p9r7gg4eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
+      "title": "The part-timers who won three Wembley finals in a row",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6y4z21xelk4o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "Guardian",
@@ -108,13 +108,13 @@
     },
     {
       "source": "Guardian",
-      "title": "How Sam Bartram was lost in the Christmas Day fog at Stamford Bridge",
-      "url": "https://www.theguardian.com/football/2026/dec/25/sam-bartram-christmas-day-football-fog-charlton-chelsea"
+      "title": "‘No doubt’: Iraola insists Szoboszlai still has a place in Liverpool’s midfield",
+      "url": "https://www.theguardian.com/football/2026/dec/25/dominik-szoboszlai-liverpool-andoni-iraola-position-tactics-midfield"
     },
     {
       "source": "Guardian",
-      "title": "Aaron Ramsey is Bristol City’s top target after impressive start to managerial career",
-      "url": "https://www.theguardian.com/football/2026/dec/25/aaron-ramsey-bristol-city-top-target-manager-oxford"
+      "title": "How Sam Bartram was lost in the Christmas Day fog at Stamford Bridge",
+      "url": "https://www.theguardian.com/football/2026/dec/25/sam-bartram-christmas-day-football-fog-charlton-chelsea"
     },
     {
       "source": "Guardian",
@@ -125,6 +125,11 @@
       "source": "Guardian",
       "title": "The 100 best male footballers in the world 2026",
       "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026"
+    },
+    {
+      "source": "Guardian",
+      "title": "Aaron Ramsey is Bristol City’s top target after impressive start to managerial career",
+      "url": "https://www.theguardian.com/football/2026/dec/25/aaron-ramsey-bristol-city-top-target-manager-oxford"
     },
     {
       "source": "Guardian",
@@ -143,18 +148,13 @@
     },
     {
       "source": "Guardian",
-      "title": "Moving the Goalposts | Brighton plot landmark women’s stadium with hope that ‘others follow suit’",
-      "url": "https://www.theguardian.com/football/2026/dec/24/brighton-womens-stadium-moving-the-goalposts-newsletter"
-    },
-    {
-      "source": "Guardian",
       "title": "Harry Kane and the gamble that paid off to make him the best in the world",
       "url": "https://www.theguardian.com/football/2026/dec/24/harry-kane-gamble-best-world-bayern-munich-england"
     },
     {
       "source": "Guardian",
-      "title": "Have Arsenal been underwhelming? Three big questions for the Premier League leaders",
-      "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta"
+      "title": "Moving the Goalposts | Brighton plot landmark women’s stadium with hope that ‘others follow suit’",
+      "url": "https://www.theguardian.com/football/2026/dec/24/brighton-womens-stadium-moving-the-goalposts-newsletter"
     },
     {
       "source": "Guardian",
