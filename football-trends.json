@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T07:30:25.086216+00:00",
+  "updated_at": "2026-12-25T09:04:10.591255+00:00",
   "stories": [
     {
       "source": "BBC",
@@ -103,8 +103,23 @@
     },
     {
       "source": "Guardian",
+      "title": "‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far",
+      "url": "https://www.theguardian.com/football/2026/dec/25/thats-why-were-everyones-second-team-premier-league-fans-assess-the-season-so-far"
+    },
+    {
+      "source": "Guardian",
       "title": "Premier League: 10 things to look out for this weekend",
       "url": "https://www.theguardian.com/football/2026/dec/24/premier-league-10-things-to-look-out-for-this-weekend"
+    },
+    {
+      "source": "Guardian",
+      "title": "The 100 best male footballers in the world 2026",
+      "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026"
+    },
+    {
+      "source": "Guardian",
+      "title": "Aaron Ramsey is Bristol City’s top target after impressive start to managerial career",
+      "url": "https://www.theguardian.com/football/2026/dec/25/aaron-ramsey-bristol-city-top-target-manager-oxford"
     },
     {
       "source": "Guardian",
@@ -130,21 +145,6 @@
       "source": "Guardian",
       "title": "Errant shooting, most fouls and supersubs: the alternative Premier League awards for 2026",
       "url": "https://www.theguardian.com/football/2026/dec/24/alternative-premier-league-awards-2026-statistics"
-    },
-    {
-      "source": "Guardian",
-      "title": "Norwich appoint Tomasson until end of season after Clement’s cancer diagnosis",
-      "url": "https://www.theguardian.com/football/2026/dec/24/norwich-jon-dahl-tomasson-head-coach-philippe-clement-cancer"
-    },
-    {
-      "source": "Guardian",
-      "title": "Brazil dream turns to nightmare for crisis-hit Indian football",
-      "url": "https://www.theguardian.com/football/2026/dec/24/india-national-team-brazil-friendly-finances-crisis"
-    },
-    {
-      "source": "Guardian",
-      "title": "The 100 best male footballers in the world 2026",
-      "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026"
     },
     {
       "source": "Guardian",
@@ -178,6 +178,16 @@
     },
     {
       "source": "Guardian",
+      "title": "Norwich appoint Tomasson until end of season after Clement’s cancer diagnosis",
+      "url": "https://www.theguardian.com/football/2026/dec/24/norwich-jon-dahl-tomasson-head-coach-philippe-clement-cancer"
+    },
+    {
+      "source": "Guardian",
+      "title": "Brazil dream turns to nightmare for crisis-hit Indian football",
+      "url": "https://www.theguardian.com/football/2026/dec/24/india-national-team-brazil-friendly-finances-crisis"
+    },
+    {
+      "source": "Guardian",
       "title": "Russell Hoult, goalkeeper and hero of West Brom’s ‘great escape’, dies aged 54",
       "url": "https://www.theguardian.com/football/2026/dec/23/russell-hoult-west-brom-goalkeeper-dies-aged-54"
     },
@@ -190,16 +200,6 @@
       "source": "Guardian",
       "title": "Manchester United’s Senne Lammens says Forest game is ‘most important of our lives’",
       "url": "https://www.theguardian.com/football/2026/dec/23/manchester-united-nottingham-forest-game-most-important-of-our-lives-senne-lammens-pochettino"
-    },
-    {
-      "source": "Guardian",
-      "title": "New York Cosmos to cease operations amid unpaid wages and ownership breakdown",
-      "url": "https://www.theguardian.com/football/2026/dec/23/new-york-cosmos-usl-cease-operations"
-    },
-    {
-      "source": "Guardian",
-      "title": "Cole Palmer’s home burgled during Chelsea’s defeat by Aston Villa",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/23/cole-palmer-home-burgled-chelsea-defeat-aston-villa"
     }
   ]
 }
