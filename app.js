@@ -28,6 +28,21 @@ function radarMessage(code) {
   };
   return m[code] || ("Erreur inattendue : " + code);
 }
+function mixSources(items) {
+  const groups = new Map();
+  items.forEach(item => {
+    const key = item.source || "";
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(item);
+  });
+  const queues = Array.from(groups.values()), mixed = [];
+  while (mixed.length < items.length) queues.forEach(q => { if (q.length) mixed.push(q.shift()); });
+  return mixed;
+}
+function formatDate(value) {
+  const time = Date.parse(value);
+  return isNaN(time) ? String(value) : new Date(time).toLocaleDateString("fr-FR");
+}
 async function loadRadar() {
   const status = $("radar-status"), list = $("trend-list");
   status.className = "status"; status.textContent = "Récupération des tendances…";
@@ -42,13 +57,13 @@ async function loadRadar() {
     try { data = await response.json(); } catch (e) { throw new Error("json"); }
     const items = Array.isArray(data) ? data : (data.stories || data.articles || data.trends || data.items || []);
     if (!items.length) throw new Error("empty");
-    radarItems = items.slice(0, 20);
+    radarItems = mixSources(items).slice(0, 20);
     list.innerHTML = radarItems.map((item, index) => {
       const title = item.title || item.name || item.headline || "Actualité sans titre";
       const source = item.source || item.publisher || item.site || "Source";
       const date = item.date || item.published || item.pubDate || "";
       const url = item.url || item.link || "";
-      return '<div class="item"><strong>' + (index + 1) + '. ' + escapeHTML(title) + '</strong><small>' + escapeHTML(source) + (date ? " · " + escapeHTML(date) : "") + '</small><div class="row" style="margin-top:6px">' + (url ? '<a style="color:#8fc2ff" href="' + escapeHTML(url) + '" target="_blank" rel="noopener">Lire la source</a>' : '') + '<button class="secondary mini" onclick="useTrend(' + index + ')">Utiliser comme sujet</button></div></div>';
+      return '<div class="item"><strong>' + (index + 1) + '. ' + escapeHTML(title) + '</strong><small>' + escapeHTML(source) + (date ? " · " + escapeHTML(formatDate(date)) : "") + (item.rumour ? " · Rumeur possible" : "") + '</small><div class="row" style="margin-top:6px">' + (url ? '<a style="color:#8fc2ff" href="' + escapeHTML(url) + '" target="_blank" rel="noopener">Lire la source</a>' : '') + '<button class="secondary mini" onclick="useTrend(' + index + ')">Utiliser comme sujet</button></div></div>';
     }).join("");
     let msg = radarItems.length + " tendance(s) chargée(s).";
     let cls = "status good";
@@ -136,6 +151,27 @@ async function copyScript() {
     $("script-output").select();
     $("script-status").textContent = "Sélectionne le texte puis utilise Copier.";
   }
+}
+
+
+function buildPrompt() {
+  const topic = $("topic").value.trim();
+  const facts = $("facts").value.trim();
+  const lang = {fr: "en français", en: "in English", ar: "بالعربية الفصحى", dz: "en darija algérienne (jamais marocaine), écrite en lettres arabes"}[$("script-lang").value];
+  const seconds = {short: 30, medium: 60, long: 90}[$("script-length").value];
+  return "Écris un script de vidéo football " + lang + ", d'environ " + seconds + " secondes.\n" +
+    "Sujet : " + topic + "\n" +
+    "Faits fournis :\n" + (facts || "(aucun)") + "\n\n" +
+    "Règles : utilise uniquement les faits fournis, n'invente ni citation, ni chiffre, ni transfert. " +
+    "Présente une rumeur comme une rumeur. Propose 3 accroches, choisis la meilleure, puis donne : accroche, développement, révélation, conclusion, appel à l'action.";
+}
+async function copyPrompt() {
+  if (!$("topic").value.trim()) { $("script-status").textContent = "Saisis d'abord un sujet."; return; }
+  const text = buildPrompt();
+  if (await copyText(text)) { $("script-status").textContent = "Demande copiée. Colle-la dans ton IA."; return; }
+  $("script-output").value = text;
+  $("script-output").select();
+  $("script-status").textContent = "Copie automatique impossible : copie le texte sélectionné.";
 }
 
 
@@ -471,12 +507,13 @@ function initChannels() {
 
 
 // ══════════ 8. NAVIGATION · onglets ══════════
-const TABS = ["radar", "create", "studio", "channels"];
+const TABS = ["home", "radar", "create", "studio", "channels", "settings"];
 function showTab(name) {
-  if (!TABS.includes(name)) name = "radar";
+  if (!TABS.includes(name)) name = "home";
   TABS.forEach(t => {
     $("tab-" + t).classList.toggle("active", t === name);
-    $("nav-" + t).classList.toggle("on", t === name);
+    const nav = $("nav-" + t);
+    if (nav) nav.classList.toggle("on", t === name);
   });
   try { history.replaceState(null, "", "#" + name); } catch (e) {}
   window.scrollTo(0, 0);
