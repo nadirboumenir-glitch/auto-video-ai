@@ -2,11 +2,12 @@
 
 | Fichier | Rôle |
 |---|---|
-| `index.html` | Structure : 4 onglets (Radar, Créer, Studio, Chaînes) |
+| `index.html` | Structure : onglets Tableau de bord, Radar, Créer, Studio, Chaînes, Paramètres |
 | `style.css` | Apparence mobile |
 | `app.js` | Logique, découpée en 8 blocs numérotés |
 | `sw.js` | Service worker (cache hors ligne, réseau d'abord) |
 | `manifest.webmanifest` | Installation PWA |
+| `scripts/radar.py` | Collecte, dédoublonne et date les actualités |
 | `football-trends.json` | Tendances, écrit par le workflow |
 | `.github/workflows/radar.yml` | Met à jour les tendances toutes les heures |
 
