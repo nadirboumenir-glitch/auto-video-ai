@@ -13,6 +13,7 @@ import edge_tts
 ALLOWED_VOICES = {
     "fr-FR-HenriNeural", "en-US-GuyNeural", "en-GB-RyanNeural",
     "ar-SA-HamedNeural", "ar-DZ-IsmaelNeural",
+    "fr-FR-DeniseNeural", "en-US-JennyNeural", "ar-SA-ZariyahNeural", "ar-DZ-AminaNeural",
 }
 MAX_CHARS = 3000
 KEEP_LAST = 20

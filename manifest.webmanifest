@@ -1,13 +1,13 @@
 {
   "id": "./",
-  "name": "AUTO VIDEO AI",
-  "short_name": "AUTO VIDEO AI",
+  "name": "AI VIDEO STUDIO",
+  "short_name": "AI VIDEO STUDIO",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#0b1220",
   "theme_color": "#101827",
-  "description": "FOOTBALL ZONE",
+  "description": "Création vidéo intelligente.",
   "lang": "fr",
   "icons": [
     {

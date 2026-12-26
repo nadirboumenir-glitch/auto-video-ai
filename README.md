@@ -1,15 +1,4 @@
-# AUTO VIDEO AI · FOOTBALL ZONE
-
-| Fichier | Rôle |
-|---|---|
-| `index.html` | Structure : onglets Tableau de bord, Radar, Créer, Studio, Chaînes, Paramètres |
-| `style.css` | Apparence mobile |
-| `app.js` | Logique, découpée en 8 blocs numérotés |
-| `sw.js` | Service worker (cache hors ligne, réseau d'abord) |
-| `manifest.webmanifest` | Installation PWA |
-| `scripts/radar.py` | Collecte, dédoublonne et date les actualités |
-| `football-trends.json` | Tendances, écrit par le workflow |
-| `.github/workflows/radar.yml` | Met à jour les tendances toutes les heures |
-
-Flux : **Radar** (choisir un sujet) → **Créer** (script) → **Studio** (voix, micro, vidéo) → **Chaînes** (pack, validation humaine, publication manuelle).
-Rien n'est publié sans validation. Aucune clé secrète dans cette page.
+# AI VIDEO STUDIO
+Opérationnel : brouillon de scénario, accroches par modèles, montage d’images avec sous-titres et audio importé, export vidéo et SRT, bibliothèque locale.
+Partiel : voix (aperçu appareil, MP3 via issue GitHub), contrôle qualité (liste de vérification), styles (transmis à la demande IA).
+Non connecté : IA générative, recherche de visuels, traduction, publication, statistiques des plateformes, interface arabe.
