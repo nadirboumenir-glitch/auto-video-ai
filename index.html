@@ -17,7 +17,8 @@
 <div class="grid"><label>Voix (MP3)<select id="gender"><option value="0">Masculine</option><option value="1">Féminine</option></select></label><label>Voix de l’appareil<select id="voice"></select></label><label>Vitesse<input id="rate" type="range" min=".7" max="1.3" step=".1" value="1"></label><label>Tonalité<input id="pitch" type="range" min=".7" max="1.3" step=".1" value="1"></label></div>
 <button id="speak" class="alt">Écouter</button> <button id="edge" class="alt">Demander un MP3 (GitHub)</button>
 <p class="note">La voix de l’appareil sert d’aperçu et n’entre pas dans la vidéo. Importe le MP3 ou ton enregistrement ci-dessous.</p>
-<h2>Montage</h2>
+<h2>Vidéos libres</h2><input id="query" placeholder="Ex. : football stadium (en anglais de préférence)"><button id="find">Chercher sur Wikimedia Commons</button><div id="results" class="grid"></div>
+<h2>Montage</h2><p id="count" class="note"></p><button id="clear" class="alt">Vider les visuels</button>
 <label>Images<input id="images" type="file" accept="image/*" multiple></label><label>Narration (audio)<input id="audio" type="file" accept="audio/*"></label>
 <label class="check"><input id="mute" type="checkbox">Vidéo muette volontaire</label>
 <label class="check"><input id="rights" type="checkbox">J’ai les droits sur ces médias</label>

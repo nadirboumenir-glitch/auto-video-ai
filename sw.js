@@ -1,4 +1,4 @@
-const CACHE_NAME = "auto-video-ai-v12";
+const CACHE_NAME = "auto-video-ai-v14";
 const FILES = ["./", "./index.html", "./style.css", "./app.js", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", event => {

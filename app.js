@@ -29,13 +29,62 @@ function button(parent, label, action) {
   const b = document.createElement("button"); b.className = "alt"; b.textContent = label; b.onclick = action; parent.append(b, " "); return b;
 }
 
+async function load(file) {
+  if (!file.type.startsWith("video/")) return createImageBitmap(file);
+  const video = document.createElement("video");
+  video.muted = true; video.loop = true; video.playsInline = true; video.preload = "auto";
+  await new Promise((ok, fail) => { video.onloadeddata = ok; video.onerror = () => fail(new Error("vidéo illisible")); video.src = URL.createObjectURL(file); });
+  return video;
+}
+const pauseClips = () => images.forEach(v => v.pause?.());
+async function addMedia(files) {
+  const loaded = await Promise.all(files.map(load));
+  media.push(...files); images.push(...loaded);
+  $("count").textContent = images.length + " visuel(s) dans le montage."; resize(); checks();
+}
+async function findClips() {
+  const q = $("query").value.trim() || $("topic").value.trim() || "football";
+  $("results").textContent = "Recherche…";
+  const params = new URLSearchParams({action: "query", format: "json", origin: "*", generator: "search", gsrsearch: "filetype:video " + q, gsrnamespace: 6, gsrlimit: 12, prop: "videoinfo", viprop: "url|derivatives|extmetadata", viurlwidth: 320});
+  try {
+    const data = await (await fetch("https://commons.wikimedia.org/w/api.php?" + params)).json();
+    const cards = Object.values(data.query?.pages || {}).flatMap(page => {
+      const info = page.videoinfo?.[0], meta = info?.extmetadata || {}, license = meta.LicenseShortName?.value || "";
+      if (!/^(CC0|CC BY(-SA)?( |$)|Public domain)/i.test(license)) return [];
+      const small = (info.derivatives || []).filter(d => d.type?.startsWith("video/webm") && d.height >= 360).sort((x, y) => x.height - y.height)[0];
+      const author = new DOMParser().parseFromString(meta.Artist?.value || "Auteur inconnu", "text/html").body.textContent.trim();
+      const card = document.createElement("article"), img = document.createElement("video"), credit = document.createElement("a");
+      img.controls = true; img.playsInline = true; img.preload = "none"; img.poster = info.thumburl || ""; img.src = small?.src || info.url; img.title = page.title; img.style.width = "100%";
+      credit.href = info.descriptionurl; credit.target = "_blank"; credit.rel = "noopener"; credit.textContent = author + " · " + license; credit.style.color = "#c4b5fd";
+      const add = button(card, "Ajouter", async () => {
+        add.disabled = true; say("Téléchargement du clip…");
+        try {
+          const response = await fetch(small?.src || info.url);
+          if (!response.ok) throw new Error("code " + response.status);
+          const blob = await response.blob();
+          if (blob.size > 60e6) throw new Error("clip trop lourd");
+          await addMedia([new File([blob], page.title, {type: blob.type.startsWith("video/") ? blob.type : "video/webm"})]);
+          $("source").value += `${page.title} — ${author}, ${license}, ${info.descriptionurl} (vérifié le ${new Date().toLocaleDateString("fr-FR")}); `;
+          $("rights").checked = false; save(); checks(); say("Clip ajouté. Vérifie sa licence puis confirme les droits.");
+        } catch (e) { add.disabled = false; say("Clip non ajouté : " + e.message); }
+      });
+      card.prepend(img, credit);
+      return [card];
+    });
+    $("results").replaceChildren(...cards);
+    if (!cards.length) $("results").textContent = "Aucune vidéo libre trouvée. Essaie d’autres mots, en anglais.";
+  } catch { $("results").textContent = "Recherche impossible (connexion ou service indisponible)."; }
+}
 function draw(time) {
   const c = $("canvas"), x = c.getContext("2d"), {width: w, height: h} = c, length = +$("duration").value;
   x.fillStyle = "#000"; x.fillRect(0, 0, w, h);
   if (images.length) {
     const step = length / images.length, i = Math.min(images.length - 1, Math.floor(time / step)), img = images[i];
-    const k = Math.max(w / img.width, h / img.height) * (1 + .08 * (time % step) / step);
-    x.drawImage(img, (w - img.width * k) / 2, (h - img.height * k) / 2, img.width * k, img.height * k);
+    images.forEach((v, n) => { if (n !== i) v.pause?.(); });
+    if (busy && img.paused) img.play().catch(() => {});
+    const iw = img.videoWidth || img.width, ih = img.videoHeight || img.height;
+    const k = Math.max(w / iw, h / ih) * (img.play ? 1 : 1 + .08 * (time % step) / step);
+    x.drawImage(img, (w - iw * k) / 2, (h - ih * k) / 2, iw * k, ih * k);
   }
   const cue = cues().find(q => time < q.end);
   if (!cue) return;
@@ -51,7 +100,7 @@ function draw(time) {
   });
 }
 function checks() {
-  const list = [["Visuels importés", images.length], ["Scénario", sentences().length], ["Accroche choisie", $("hook").value.trim()], ["Audio présent ou muet voulu", narration || $("mute").checked], ["Droits confirmés", $("rights").checked]];
+  const list = [["Visuels ajoutés", images.length], ["Scénario", sentences().length], ["Accroche choisie", $("hook").value.trim()], ["Audio présent ou muet voulu", narration || $("mute").checked], ["Droits confirmés", $("rights").checked]];
   $("checks").replaceChildren(...list.map(([t, ok]) => Object.assign(document.createElement("li"), {textContent: (ok ? "✅ " : "❌ ") + t})));
   return list.every(q => q[1]);
 }
@@ -70,7 +119,7 @@ function thumbnail() {
 async function edit(v) {
   v.project.forEach(([i, value]) => $(i).value = value);
   media = v.media || []; narration = v.narration || null;
-  images = await Promise.all(media.map(f => createImageBitmap(f)));
+  const files = media; media = []; images = []; await addMedia(files);
   $("images").value = ""; $("audio").value = ""; $("mute").checked = !narration; $("rights").checked = false;
   resize(); save(); checks(); show("create"); say("Projet rouvert avec ses images et son audio.");
 }
@@ -113,7 +162,7 @@ async function render(record) {
       say("Vidéo enregistrée dans l’onglet Vidéos.");
     } else say("Aperçu terminé.");
   } catch (e) { say("Échec : " + e.message); }
-  finally { busy = false; ctx?.close(); }
+  finally { busy = false; ctx?.close(); pauseClips(); }
 }
 
 function db(mode, action) {
@@ -196,11 +245,16 @@ $("edge").onclick = () => {
   open(url, "_blank", "noopener"); say("Envoie l’issue (publique), puis télécharge voices/" + id + ".mp3 depuis le dépôt.");
 };
 $("images").onchange = async e => {
-  try { media = [...e.target.files]; images = await Promise.all(media.map(f => createImageBitmap(f))); resize(); checks(); }
+  try { await addMedia([...e.target.files]); }
   catch { say("Une image est illisible."); }
+  e.target.value = "";
 };
 $("audio").onchange = e => { narration = e.target.files[0] || null; checks(); };
 $("filter").onchange = () => library();
+$("find").onclick = findClips;
+$("topic").addEventListener("change", findClips);
+findClips();
+$("clear").onclick = () => { pauseClips(); images = []; media = []; $("source").value = ""; $("count").textContent = ""; save(); resize(); checks(); };
 $("preview").onclick = () => render(false);
 $("render").onclick = () => render(true);
 $("srt").onclick = () => download(new Blob([srtText()]), "sous-titres.srt");
