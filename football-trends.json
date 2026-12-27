@@ -1,6 +1,12 @@
 {
-  "updated_at": "2026-12-27T19:01:38.222432+00:00",
+  "updated_at": "2026-12-27T19:51:35.248408+00:00",
   "stories": [
+    {
+      "source": "Google Tendances DZ",
+      "title": "crystal palace – arsenal",
+      "url": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t",
+      "date": "2026-12-27T10:10:00-08:00"
+    },
     {
       "source": "Google Tendances DZ",
       "title": "كريستال بالاس ضد آرسنال",
@@ -26,12 +32,6 @@
       "date": "2026-12-27T07:40:00-08:00"
     },
     {
-      "source": "Google Tendances DZ",
-      "title": "النصر ضد الوصل",
-      "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%83%D8%B1%D9%8A%D8%B3%D8%AA%D9%8A%D8%A7%D9%86%D9%88-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D9%8A%D8%B5%D8%AF%D9%85-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D9%82%D8%A8%D9%84-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D9%88%D8%B5%D9%84-%D9%81%D9%8A-%D8%A7%D9%93%D8%B3%D9%8A%D8%A7/bltd550edae40a1128b",
-      "date": "2026-12-27T07:20:00-08:00"
-    },
-    {
       "source": "Google Actu FR",
       "title": "Football : voici les résultats et le programme TV complets du Boxing Day en Premier League - CNews",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZ05zOS1IeW5wcEFfSVZ4aDJsWlBPZW5qLXdXUU5UZ1otTUZzS1FHbDY4aTZzRnh5RTZEdzJuYUJPbnhHSEtGenBkNW4yU1FOc3BNTjNNWC1BNWZYUUhscUg4ZTZzMW1SQjVmeEJvbmhoRWpuVHlBcWhHaVVDVm1qLS13T05md3pZa1NqelZRVTBkZkdWZ0tlaVljenhFQVF1Q1otQ1FiejVOYzN4SUtyNjN4a3JQN2JaZTNn?oc=5",
@@ -45,15 +45,15 @@
     },
     {
       "source": "Google Actu FR",
-      "title": "Football : le Boxing Day, l’instrumentalisation d'une tradition populaire à des fins sportives et commerciales - L'Humanité",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOejl5MWtLOHp5eXExX2hNOUl4QW1DT2ZGMV81YzF4eXlObERSMWJVSXp3cUxYRUEwYmRhOW1FdmJ3V0FlOEVZWUw5MDMtemxYWHpJMG0xX01CWjBMbnBuX0pDc3hlOEZ5UlhMQ3hkUlhyUTVuZGw0UVpTTjY1amo4ZXpiOU83WmpxYzB3Zk5TMWFVY3NNVDF3TzNFRXQ1ZEZBc3c2SnF0YUY1MHlqMi1LeUhxLXRtOTdFOXdNd0RGM0VTSWhwQ2tPUkRqNnJuMmhhdE9BaHVLZGwwSUxiTVdWVHBLXzhGYUZVWkE?oc=5",
-      "date": "2026-12-27T12:45:06+00:00"
-    },
-    {
-      "source": "Google Actu FR",
       "title": "Coventry City - Chelsea Statistiques: Football Scores & Résultats - Eurosport",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV0xwRnBjTlhlN0owRE9NRGhwRVVxUFEyQUpCQUMwYzUxbDZoaHFjdjFIRmxFdHJTVkpYYmNuRVJ1V053SzA4bF9VZVdOOTVuNlBYUVN1aFd6SDZ2clNUUDZrd3luelJCWDU1UmdvUm9oaE9ib1NCbHpWMTBZbkxQdzlaX2JvcEp0TFlUX1NyVlZFUlVYQko5dTFwSjFKalhrZ29MV1hOaVN6YzlEMWc?oc=5",
       "date": "2026-12-27T18:23:05+00:00"
+    },
+    {
+      "source": "Google Actu FR",
+      "title": "Le FC Saint-Gilles va ouvrir une école de football féminin - JHM",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnN1BZOUhMQ18tU21rWG9mWHltcEc4QUpQNnAzaFRvR1hDN2VyaXZRVUZENncwVFhyXzVQaDBUQzFGNnJqLTBxX1BVOUJ6WFZmQ3Zra00yd0t3UExab19iclZzMi1zc3JEMGozbXczTXlSUU9XUGRhYmdib1dfTU0?oc=5",
+      "date": "2026-12-27T19:00:00+00:00"
     },
     {
       "source": "Google Actu FR",
@@ -63,15 +63,21 @@
     },
     {
       "source": "Google Actu FR",
+      "title": "Entretien, normes… Dans les villages, ces terrains de football en sursis ou voués à disparaître - Le Figaro",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNWxIREdBbFhfeGRLZUFZdHFpWUI4ZWpaME5vcXJpV0JyQzJOdXR3enRSQVVDY1VXYldFTTZQRVBmTmFVbUJuQ3hVZkVWd0xMRV9OVkVqWUVnV0FCd2xMbkFqN2dVODlrWFRFSGhFUzd2S3JRbW01eVlJNEUzcnRwc3A2b1hlYUdMN2xESGZWNlhnSS1nVDlhSmJXVGt6WnJkazVYLUwtZnFhVFFGMFNGaEQzeTUtNXQ5aVpMbV9oQ3BydFBxSktlRk90WHFqUG5ZSmQ5LXYxT1pUdw?oc=5",
+      "date": "2026-12-27T19:00:00+00:00"
+    },
+    {
+      "source": "Google Actu FR",
       "title": "« Les lieux de culte modernes » : Olivier Létang s'interroge sur l'avenir des stades avec l'IA - Le Petit Lillois",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE13VElLc2gzbWx3SFN5dHdwRHZ6dl9nU3BGS0k2eGszb0VzcW4tTkJYeExBcjhXYk1IU1hJMmkzdmgzbUstLUoxeXlNcXhZd0ZTa3M1LWd1VGF6N01EVUZaNWE4aElhd2VpLXU5UlZuV1BMZw?oc=5",
       "date": "2026-12-27T15:01:00+00:00"
     },
     {
       "source": "Google Actu FR",
-      "title": "Le FC Saint-Gilles va ouvrir une école de football féminin - JHM",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnN1BZOUhMQ18tU21rWG9mWHltcEc4QUpQNnAzaFRvR1hDN2VyaXZRVUZENncwVFhyXzVQaDBUQzFGNnJqLTBxX1BVOUJ6WFZmQ3Zra00yd0t3UExab19iclZzMi1zc3JEMGozbXczTXlSUU9XUGRhYmdib1dfTU0?oc=5",
-      "date": "2026-12-27T19:00:00+00:00"
+      "title": "« L’objectif est de créer une ambiance festive et familiale » : l’US Feurs veut créer son kop de supporters - Le Progrès",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUF8zRDFENlhUazBZdG9RVGJfaElvR2xzQmE3b05EWUU4N3JRSGpZOHRCa3gwajJhVTZNOHVsT2Y3blBEMFZDN0hHQU1MNUpYNnloaGgwTVVhZGtYWXFYc09jNFhnZW9lVldyenRkeXBpeWcxU05kanN0NlhKSTB1d2NlU2JYcmxQTDIyeUJn?oc=5",
+      "date": "2026-12-27T18:01:46+00:00"
     },
     {
       "source": "Google Actu FR",
@@ -87,9 +93,9 @@
     },
     {
       "source": "Google Actu FR",
-      "title": "Résumé et casting Lacroix : \"Continuer sur cette dynamique\" Football 2026 - CANAL+",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQM2c2aXJCaWV6UUZXSHA3YU52MnlVejN0cHJYcTdKbkdUcVNycURBZ0VJNU1ScmFjZFZsOHVNOE9NZlBsZkhqb1N4ejVjaFl5WTVuVkRwR0dmMElGNlBHU05iX2NPdW1ERU5lM1NjRWFyVkFCTnpoQldDVFJFb3RsN3BCSWxNOEpqMVY2Tl9oSQ?oc=5",
-      "date": "2026-12-27T17:03:00+00:00"
+      "title": "Football : Retour sur les plus grosses boulettes de l'année 2026 - beIN SPORTS",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZTFQQ2tLWEdlek5xRjNkWUdpcTlBRXU1dGgzXzJsVTZTeW44dWdKTGNCVUFpWkVmN3VITTQ4X2pYNDBheTU4dm9nLU9xNmkzUGNpTDd0cUZQVW1lSzVsUUEwMVNsYjhtdlduT0psOHQtZmpnOVA5WVBxMnV4TWRWa1g5Wi1tM3hmNE41SnExWk52azZDYmZMUDFEb01GWERETlk5MHRsNGdTX2dmZ283a2dHbEZZQm5yMzhmbC1DWDFNS2lPTEwzb0hqMmZRRVpX?oc=5",
+      "date": "2026-12-27T16:30:00+00:00"
     },
     {
       "source": "Google Actu FR",
@@ -99,15 +105,9 @@
     },
     {
       "source": "Google Actu FR",
-      "title": "Football. Handball, DUT urbanisme… Le « parcours atypique » de Benjamin Charier jusqu’au recrutement à l’OL - Le Progrès",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYUJCbkpET2hrS2gxQ2tScjIyOV8xbXR3UW1TNzdiSXI0V1lXNFB3OUFraDI1TGlzUUtGLWRKT3FaWFNfZVRiWnRWUjVxdklvZXJEN3N3dGJDanZ6X1lPNVdrclEzN1BOMUNlZDJQUzdGbGx1UkwxU3BFOVV2YTFWXzMxbVFINTd0NWdyMm54Ynl1QTN6d19Gd2tZT29oWnY0d0x3NFpRbUQ1WkswUThaWm1UOVYya1JsZTFBTlBuMXoxeHdEWGpkeTA4M0xBUQ?oc=5",
-      "date": "2026-12-27T16:00:28+00:00"
-    },
-    {
-      "source": "Google Actu FR",
-      "title": "« Une bouffée d’oxygène pour un football italien en difficulté » : ces champions du monde italiens qui réclament leur chance chez les professionnels - Calciomio",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPY0NqZXVSWHBDeFFyUjExUHdKcEVyTnJHOEZWME5iNERTUWJXbU03SlJfREpZQXpWRU9TZzB1QWp6Q3pwNm9jNXBjRFdhUGptQ0ZDUWhqV1NnVkVEVHpReDV3UUtXYlVlWkhLbnk0d3FxT1NpZmNyc2k1VHRPczhkcjBkYXk1N2xiLWw0MER3Q3FCVlFSdG5lS2xsYkIwOHhwY053S0JvWXVRdjlTTTVVbTYzc2Flc2hRSHRaX0tkMDlLZGJucTlRbHZIaXNCWGQ1Q05ha3EtZHJpN1llU1pUTk1FWW1vQ0dWR0g3Y05TX0RyRzNlUUZUN0hRd1MyTkdHTXVqeEk3WQ?oc=5",
-      "date": "2026-12-27T16:49:33+00:00"
+      "title": "Résumé et casting Lacroix : \"Continuer sur cette dynamique\" Football 2026 - CANAL+",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQM2c2aXJCaWV6UUZXSHA3YU52MnlVejN0cHJYcTdKbkdUcVNycURBZ0VJNU1ScmFjZFZsOHVNOE9NZlBsZkhqb1N4ejVjaFl5WTVuVkRwR0dmMElGNlBHU05iX2NPdW1ERU5lM1NjRWFyVkFCTnpoQldDVFJFb3RsN3BCSWxNOEpqMVY2Tl9oSQ?oc=5",
+      "date": "2026-12-27T17:03:00+00:00"
     },
     {
       "source": "Google Actu FR",
@@ -117,9 +117,15 @@
     },
     {
       "source": "Google Actu FR",
-      "title": "Rumilly | Vallières-sur-Fier. Football : un bilan satisfaisant pour l’équipe 4 du GFA - Le Dauphiné Libéré",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOblBIRXFPdDlFX0JPZGJla1k4VGwwYnJLT3N6c0JRVFc2aDJnMUpHQ2FjbjZ4NVBkQnUtNzI4UVhyeUNyYjlQQ21yN0dtUGNTc0QxTS10Z0xoVWFSQ2dtNmVxTnNIaWdzNmFacmVhUnFXSnpLV3pmc0ZrWGtzcU5lMXBnWkxPQmY4a2xXREVZRnJ4SEV6cG02ZmV5X3NmZw?oc=5",
-      "date": "2026-12-27T16:44:51+00:00"
+      "title": "Manchester United - Nottingham Forest Compositions : Premier League Football - Eurosport",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNFc5QkoyNDFOaEx1dE8zNXVrM3oyTmVFcWZCU2lZbm4yaEg3SnZSQTk5R1ZfZlFwT05veV9IeDRkQW1MSE1sSURZWDdDYk56T1RVS3VobW1fQmRidmQ5Q3h3WjI5a2FiR0pFZ1pPVC00NGZtSVlXMmptTEZ1ejNKaFBsYWpZVnN6SGl0VlZQYm9TSzRvaDl1U0JuV0ZJUzBZSUtTVWVFSjh2c283NXNjYkJIbmVtUmUyOXFLZWVhNGE3UQ?oc=5",
+      "date": "2026-12-27T16:30:00+00:00"
+    },
+    {
+      "source": "Google Actu FR",
+      "title": "Football. Handball, DUT urbanisme… Le « parcours atypique » de Benjamin Charier jusqu’au recrutement à l’OL - Le Progrès",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYUJCbkpET2hrS2gxQ2tScjIyOV8xbXR3UW1TNzdiSXI0V1lXNFB3OUFraDI1TGlzUUtGLWRKT3FaWFNfZVRiWnRWUjVxdklvZXJEN3N3dGJDanZ6X1lPNVdrclEzN1BOMUNlZDJQUzdGbGx1UkwxU3BFOVV2YTFWXzMxbVFINTd0NWdyMm54Ynl1QTN6d19Gd2tZT29oWnY0d0x3NFpRbUQ1WkswUThaWm1UOVYya1JsZTFBTlBuMXoxeHdEWGpkeTA4M0xBUQ?oc=5",
+      "date": "2026-12-27T16:00:28+00:00"
     },
     {
       "source": "Google Actu FR",
@@ -135,21 +141,15 @@
     },
     {
       "source": "Google Actu FR",
-      "title": "Vallée du Guiers. Football : les jeunes du Vallée du Guiers FC doivent être plus réguliers - Le Dauphiné Libéré",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQmZpWUlCcF8tRGE5MW5ZdmZ6bW5OVGpaWGFOMG1Idnd4NmpPTV9xS0EzZzk2dGZSSzlFenZsWE5vUERTQW54WFFjNWlsX2k4bjJMTHV0NWV1U3hqMkNhX2YyUkx1NjR3bVJaWVduemZpWG9tdlJPdFpVWjlnWjAwXzFIXzRIUlhWcHV0SzdVdXhreHdMbXM3bjI4eDZQcy04MGhXanJMaUpLWWF6NDQzYW9YOG4?oc=5",
-      "date": "2026-12-27T18:25:40+00:00"
-    },
-    {
-      "source": "Google Actu FR",
       "title": "Football : le résumé complet de la victoire de Chelsea contre Coventry avec le triplé de Joao Pedro (vidéo) - CNews",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeExkTU9JUHFkTlZmVEVydEdzQzRWVWJRS2Q5RERQS2o2NS05LVlBSXRNNDJFZ3lBUklrVHFRQWRENy04YklULVJBMnRGcE81LU14SUFJR3QxNUFCUWtZRlhXR3RkdnI2VXJob1RFdWhoazh1UkkyTkJ5bUtDSUZVYkNWdlliSm00d1ctbm8xNHFpamc0Y29uUjFLQ1V6TDlFLUZRSUtFa0ZySkN2S0RLYzgwVHo?oc=5",
       "date": "2026-12-27T16:49:28+00:00"
     },
     {
       "source": "Google Actu FR",
-      "title": "Vallée du Guiers. Les U15 A doivent s’adapter au football à 11 - Le Dauphiné Libéré",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNXzRJTkM4TE15cnJvLVpTYy10VThGVU5ENF9XQWdnbm02aHpWV1J2RTdYekxRTDVpWHAtaWI4dG1ILUFnajJ1UzRWeVhYTVViRkFUOHRBcVFubTBTbFZwRldXSWtTOFVzdUhESFBSdENxOGdlalB6TkM2U2tNMXM5NjRnVl9Md2VobnE5Y0ZIeGpTZw?oc=5",
-      "date": "2026-12-27T18:24:43+00:00"
+      "title": "« Une bouffée d’oxygène pour un football italien en difficulté » : ces champions du monde italiens qui réclament leur chance chez les professionnels - Calciomio",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPY0NqZXVSWHBDeFFyUjExUHdKcEVyTnJHOEZWME5iNERTUWJXbU03SlJfREpZQXpWRU9TZzB1QWp6Q3pwNm9jNXBjRFdhUGptQ0ZDUWhqV1NnVkVEVHpReDV3UUtXYlVlWkhLbnk0d3FxT1NpZmNyc2k1VHRPczhkcjBkYXk1N2xiLWw0MER3Q3FCVlFSdG5lS2xsYkIwOHhwY053S0JvWXVRdjlTTTVVbTYzc2Flc2hRSHRaX0tkMDlLZGJucTlRbHZIaXNCWGQ1Q05ha3EtZHJpN1llU1pUTk1FWW1vQ0dWR0g3Y05TX0RyRzNlUUZUN0hRd1MyTkdHTXVqeEk3WQ?oc=5",
+      "date": "2026-12-27T16:49:33+00:00"
     },
     {
       "source": "BBC",
@@ -159,7 +159,7 @@
     },
     {
       "source": "BBC",
-      "title": "Rashford on target in vital Man Utd win - how they rated at Old Trafford",
+      "title": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
       "url": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-27T18:24:04+00:00"
     },
@@ -268,15 +268,15 @@
     },
     {
       "source": "BBC",
-      "title": "Donnarumma needs to be taken out of Man City team - Rooney",
-      "url": "https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-27T00:10:52+00:00"
+      "title": "Pochettino 'so happy' with win over Forest",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-27T19:14:52+00:00"
     },
     {
       "source": "Guardian",
       "title": "Crystal Palace v Arsenal: Premier League – live",
       "url": "https://www.theguardian.com/football/live/2026/dec/27/crystal-palace-v-arsenal-premier-league-live",
-      "date": "2026-12-27T18:44:22+00:00"
+      "date": "2026-12-27T19:33:43+00:00"
     },
     {
       "source": "Guardian",
