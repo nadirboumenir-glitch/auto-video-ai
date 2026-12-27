@@ -42,38 +42,60 @@ async function addMedia(files) {
   media.push(...files); images.push(...loaded);
   $("count").textContent = images.length + " visuel(s) dans le montage."; resize(); checks();
 }
+async function fromPexels(q, key) {
+  const shape = {"9:16": "portrait", "16:9": "landscape", "1:1": "square"}[$("format").value];
+  const response = await fetch("https://api.pexels.com/v1/videos/search?" + new URLSearchParams({query: q, per_page: 12, orientation: shape}), {headers: {Authorization: key}});
+  if (!response.ok) throw new Error("Pexels : erreur " + response.status + " (vérifie la clé)");
+  return (await response.json()).videos.flatMap(v => {
+    const files = v.video_files.filter(f => f.file_type === "video/mp4" && Math.min(f.width, f.height) <= 1080).sort((x, y) => y.width * y.height - x.width * x.height);
+    return files.length ? [{name: "pexels-" + v.id + ".mp4", url: files[0].link, poster: v.image, author: v.user.name, page: v.url, license: "Licence Pexels"}] : [];
+  });
+}
+async function fromPixabay(q, key) {
+  const cacheKey = "avs.pixabay." + q.toLowerCase();
+  let data;
+  try { const c = JSON.parse(localStorage.getItem(cacheKey)); if (Date.now() - c.time < 864e5) data = c.data; } catch {}
+  if (!data) {
+    const response = await fetch("https://pixabay.com/api/videos/?" + new URLSearchParams({key, q: q.slice(0, 100), per_page: 12, safesearch: true}));
+    if (!response.ok) throw new Error("Pixabay : erreur " + response.status + " (vérifie la clé)");
+    data = await response.json();
+    try { localStorage.setItem(cacheKey, JSON.stringify({time: Date.now(), data})); } catch {}
+  }
+  return data.hits.flatMap(v => {
+    const file = v.videos.medium?.url ? v.videos.medium : v.videos.small;
+    return file?.url ? [{name: "pixabay-" + v.id + ".mp4", url: file.url, poster: file.thumbnail, author: v.user, page: v.pageURL, license: "Licence Pixabay"}] : [];
+  });
+}
+function clipCard(clip) {
+  const card = document.createElement("article"), video = document.createElement("video"), credit = document.createElement("a");
+  video.controls = true; video.playsInline = true; video.preload = "none"; video.poster = clip.poster || ""; video.src = clip.url; video.style.width = "100%";
+  credit.href = clip.page; credit.target = "_blank"; credit.rel = "noopener"; credit.textContent = clip.author + " · " + clip.license;
+  const add = button(card, "Ajouter", async () => {
+    add.disabled = true; say("Téléchargement du clip…");
+    try {
+      const response = await fetch(clip.url);
+      if (!response.ok) throw new Error("code " + response.status);
+      const blob = await response.blob();
+      if (blob.size > 80e6) throw new Error("clip trop lourd");
+      await addMedia([new File([blob], clip.name, {type: "video/mp4"})]);
+      $("source").value += `${clip.name} — ${clip.author}, ${clip.license}, ${clip.page} (vérifié le ${new Date().toLocaleDateString("fr-FR")}); `;
+      $("rights").checked = false; save(); checks(); say("Clip ajouté. Confirme les droits.");
+    } catch (e) { add.disabled = false; say("Clip non ajouté : " + e.message); }
+  });
+  card.prepend(video, credit);
+  return card;
+}
 async function findClips() {
   const q = $("query").value.trim() || $("topic").value.trim() || "football";
+  const sources = [["pexels", fromPexels], ["pixabay", fromPixabay]].filter(([id]) => $(id).value.trim());
+  if (!sources.length) { $("results").textContent = "Colle au moins une clé gratuite pour afficher les vidéos."; return; }
   $("results").textContent = "Recherche…";
-  const params = new URLSearchParams({action: "query", format: "json", origin: "*", generator: "search", gsrsearch: "filetype:video " + q, gsrnamespace: 6, gsrlimit: 12, prop: "videoinfo", viprop: "url|derivatives|extmetadata", viurlwidth: 320});
-  try {
-    const data = await (await fetch("https://commons.wikimedia.org/w/api.php?" + params)).json();
-    const cards = Object.values(data.query?.pages || {}).flatMap(page => {
-      const info = page.videoinfo?.[0], meta = info?.extmetadata || {}, license = meta.LicenseShortName?.value || "";
-      if (!/^(CC0|CC BY(-SA)?( |$)|Public domain)/i.test(license)) return [];
-      const small = (info.derivatives || []).filter(d => d.type?.startsWith("video/webm") && d.height >= 360).sort((x, y) => x.height - y.height)[0];
-      const author = new DOMParser().parseFromString(meta.Artist?.value || "Auteur inconnu", "text/html").body.textContent.trim();
-      const card = document.createElement("article"), img = document.createElement("video"), credit = document.createElement("a");
-      img.controls = true; img.playsInline = true; img.preload = "none"; img.poster = info.thumburl || ""; img.src = small?.src || info.url; img.title = page.title; img.style.width = "100%";
-      credit.href = info.descriptionurl; credit.target = "_blank"; credit.rel = "noopener"; credit.textContent = author + " · " + license; credit.style.color = "#c4b5fd";
-      const add = button(card, "Ajouter", async () => {
-        add.disabled = true; say("Téléchargement du clip…");
-        try {
-          const response = await fetch(small?.src || info.url);
-          if (!response.ok) throw new Error("code " + response.status);
-          const blob = await response.blob();
-          if (blob.size > 60e6) throw new Error("clip trop lourd");
-          await addMedia([new File([blob], page.title, {type: blob.type.startsWith("video/") ? blob.type : "video/webm"})]);
-          $("source").value += `${page.title} — ${author}, ${license}, ${info.descriptionurl} (vérifié le ${new Date().toLocaleDateString("fr-FR")}); `;
-          $("rights").checked = false; save(); checks(); say("Clip ajouté. Vérifie sa licence puis confirme les droits.");
-        } catch (e) { add.disabled = false; say("Clip non ajouté : " + e.message); }
-      });
-      card.prepend(img, credit);
-      return [card];
-    });
-    $("results").replaceChildren(...cards);
-    if (!cards.length) $("results").textContent = "Aucune vidéo libre trouvée. Essaie d’autres mots, en anglais.";
-  } catch { $("results").textContent = "Recherche impossible (connexion ou service indisponible)."; }
+  const answers = await Promise.allSettled(sources.map(([id, search]) => search(q, $(id).value.trim())));
+  const cards = answers.flatMap(r => r.value || []).map(clipCard);
+  const errors = answers.filter(r => r.status === "rejected").map(r => r.reason.message);
+  $("results").replaceChildren(...cards);
+  if (errors.length) $("results").append(errors.join(" · "));
+  else if (!cards.length) $("results").textContent = "Aucune vidéo trouvée. Essaie d’autres mots, en anglais.";
 }
 function draw(time) {
   const c = $("canvas"), x = c.getContext("2d"), {width: w, height: h} = c, length = +$("duration").value;
@@ -253,6 +275,7 @@ $("audio").onchange = e => { narration = e.target.files[0] || null; checks(); };
 $("filter").onchange = () => library();
 $("find").onclick = findClips;
 $("topic").addEventListener("change", findClips);
+["pexels", "pixabay"].forEach(id => { try { $(id).value = localStorage.getItem("avs.key." + id) || ""; } catch {} $(id).onchange = () => { try { localStorage.setItem("avs.key." + id, $(id).value.trim()); } catch {} findClips(); }; });
 findClips();
 $("clear").onclick = () => { pauseClips(); images = []; media = []; $("source").value = ""; $("count").textContent = ""; save(); resize(); checks(); };
 $("preview").onclick = () => render(false);

@@ -6,4 +6,4 @@ input,select,textarea,button{font:inherit;color:inherit;background:var(--panel);
 button{width:auto;background:var(--accent);border:0;cursor:pointer}button.alt,nav button{background:var(--panel)}nav button.on{background:var(--accent)}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}label{display:block}.check input{width:auto;margin-right:8px}
 canvas,video{display:block;max-width:100%;max-height:60vh;margin:10px auto;border-radius:12px;background:#000}
-article{border-bottom:1px solid var(--line);padding:10px 0}section{display:none}section.on{display:block}
+a{color:#c4b5fd}article{border-bottom:1px solid var(--line);padding:10px 0}section{display:none}section.on{display:block}
