@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-30T17:02:03.770016+00:00",
+  "updated_at": "2026-12-30T17:57:33.133531+00:00",
   "stories": [
+    {
+      "source": "Google Tendances DZ",
+      "title": "rayan aït-nouri",
+      "url": "https://www.sportsmole.co.uk/football/man-city/transfer-talk/news/new-serie-a-heavyweight-want-ait-nouri-this-winter_612004.html",
+      "date": "2026-12-30T09:20:00-08:00"
+    },
     {
       "source": "Google Tendances DZ",
       "title": "usmh",
       "url": "https://www.competition.dz/actualites/ligue-2/wam-usmh-el-harrach-n-a-pas-le-droit-a-lerreur.html",
       "date": "2026-12-30T07:30:00-08:00"
-    },
-    {
-      "source": "Google Tendances DZ",
-      "title": "brésil",
-      "url": "https://www.lequipe.fr/Football/Actualites/Porte-disparu-a-la-suite-d-un-accident-en-mer-le-gardien-de-santos-diogenes-retrouve-mort/1753835",
-      "date": "2026-12-30T05:10:00-08:00"
     },
     {
       "source": "Google Actu FR",
@@ -21,15 +21,22 @@
     },
     {
       "source": "Google Actu FR",
-      "title": "\"Le football brésilien est en deuil\" : les réactions du monde du ballon rond après la mort du gardien de Santos Diogenes - Franceinfo",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQYUhUSTZmT3BhRnJ0cVVxUGl2Y053dDF6NTdUb0RHaWxxa0pQdWRqdXlOOUJqM09fRmNiclRERnozbk0yYnVRc1BWUm56LVBNcy1IajFOX281ZWhxYVhsSmlXTERDa0hpNGJqQjF3VmtDRGZDaElLdXQyUjRodnFLc2VaT1Zmb3JyaExyZDFYOUFvNFFxMlFjWTMzZEdhNHA2NENaT3JMWVVLeVJ6elh3UFN3NXdsRTBHczQ2Tk1aSV91YVNFeG9KaDFpRXlnNTVsbGlfbFlfQ1YxeTNSSlZhX3NuYkxCTk01alVfc2QyMS1FVmJvNmJUOWJmWQ?oc=5",
-      "date": "2026-12-30T15:49:45+00:00"
-    },
-    {
-      "source": "Google Actu FR",
       "title": "Football. Le Bayern Munich va investir près de 80 millions d’euros pour son équipe féminine - Ouest-France",
       "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNai1NME5JVDh6cXZJUHBNQ0lNNnAxd2ZucVNOQnNjVUcwMlBXMVZJMGJNMnFhTGJqWFBBZXI5anJIQWVfTnVpVWpEcW9feVZ1bEhGcGRYb04wNDRZREhtNERnLXpsSUVjZ2pKMmJGT1EzZGtxYWhFeThRNkhTLVVCNURHNHk4LWMtODVXbE1NX1dTaThCbWl5V25CVUlSdmwwV2p4dWlxTU5udkdXcEVvUGVpeFI4bkdKT0xVeHA4TjdaQktOVjA3T0xwUFFqalc4MTVuekp4QmptZjJhb0Frdy1RZl9sOXB5eFU3OGZGczVKaHVQaHhPSXBqM0VQdGoxQ0hhTHJqUXBuc04tMkxWSA?oc=5",
       "date": "2026-12-30T14:48:39+00:00"
+    },
+    {
+      "source": "Google Actu FR",
+      "title": "Football : Didier Santini sera bien de retour sur le banc de Rodez face au Red Star, samedi 2 janvier - Centre Presse Aveyron",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPbzhyeVZRRTRoX2xnU2NJN2xtQ1FwSmZMcmJZZjBkRVpFRTNuOGpPWC1jR0VnZE40ODctNVg3YnJFSDJsR0FiVkZBa2Q5VWVVR1dXRlNKSFZKMkJyTmdlLXhvcFluZldQQVAwZnRKYzVsYTl2WE9ubmVSSmdUWmt1Yl9qcUpFOTVVVmJLT1pRT0F4Q3lTTV9fVWJ0UU80U2dvTlhzRjdwdkZFdHp5NWFrODQzVjVTcFRWaUpPUUo1RkF2QnBxQ19IN096WVhRTXg0bWsyVlNVeDhMSVI3czdiaHJ2cFRqd29rWVF3dlR3?oc=5",
+      "date": "2026-12-30T17:17:00+00:00"
+    },
+    {
+      "source": "Google Actu FR",
+      "title": "Volpato, Neymar, Jorginho : les stars du football veulent leurs doubles numériques en IA - Foot Mercato",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUVpUTUJYNkxCZjBTbjBHckhlODFqRE9hMHBwRHR0UHBYa3MwVWUyeDBoRml4dTVIWEZyMThiMVdMdWMwQk9RQzFScXJwVEl0N2NuRHF5MWJscFJzVWNiODJnTkp5ek54bDhvOS12VVB4LUJDNlctSDUyLV94VmxZdFVMbWFteUZoajVFbExPbzhwNlNuS2lEcFNxNUNHamlOU3M4QU5jSUZGNXdjNm5XU09TN2FiMTFYZGV2WlJRLUlLR05LaVBFZndJWXZZZw?oc=5",
+      "date": "2026-12-30T14:00:01+00:00",
+      "rumour": true
     },
     {
       "source": "Google Actu FR",
@@ -51,16 +58,28 @@
     },
     {
       "source": "Google Actu FR",
+      "title": "\"Le football brésilien est en deuil\" : les réactions du monde du ballon rond après la mort du gardien de Santos Diogenes - Franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQYUhUSTZmT3BhRnJ0cVVxUGl2Y053dDF6NTdUb0RHaWxxa0pQdWRqdXlOOUJqM09fRmNiclRERnozbk0yYnVRc1BWUm56LVBNcy1IajFOX281ZWhxYVhsSmlXTERDa0hpNGJqQjF3VmtDRGZDaElLdXQyUjRodnFLc2VaT1Zmb3JyaExyZDFYOUFvNFFxMlFjWTMzZEdhNHA2NENaT3JMWVVLeVJ6elh3UFN3NXdsRTBHczQ2Tk1aSV91YVNFeG9KaDFpRXlnNTVsbGlfbFlfQ1YxeTNSSlZhX3NuYkxCTk01alVfc2QyMS1FVmJvNmJUOWJmWQ?oc=5",
+      "date": "2026-12-30T14:26:18+00:00"
+    },
+    {
+      "source": "Google Actu FR",
+      "title": "Football. Le HAC retrouve la Ligue 1 et lance son mercato - lecourriercauchois.fr",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVTN1TkZESWswT0MzRGJPUHYzZmlfdEpodThJQWJzQVpZbFdrQWkwZ1pnd3owS0xneDBVRVc4T2FzcnlndTc3MnpldkY4N3ZoYkhGd1hDbm5wM2lidFV6RHNYQnl4c2gxcl9admJ1VDNFZGZWR0pSRnVTMGJVTE5WZVc3UlpoTkVKN2MtS1FXeEFocHlFRlBzMElxbGtxd3hsSnp4d3lqZDQ5a2s?oc=5",
+      "date": "2026-12-30T17:30:00+00:00",
+      "rumour": true
+    },
+    {
+      "source": "Google Actu FR",
       "title": "Tournoi de football interquartiers : balle au centre - Arles info",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdGpqN1JmQkotM0JmWERBTE5WVkNISk0tTnNHU2VEc2tVc0w3TkFNaHlfSWR0S0kzSXlhM3JhTUZHRmdkcm9XTXp4dEFEb3Bpa0FjUjBicEpJc1NQcGpmSzdxM0NsRi1DOGZpTmpMOS1ZMk1aT2pFUmlfMkhWRjN6Ujk5bEgyQQ?oc=5",
       "date": "2026-12-30T10:24:36+00:00"
     },
     {
       "source": "Google Actu FR",
-      "title": "Volpato, Neymar, Jorginho : les stars du football veulent leurs doubles numériques en IA - Foot Mercato",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUVpUTUJYNkxCZjBTbjBHckhlODFqRE9hMHBwRHR0UHBYa3MwVWUyeDBoRml4dTVIWEZyMThiMVdMdWMwQk9RQzFScXJwVEl0N2NuRHF5MWJscFJzVWNiODJnTkp5ek54bDhvOS12VVB4LUJDNlctSDUyLV94VmxZdFVMbWFteUZoajVFbExPbzhwNlNuS2lEcFNxNUNHamlOU3M4QU5jSUZGNXdjNm5XU09TN2FiMTFYZGV2WlJRLUlLR05LaVBFZndJWXZZZw?oc=5",
-      "date": "2026-12-30T14:00:01+00:00",
-      "rumour": true
+      "title": "Un tournoi de football solidaire à Thuir au profit des écoles de Sébikotane - L'Indépendant",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQ3VHYTVTNFNpRzBrRGY5R09JY3pXckpjS3BCZDVnX0IxWHZNZVVDZXF0VTNJS3dfSi1hY1B3eF9BNDZ0aG54c01kQ09lNTFDZk1TeEIzRjJvSXdzUVY3THNPNTR3N1J1ZnpqMDk5T1g4TEt2c0VPVmQ3MW5uYUZrempUc1hPbXFEZjJSUV9JNXVtZ1FkZldsaXgxelpRbzJ3d3BzMGxsZjNsVkk2TTFzc3c5MTl4NWhiUnF2Nm14ejJnLVNFYWc?oc=5",
+      "date": "2026-12-30T17:44:00+00:00"
     },
     {
       "source": "Google Actu FR",
@@ -70,15 +89,15 @@
     },
     {
       "source": "Google Actu FR",
-      "title": "Football. Le gardien de Santos, Diogenes, qui avait disparu après un accident de bateau, a été retrouvé mort - Sud Ouest",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQaGFOb1lVdTFWLTNVNS1fZFZyTFJwQ0Y3eVZidFhBbkRYOWVOVUtieHF6VWs3aFJOTjJDQmtTNXZwN0lEXzFWM29VUFVEUDlyLXQxWFRoaW40V19YcHF5TEJZMGd1aVVyV3AzZV9lR1FYUlVnX1hpRENWWDNyank3aGhKTW43bmVWOFF4cmxSNzJveWl5SFROY1NnWElLOGtWU0xvd1JleHpXUlRTSWRrRUtOaDhWQVhvZzRhVXVUQnhfZjZFTDdMeU84MTZhaktaQ1ZFMUhmWHp5NW5JWDVhdUFKbGQ0eDMwYlE5aA?oc=5",
-      "date": "2026-12-30T13:47:07+00:00"
-    },
-    {
-      "source": "Google Actu FR",
       "title": "Les joueurs de l'ES Thaon Football à la rencontre de leurs supporters avant le rendez-vous face à l'OM - 100% Vosges",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPOXdVcU5QYldpcUtsT3dwTVoyQUNNal9Ybm9lQmNyYWExelg3b3RTMkZENE95dnFTR0ljcXdHRVBGR0RkdjZ6UHlCc0w4MnBVQlVCaWNDS1ctYjRycFVKcmExYll5aUFjb0trMFdHcWZuWmJCRXZnbjNlbUczSXdPX2pBRkQ4SThfcEpfQWxvTU1qeUJEN1ZyM0xjREhnNmgzR1BNMTV6SU11blY1dmR5TjA2Z01pRTRPS2lXUVNITjVZckRxS3hULTdwWjJETURWOTZ2Z19yYmZFZw?oc=5",
       "date": "2026-12-30T12:23:33+00:00"
+    },
+    {
+      "source": "Google Actu FR",
+      "title": "Football. Le gardien de Santos, Diogenes, qui avait disparu après un accident de bateau, a été retrouvé mort - Sud Ouest",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQaGFOb1lVdTFWLTNVNS1fZFZyTFJwQ0Y3eVZidFhBbkRYOWVOVUtieHF6VWs3aFJOTjJDQmtTNXZwN0lEXzFWM29VUFVEUDlyLXQxWFRoaW40V19YcHF5TEJZMGd1aVVyV3AzZV9lR1FYUlVnX1hpRENWWDNyank3aGhKTW43bmVWOFF4cmxSNzJveWl5SFROY1NnWElLOGtWU0xvd1JleHpXUlRTSWRrRUtOaDhWQVhvZzRhVXVUQnhfZjZFTDdMeU84MTZhaktaQ1ZFMUhmWHp5NW5JWDVhdUFKbGQ0eDMwYlE5aA?oc=5",
+      "date": "2026-12-30T13:47:07+00:00"
     },
     {
       "source": "Google Actu FR",
@@ -91,12 +110,6 @@
       "title": "Football: le gardien de Santos, Diogenes, décédé après un accident de bateau - RFI",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObW9ZY3R1WlVkNkVUOEZFSTN1bGw3VVIwNHJhLXpwUUozc2NCem40TTMyb2hYbTNibm1Cc05ZOURjNWJBQ05VQnM1S1RtbGhDb0F1RGRLdTIySUpwQjJCMmh1azJwNElQSWNPa09jb0xnRmtGM09EMU1iWEhEb0pHSzJkZmxjUVFXRmlkZlVVSXZUMmc5VEtzbHBZemVsd2NYc3NkR3dUT3Q3c1JYenJwLWNvS1R4azV3bnlJU1BjTGxVaXNZTy1N?oc=5",
       "date": "2026-12-30T11:00:04+00:00"
-    },
-    {
-      "source": "Google Actu FR",
-      "title": "Football : le gardien de Santos, Diógenes Vinicius, décédé après un accident de bateau - Europe 1",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZHZMZDBkemMyY3hvR216dmxrS3NFVkwwZzdfRjFKa2RoYi1xeDJpMmM3cFRLRnBId3NjLVZKRG1oaHdwUjk0YXJUamJ4QlE0eEpER0pQelVRd2xMN3JqaHo0ZnI4TjVucGloTXJrUm5sYUpLZGN3SlNicm40eXdXWjFkWUdKV0lJWVJ2VVZySGtKNm5mc2h3eXN2TkVwV0l2VTNMcUhwNFFhOHFERHhrLU1XdjhhWEFzVmF3?oc=5",
-      "date": "2026-12-30T14:44:25+00:00"
     },
     {
       "source": "Google Actu FR",
@@ -119,21 +132,27 @@
     },
     {
       "source": "Google Actu FR",
-      "title": "JOUEUR DU MOIS DE DÉCEMBRE - Red Star Football Club",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBLOXNwWGhEandTYkR2dUlBbFVrTmJiSlV4dVBlc1lNOVZ5d1h6TFV6Ry01UkR5NVB4Tk5GYUczWkRBUkc3WGlPSTNldXVqdzAtZnpTTzhBNklYR3hSY1k5ZzI2SkxjZDIwU3BtY2VQYTg2NEI3WnZV?oc=5",
-      "date": "2026-12-30T11:05:13+00:00"
-    },
-    {
-      "source": "Google Actu FR",
       "title": "Football : une légende du PSG devait monter dans un avion qui s'est crashé - CNews",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdmo5blFiNk5pS2xPeEpSUHBSMGRKNDIyREQzZ0RtRm95N3VpS2puVm01ckdsTGI1N1cwdTVCYTFlelczYThNdENQdnNzdjdrNmxTLVdQWE03eEJROFZybUJTaS0yYWhTR2ZDSmFva1FnQTRhT0VBd0dsdGFCZ0FPNXB5U05QUGlPblZ6YUp3d3FwaDNxZ21xMWwtVzFuc2loMEVyTmtEX1lhSmJFUk53LTliUXVwLTQ5?oc=5",
       "date": "2026-12-30T16:00:34+00:00"
     },
     {
-      "source": "Google Actu FR",
-      "title": "Somalie : les images effrayantes d’un match de football interrompu par des coups de feu et des jets de pierres (vidéo) - CNews",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNamlaWHhtQ0RWWUhZa0JwUTFtRF9uMzBRd0dEWmpZWDlaSnRlU2swUGZDN3dtdmtHR1FaaXc0eE1ZOTFOT2ZHWFZfdktGR0VweXpQZHpYTjN1WkhrTThvUzRlWUtTOS1Lc2JNWW1pcHBaNjJzaWp1VFF6M21pZUhEdm5KZmRabV9KbjdtR2Z6eGE3MEdGN09CbVRPOEkwM0FsN1IxS3UzODZyZE1tYl8xenJXN254QVpEUVE?oc=5",
-      "date": "2026-12-30T11:09:40+00:00"
+      "source": "BBC",
+      "title": "Bristol City appoint Oxford's Ramsey as head coach",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmx203le9gzqo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-30T17:00:58+00:00"
+    },
+    {
+      "source": "BBC",
+      "title": "The 'next Van Dijk' thriving after Barca and Chelsea setbacks",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-30T07:43:30+00:00"
+    },
+    {
+      "source": "BBC",
+      "title": "How a South African teenager ended up playing with England's 1966 winners",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crz66p11d6j8o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-30T11:16:57+00:00"
     },
     {
       "source": "BBC",
@@ -143,15 +162,21 @@
     },
     {
       "source": "BBC",
+      "title": "Freedman leaves role amid Premier League return links",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr1eenwx0y47o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-30T11:47:56+00:00"
+    },
+    {
+      "source": "BBC",
       "title": "'Be careful what you wish for' - Moyes warns fans",
       "url": "https://www.bbc.co.uk/sport/football/articles/cx2441d42r52o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-29T23:54:57+00:00"
     },
     {
       "source": "BBC",
-      "title": "How a South African teenager ended up playing with England's 1966 winners",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crz66p11d6j8o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-30T11:16:57+00:00"
+      "title": "Five-star Leeds thrash Hull to move into top four",
+      "url": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-29T22:29:08+00:00"
     },
     {
       "source": "BBC",
@@ -167,27 +192,9 @@
     },
     {
       "source": "BBC",
-      "title": "Five-star Leeds thrash Hull to move into top four",
-      "url": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-29T22:29:08+00:00"
-    },
-    {
-      "source": "BBC",
-      "title": "Spurs on the up but De Zerbi must fix obvious striker flaw",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-29T23:23:18+00:00"
-    },
-    {
-      "source": "BBC",
-      "title": "Freedman leaves role amid Premier League return links",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cr1eenwx0y47o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-30T11:47:56+00:00"
-    },
-    {
-      "source": "BBC",
-      "title": "The 'next Van Dijk' thriving after Barca and Chelsea setbacks",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-30T07:43:30+00:00"
+      "title": "Mackay leaves Hibs amid recruitment restructure",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq5yyr1vek47o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-30T11:22:04+00:00"
     },
     {
       "source": "BBC",
@@ -197,15 +204,15 @@
     },
     {
       "source": "BBC",
-      "title": "Mackay leaves Hibs amid recruitment restructure",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq5yyr1vek47o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-30T11:22:04+00:00"
-    },
-    {
-      "source": "BBC",
       "title": "Quiz: How well do you remember the Championship in 2026?",
       "url": "https://www.bbc.co.uk/sport/football/articles/cq39ggx7rd22o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-30T12:18:13+00:00"
+    },
+    {
+      "source": "BBC",
+      "title": "Spurs on the up but De Zerbi must fix obvious striker flaw",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-29T23:23:18+00:00"
     },
     {
       "source": "BBC",
@@ -234,27 +241,21 @@
     },
     {
       "source": "BBC",
-      "title": "72+: The EFL Podcast",
-      "url": "https://www.bbc.co.uk/sounds/play/p0pwp7q4?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-30T16:07:00+00:00"
-    },
-    {
-      "source": "BBC",
       "title": "Everton left to rue missed chances in goalless draw against Man City",
       "url": "https://www.bbc.co.uk/sport/football/videos/cmx28rrryqqeo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-29T22:58:30+00:00"
     },
     {
       "source": "BBC",
-      "title": "'A phenomenal career' - Republic of Ireland stalwart McClean retires",
-      "url": "https://www.bbc.co.uk/news/articles/cqrllxj2xd71o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-29T20:36:54+00:00"
+      "title": "Cardiff's Moylan living the dream amid transfer talk",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6kggzr7kxk9o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-30T11:15:08+00:00"
     },
     {
       "source": "BBC",
-      "title": "Pogba urges legends to stop 'killing' Man Utd in media",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-29T11:39:58+00:00"
+      "title": "'A phenomenal career' - Republic of Ireland stalwart McClean retires",
+      "url": "https://www.bbc.co.uk/news/articles/cqrllxj2xd71o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-29T20:36:54+00:00"
     },
     {
       "source": "Guardian",
@@ -264,9 +265,9 @@
     },
     {
       "source": "Guardian",
-      "title": "Santos goalkeeper Diógenes found dead after family boat tragedy in Brazil",
-      "url": "https://www.theguardian.com/football/2026/dec/30/santos-goalkeeper-diogenes-boat-accident-brazil",
-      "date": "2026-12-30T15:43:44+00:00"
+      "title": "Aaron Ramsey confirmed as Bristol City head coach with club in relegation fight",
+      "url": "https://www.theguardian.com/football/2026/dec/30/aaron-ramsey-appointed-bristol-city-head-coach-oxford-united",
+      "date": "2026-12-30T17:00:26+00:00"
     },
     {
       "source": "Guardian",
@@ -294,9 +295,9 @@
     },
     {
       "source": "Guardian",
-      "title": "Manchester City drop Donnarumma then two points at improved Everton",
-      "url": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
-      "date": "2026-12-29T22:22:14+00:00"
+      "title": "Santos goalkeeper Diógenes found dead after family boat tragedy in Brazil",
+      "url": "https://www.theguardian.com/football/2026/dec/30/santos-goalkeeper-diogenes-boat-accident-brazil",
+      "date": "2026-12-30T15:43:44+00:00"
     },
     {
       "source": "Guardian",
@@ -324,6 +325,12 @@
     },
     {
       "source": "Guardian",
+      "title": "David Squires on … football’s memorable moments and notable people from 2026",
+      "url": "https://www.theguardian.com/football/picture/2026/dec/29/david-squires-on-footballs-memorable-moments-and-notable-people-from-2026",
+      "date": "2026-12-29T10:00:45+00:00"
+    },
+    {
+      "source": "Guardian",
       "title": "The 100 best male footballers in the world 2026",
       "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026",
       "date": "2026-12-24T08:00:07+00:00"
@@ -333,6 +340,12 @@
       "title": "Harry Kane and the gamble that paid off to make him the best in the world",
       "url": "https://www.theguardian.com/football/2026/dec/24/harry-kane-gamble-best-world-bayern-munich-england",
       "date": "2026-12-24T08:05:55+00:00"
+    },
+    {
+      "source": "Guardian",
+      "title": "Manchester City drop Donnarumma then two points at improved Everton",
+      "url": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
+      "date": "2026-12-29T22:22:14+00:00"
     },
     {
       "source": "Guardian",
@@ -357,18 +370,6 @@
       "title": "Wesley Fofana apologises to Chelsea fans after being booed over interview",
       "url": "https://www.theguardian.com/football/2026/dec/29/wesley-fofana-apologises-to-chelsea-fans-interview",
       "date": "2026-12-29T13:30:54+00:00"
-    },
-    {
-      "source": "Guardian",
-      "title": "Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
-      "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
-      "date": "2026-12-29T22:44:54+00:00"
-    },
-    {
-      "source": "Guardian",
-      "title": "David Squires on … football’s memorable moments and notable people from 2026",
-      "url": "https://www.theguardian.com/football/picture/2026/dec/29/david-squires-on-footballs-memorable-moments-and-notable-people-from-2026",
-      "date": "2026-12-29T10:00:45+00:00"
     },
     {
       "source": "Guardian",
